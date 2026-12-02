@@ -1,0 +1,1264 @@
+{
+ "course": {
+  "code": "VPTH 7342",
+  "title": "Anatomic Pathology I",
+  "term": "Spring 2027",
+  "school": "College of Veterinary Medicine",
+  "university": "Iowa State University",
+  "notice": "",
+  "instructors": {
+   "TMB": "Dr. Todd M. Bell",
+   "EC": "Dr. Eric Cassmann"
+  }
+ },
+ "modules": [
+  {
+   "type": "week",
+   "lab": 1,
+   "lectures": [
+    1
+   ]
+  },
+  {
+   "type": "week",
+   "lab": 2,
+   "lectures": [
+    2
+   ]
+  },
+  {
+   "type": "week",
+   "lab": 3,
+   "lectures": [
+    3,
+    4
+   ]
+  },
+  {
+   "type": "week",
+   "lab": 4,
+   "lectures": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "type": "exam",
+   "exam": 1
+  },
+  {
+   "type": "week",
+   "lab": 5,
+   "lectures": [
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "type": "week",
+   "lab": 6,
+   "lectures": [
+    12,
+    13
+   ]
+  },
+  {
+   "type": "week",
+   "lab": 7,
+   "lectures": [
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "type": "exam",
+   "exam": 2
+  },
+  {
+   "type": "week",
+   "lab": 8,
+   "lectures": [
+    17,
+    18
+   ]
+  },
+  {
+   "type": "week",
+   "lab": 9,
+   "lectures": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "type": "exam",
+   "exam": 3
+  },
+  {
+   "type": "week",
+   "lab": 10,
+   "lectures": [
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "type": "week",
+   "lab": 11,
+   "lectures": [
+    26,
+    27
+   ]
+  },
+  {
+   "type": "week",
+   "lab": 12,
+   "lectures": [
+    28,
+    29
+   ]
+  },
+  {
+   "type": "exam",
+   "exam": 4
+  }
+ ],
+ "lectures": [
+  {
+   "id": 1,
+   "title": "Introduction to Pathology",
+   "instructors": "TMB",
+   "date": "2027-01-20",
+   "reading": "PBVD pp. 16–22",
+   "intro": "",
+   "objectives": [
+    "Describe how VPTH 7342 is organized, taught and assessed",
+    "Define pathology and contrast general vs systemic and anatomic vs clinical pathology",
+    "Describe the cytocavitary network and the function of each major organelle",
+    "Predict how organelle content changes a cell’s appearance on H&E",
+    "Name the four basic mechanisms by which cells are injured"
+   ],
+   "slides": "https://iastate.box.com/s/3humgtq9uup4iaz3tti5xk4rlxwivrjk",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 2,
+   "title": "Causes of Cell Injury",
+   "instructors": "TMB",
+   "date": "2027-01-25",
+   "reading": "PBVD pp. 22–27",
+   "intro": "",
+   "objectives": [
+    "Name the four fundamental mechanisms of cell injury",
+    "List the nine categories of causes of cell injury, with an example of each",
+    "Place normal, adapted, injured and dead cells on the injury continuum",
+    "Explain how hypoxia and membrane damage cause acute cell swelling",
+    "Recognize acute cell swelling grossly and microscopically, and predict its fate"
+   ],
+   "slides": "https://iastate.box.com/s/4imi6v177mvjkd44kamfjiu6ltchj94m",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 3,
+   "title": "Cell Death and Apoptosis",
+   "instructors": "TMB",
+   "date": "2027-01-28",
+   "reading": "PBVD pp. 26–30",
+   "intro": "",
+   "objectives": [
+    "Explain how hypoxia and membrane injury push a cell from reversible to irreversible injury",
+    "Describe the roles of calcium and free radicals in cell death",
+    "Recognize a dead cell by its nucleus: pyknosis, karyorrhexis, karyolysis",
+    "Compare necrosis and apoptosis in morphology and outcome",
+    "Outline the extrinsic and intrinsic pathways of apoptosis"
+   ],
+   "slides": "https://iastate.box.com/s/kox2c13x3cg1o9rdkoo4mzet1jwzjfmk",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 4,
+   "title": "Types of Necrosis",
+   "instructors": "TMB",
+   "date": "2027-02-01",
+   "reading": "PBVD pp. 30–36",
+   "intro": "",
+   "objectives": [
+    "Define hypoxia, ischemia, infarct and free radical",
+    "Explain how ATP loss, calcium and free radicals lead to oncotic necrosis",
+    "Recognize coagulative, caseous, liquefactive, gangrenous and fat necrosis",
+    "Name typical causes and tissues for each type",
+    "Tell an erosion from an ulcer, and a lesion from a postmortem change"
+   ],
+   "slides": "https://iastate.box.com/s/p4sgirz976z5gqhz8q4orp97sb8c8npf",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 5,
+   "title": "Cellular Adaptations",
+   "instructors": "TMB",
+   "date": "2027-02-04",
+   "reading": "PBVD pp. 36–39",
+   "intro": "",
+   "objectives": [
+    "Explain how a cell can adapt to stress instead of being injured",
+    "Define hyperplasia, hypertrophy, metaplasia, dysplasia and atrophy, with an example of each",
+    "Match labile, stable and permanent tissues to their ability to proliferate",
+    "Tell atrophy from involution and hypoplasia",
+    "Describe autophagy and why it helps a stressed cell survive"
+   ],
+   "slides": "https://iastate.box.com/s/zxvgffit5vu0a8emwhv4la434djkr27j",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 6,
+   "title": "Cellular Accumulations I",
+   "instructors": "EC",
+   "date": "2027-02-08",
+   "reading": "PBVD pp. 39–55",
+   "intro": "",
+   "objectives": [
+    "Name the four basic mechanisms of cellular accumulation",
+    "Explain the five mechanisms of hepatic lipidosis, with an example cause for each",
+    "Tell lipid, glycogen and hydropic vacuolar degeneration apart, grossly and with PAS",
+    "Compare AL and AA amyloid and how amyloid harms tissue",
+    "Recognize fibrinoid change, fibrosis, gout and cholesterol clefts"
+   ],
+   "slides": "https://iastate.box.com/s/26ft4qrbdlpuvul5xdqai3sh4qojti3a",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 7,
+   "title": "Cellular Accumulations II",
+   "instructors": "EC",
+   "date": "2027-02-11",
+   "reading": "PBVD pp. 39–55",
+   "intro": "",
+   "objectives": [
+    "Name the pneumoconioses and the dust behind each",
+    "Trace hemoglobin breakdown to hemosiderin, biliverdin and bilirubin",
+    "Classify icterus as prehepatic, hepatic or posthepatic",
+    "Recognize hematin and melanin, and tell artifact from lesion",
+    "Contrast dystrophic and metastatic calcification, with causes and sites"
+   ],
+   "slides": "https://iastate.box.com/s/glt23eesgmzm5lojenglooiirxhpqpvg",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 8,
+   "title": "Microcirculation, Interstitium, Edema",
+   "instructors": "EC",
+   "date": "2027-02-15",
+   "reading": "PBVD pp. 74–78",
+   "intro": "",
+   "objectives": [
+    "Compare the three types of capillary endothelium and where each is found",
+    "Describe the interstitium and how lymphatics return fluid",
+    "Explain how hydrostatic and colloid osmotic pressure move fluid",
+    "Name the four mechanisms of edema, with causes for each",
+    "Write a pathogenesis by working backward from the lesion"
+   ],
+   "slides": "https://iastate.box.com/s/aax38ih7ziy4zdrrhr7n64mbmvtqvkz0",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 9,
+   "title": "Hemostasis",
+   "instructors": "EC",
+   "date": "2027-02-18",
+   "reading": "PBVD pp. 83–88",
+   "intro": "",
+   "objectives": [
+    "Explain how vessel walls, platelets and the coagulation system work together in normal hemostasis",
+    "List the components and major events of primary and secondary hemostasis",
+    "State the end result of the coagulation cascade, and the role of coagulation factors in fibrin formation",
+    "Explain fibrinolysis and the clinical relevance of its end products",
+    "Define endothelin, tissue factor, TFPI, vWF, fibrin, thrombin, antithrombin, protein C, plasminogen, tPA and FDPs"
+   ],
+   "slides": "https://iastate.box.com/s/m9op3gda3cx2w7egqim93ewv0suik1fl",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 10,
+   "title": "Hemorrhage and Thrombosis",
+   "instructors": "EC",
+   "date": "2027-02-22",
+   "reading": "PBVD pp. 88–96",
+   "intro": "",
+   "objectives": [
+    "Identify causes and patterns of hemorrhage",
+    "Define thrombosis, discuss its three major determinants, and compare arterial thrombi, venous thrombi and postmortem clots",
+    "Explain the consequences of thrombosis and how thrombi resolve",
+    "Relate thrombosis, ischemia and infarction; compare hemorrhagic vs pale and arterial vs venous infarcts",
+    "Explain disseminated intravascular coagulation (DIC)"
+   ],
+   "slides": "https://iastate.box.com/s/y36ryvaa5w4xnx5occ9folh6v1hbxliy",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 11,
+   "title": "Blood Flow Alterations and Shock",
+   "instructors": "EC",
+   "date": "2027-02-25",
+   "reading": "PBVD pp. 97–103",
+   "intro": "",
+   "objectives": [
+    "Define hyperemia and congestion, and explain what is happening in the vascular bed with each",
+    "Define shock",
+    "List the three main types of shock and explain the mechanism of each",
+    "Explain the pathogenesis of shock",
+    "Explain the relationship between shock and DIC"
+   ],
+   "slides": "https://iastate.box.com/s/x0yk1bysplhw3h93zrluplxy5cf6wfrl",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 12,
+   "title": "Inflammation and Exudates",
+   "instructors": "TMB",
+   "date": "2027-03-01",
+   "reading": "PBVD pp. 135–148",
+   "intro": "",
+   "objectives": [
+    "Define inflammation and list the cardinal signs",
+    "Tell a transudate from an exudate",
+    "Build a morphologic diagnosis from its six components (DDDEMT)",
+    "Recognize serous, fibrinous, catarrhal and suppurative exudates",
+    "Recognize lymphocytic, granulomatous and pyogranulomatous inflammation, and fibrosis"
+   ],
+   "slides": "https://iastate.box.com/s/pjebibpykzoqpaic9dr55u2q3nozo4eu",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 13,
+   "title": "Acute Inflammation",
+   "instructors": "TMB",
+   "date": "2027-03-04",
+   "reading": "PBVD pp. 104–135",
+   "intro": "",
+   "objectives": [
+    "Name the three phases of acute inflammation and the goal of each",
+    "Describe the fluid phase: active hyperemia and increased vascular permeability",
+    "List the steps of the leukocyte adhesion cascade and the role of neutrophils",
+    "Describe the main chemical mediators: complement, arachidonic acid metabolites, cytokines and chemokines",
+    "Explain how NSAIDs and steroids reduce inflammation"
+   ],
+   "slides": "https://iastate.box.com/s/wuonw4ibalf213imieu45m7lu11f8ijb",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 14,
+   "title": "Acute and Chronic Inflammation",
+   "instructors": "TMB",
+   "date": "2027-03-08",
+   "reading": "PBVD pp. 110–148",
+   "intro": "",
+   "objectives": [
+    "Use -itis, -osis and -opathy correctly, and name inflammation of common tissues",
+    "Describe the effector cells of acute inflammation, especially neutrophils",
+    "Explain how PAMPs, acute phase proteins, interferons and arachidonic acid metabolites drive inflammation",
+    "List the outcomes of acute inflammation and the conditions needed for resolution",
+    "Describe abscess formation and the progression to chronic inflammation"
+   ],
+   "slides": "https://iastate.box.com/s/ui7l3cg0edbvsqxt0rgagt5wj49lhb6y",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 15,
+   "title": "Chronic Inflammation",
+   "instructors": "TMB",
+   "date": "2027-03-11",
+   "reading": "PBVD pp. 138–157",
+   "intro": "",
+   "objectives": [
+    "Explain when and why acute inflammation becomes chronic",
+    "List the common causes of chronic and granulomatous inflammation",
+    "Describe macrophage functions, epithelioid macrophages and multinucleate giant cells",
+    "Compare nodular (tuberculoid) and diffuse (lepromatous) granulomatous inflammation",
+    "Name chronic lesions (granulomatous, pyogranulomatous, fibrosing, chronic-active) and tell fibrinous from fibrous"
+   ],
+   "slides": "https://iastate.box.com/s/7j6uyy5v3zha7ivbfuvm6cr62l2rets3",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 16,
+   "title": "Wound Healing",
+   "instructors": "EC",
+   "date": "2027-03-22",
+   "reading": "PBVD pp. 157–170",
+   "intro": "",
+   "objectives": [
+    "List the four sequential phases of wound healing and their approximate timing",
+    "Contrast regeneration with repair by scar formation",
+    "Describe epithelialization, fibroplasia and angiogenesis, and name the key growth factors (PDGF, FGF-2, TGF-β)",
+    "Describe granulation tissue and exuberant granulation tissue (“proud flesh”)",
+    "Compare first and second intention healing and list factors that affect repair",
+    "Distinguish granulation tissue from a granuloma"
+   ],
+   "slides": "https://iastate.box.com/s/nplvi2l2b43l16k8n524qovm8he6flva",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 17,
+   "title": "Neoplasia I",
+   "instructors": "TMB",
+   "date": "2027-03-25",
+   "reading": "PBVD pp. 341–351",
+   "intro": "",
+   "objectives": [
+    "Define neoplasia and list its key features",
+    "Describe preneoplastic changes and neoplastic transformation",
+    "Use the terms benign, malignant, cancer, carcinoma, sarcoma and metastasis correctly",
+    "Name tumors by cell of origin: mesenchymal, round cell and epithelial",
+    "Compare benign and malignant tumors and explain how behavior is assessed",
+    "Describe how location, tissue, blood supply, color and consistency shape gross appearance"
+   ],
+   "slides": "https://iastate.box.com/s/9cfy8ao5s9lyqpx803gsf0yerl626ig5",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 18,
+   "title": "Neoplasia II",
+   "instructors": "TMB",
+   "date": "2027-03-29",
+   "reading": "PBVD pp. 350–362",
+   "intro": "",
+   "objectives": [
+    "Build a differential list for a mass with CHHANGS",
+    "Describe how differentiation, growth pattern and invasion separate benign from malignant tumors",
+    "Explain why tumor cells are “immortal” and how they escape the cell cycle checkpoints",
+    "Describe the roles of p53 and apoptosis in tumor growth",
+    "Describe the tumor stroma: matrix, vessels, fibroblasts and inflammatory cells",
+    "Explain tumor angiogenesis and why tumor vessels are leaky"
+   ],
+   "slides": "https://iastate.box.com/s/zi55p4o637fs4ibmvbseo09uthmj9zd4",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 19,
+   "title": "Neoplasia III",
+   "instructors": "TMB",
+   "date": "2027-04-01",
+   "reading": "PBVD pp. 362–394",
+   "intro": "",
+   "objectives": [
+    "Describe neoplastic transformation as a stepwise, multistage process",
+    "Explain the latent period and why tumors seem to appear suddenly",
+    "Define initiation, promotion and progression, and which steps are reversible",
+    "Explain clonal selection and tumor heterogeneity",
+    "Describe immunosurveillance, tumor antigens and the innate and adaptive antitumor responses",
+    "List the ways tumors evade the immune system"
+   ],
+   "slides": "https://iastate.box.com/s/y9jtm01rogxdddm085cygttffua2k0mm",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 20,
+   "title": "Neoplasia IV",
+   "instructors": "EC",
+   "date": "2027-04-05",
+   "reading": "PBVD pp. 362–394",
+   "intro": "",
+   "objectives": [
+    "Explain why metastasis matters and the steps tumor cells take to spread",
+    "Compare lymphatic, hematogenous, transcoelomic and transmissible spread",
+    "Distinguish direct clinical effects from paraneoplastic syndromes, with examples",
+    "Contrast germline and somatic mutations and explain the two-hit model",
+    "Define oncogenes, tumor suppressor genes and modifier genes",
+    "Describe intrinsic and extrinsic carcinogens, including oncogenic viruses"
+   ],
+   "slides": "https://iastate.box.com/s/3hozuwg6de3ri1fheuywnn2t9yws4qzf",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 21,
+   "title": "Congenital Defects",
+   "instructors": "EC",
+   "date": "2027-04-08",
+   "reading": "PBVD pp. 362–394",
+   "intro": "",
+   "objectives": [
+    "Distinguish congenital defects from genetic diseases",
+    "Define growth, development, developmental disturbance and congenital defect",
+    "Define agenesis, aplasia, hypoplasia, dysplasia and atresia, and give a morphologic diagnosis",
+    "Classify congenital defects by mechanism of developmental failure, with examples",
+    "Explain the principles of teratogenesis and critical periods of susceptibility",
+    "Compare monogenic, multifactorial and chromosomal disorders"
+   ],
+   "slides": "https://iastate.box.com/s/yb7cmj0b3cwdxrrf72ww4b1ay16mxnua",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 22,
+   "title": "Exam 3 Review",
+   "instructors": "TMB, EC",
+   "date": "2027-04-12",
+   "reading": "PBVD pp. 341–394",
+   "intro": "",
+   "objectives": [
+    "Review the terms, behavior and growth of neoplasms (Neoplasia I and II)",
+    "Review neoplastic transformation and tumor immunity (Neoplasia III)",
+    "Review metastasis and the molecular basis of cancer (Neoplasia IV)",
+    "Review the mechanisms and causes of congenital defects"
+   ],
+   "slides": "https://iastate.box.com/s/cfxjbvmlghjbxh8wmxcvb5912ad1cmzx",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 23,
+   "title": "Neuropathology I",
+   "instructors": "TMB",
+   "date": "2027-04-15",
+   "reading": "PBVD Chapter 14",
+   "intro": "",
+   "objectives": [
+    "Name the cells of the CNS and describe their normal functions",
+    "Rank CNS cells by susceptibility to injury and explain why the CNS responds uniquely",
+    "Recognize neuronal necrosis, chromatolysis, astrocytosis, satellitosis and glial nodules",
+    "Describe infarction, malacia, gitter cells and the types of cerebral edema",
+    "List the portals of entry into the CNS and its barrier systems",
+    "Predict likely causes from the type of CNS inflammation"
+   ],
+   "slides": "https://iastate.box.com/s/0xk4brqg3j6ts1wsesj63brtkpb8s8sz",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 24,
+   "title": "Neuropathology II",
+   "instructors": "TMB",
+   "date": "2027-04-19",
+   "reading": "PBVD Chapter 14",
+   "intro": "",
+   "objectives": [
+    "Distinguish hydrocephalus, hydranencephaly and other CNS malformations and name their causes",
+    "Match the type of CNS inflammation to bacterial, viral, fungal, protozoal and parasitic agents",
+    "Describe the lesions and pathogenesis of EPM, West Nile virus and nigropallidal encephalomalacia in horses",
+    "Explain polioencephalomalacia, listeriosis, histophilosis, scrapie and enterotoxemia in ruminants",
+    "Recognize meningitis, edema disease, viral polioencephalomyelitis and salt toxicosis in pigs"
+   ],
+   "slides": "https://iastate.box.com/s/tinb1lgwhhq0qfkfniy9yqfbnfm2em2t",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 25,
+   "title": "Neuropathology III",
+   "instructors": "TMB",
+   "date": "2027-04-22",
+   "reading": "PBVD Chapter 14",
+   "intro": "",
+   "objectives": [
+    "Describe the CNS lesions of canine distemper and rabies and how each virus spreads",
+    "Compare Hansen type 1 and type 2 disc disease and their spinal cord lesions",
+    "Recognize the neurologic forms of FIP, cryptococcosis and parvoviral cerebellar hypoplasia in cats",
+    "Name the common primary and metastatic CNS tumors of dogs and their cells of origin",
+    "Explain Wallerian degeneration and regeneration in peripheral nerves"
+   ],
+   "slides": "https://iastate.box.com/s/j9z1lkosywuee0s5b6vp2nsclyndkw7f",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 26,
+   "title": "Hepatic and Pancreatic Pathology I",
+   "instructors": "EC",
+   "date": "2027-04-26",
+   "reading": "PBVD Chapter 8",
+   "intro": "",
+   "objectives": [
+    "Describe hepatic blood supply, the lobule, the portal tract and metabolic zones",
+    "Compare hydropic change, glycogen accumulation and lipidosis, and their causes",
+    "Recognize random, zonal, bridging, panlobular and massive necrosis and link each to likely causes",
+    "Explain fibrosis, nodular regeneration, ductular reaction and cirrhosis",
+    "Relate hepatic failure to icterus, encephalopathy, photosensitization, ascites and lab tests"
+   ],
+   "slides": "https://iastate.box.com/s/cfe9i893jz8k8b6vsiq1zmxdkmhvwo22",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 27,
+   "title": "Hepatic and Pancreatic Pathology II",
+   "instructors": "EC",
+   "date": "2027-04-29",
+   "reading": "PBVD Chapter 8",
+   "intro": "",
+   "objectives": [
+    "Recognize tension lipidosis and capsular fibrosis as incidental findings",
+    "Distinguish acute and chronic passive congestion and explain the nutmeg liver",
+    "Compare intrahepatic and extrahepatic portosystemic shunts with portal vein hypoplasia",
+    "Describe hepatic amyloidosis and copper accumulation",
+    "Use the gross pattern of liver lesions to predict how an infectious agent arrived"
+   ],
+   "slides": "https://iastate.box.com/s/pacpdfix8xplr4ydi7ssgldgudo7crj9",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 28,
+   "title": "Hepatic and Pancreatic Pathology III",
+   "instructors": "EC",
+   "date": "2027-05-03",
+   "reading": "PBVD Chapter 8",
+   "intro": "",
+   "objectives": [
+    "Predict the zonal pattern of injury from the type of hepatotoxin",
+    "Explain regeneration, fibrosis, ductular reaction and cirrhosis",
+    "Distinguish nodular hyperplasia, regenerative nodules, primary tumors and metastases",
+    "Describe the common gallbladder lesions and biliary tumors",
+    "Explain exocrine pancreatic insufficiency, acute and chronic pancreatitis and pancreatic tumors"
+   ],
+   "slides": "https://iastate.box.com/s/coy82k0cbr9sek12ays0t9zr3dz2pt9k",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  },
+  {
+   "id": 29,
+   "title": "Final Exam Review",
+   "instructors": "TMB, EC",
+   "date": "2027-05-06",
+   "reading": "",
+   "intro": "",
+   "objectives": [
+    "Compare necrosis and apoptosis and the types of necrosis",
+    "Explain edema, thrombosis, infarction, hyperemia, congestion and shock",
+    "Write a morphologic diagnosis and predict the outcomes of acute inflammation",
+    "Name tumors and compare benign and malignant behavior and metastasis",
+    "Link CNS and liver lesion patterns to their causes"
+   ],
+   "slides": "https://iastate.box.com/s/wb5s8ehv895o0br0d9rh88yofs87glom",
+   "recording": "",
+   "podcast": "",
+   "transcript": "",
+   "flashcards": [],
+   "quiz": []
+  }
+ ],
+ "labs": [
+  {
+   "id": 1,
+   "title": "Introduction to Pathology: Describing Lesions",
+   "instructors": "TMB",
+   "date": "2027-01-20",
+   "intro": "Your instructor introduces the topic, then you work through the specimens at the stations and complete the handout.",
+   "objectives": [
+    "Hone your skills of observation and description.",
+    "Apply these descriptive skills to lesions."
+   ],
+   "handout": "",
+   "practice": [
+    {
+     "label": "Distribution explorer",
+     "url": "practice.html#l1-dist"
+    },
+    {
+     "label": "Distribution drill",
+     "url": "practice.html#l1-drill"
+    },
+    {
+     "label": "Press test: consistency terms",
+     "url": "practice.html#l1-press"
+    },
+    {
+     "label": "Shape and contour gallery",
+     "url": "practice.html#l1-shape"
+    },
+    {
+     "label": "CLASS-C tagger",
+     "url": "practice.html#l1-tag"
+    },
+    {
+     "label": "Description builder",
+     "url": "practice.html#l1-build"
+    },
+    {
+     "label": "Lab 1 quiz",
+     "url": "practice.html#l1-quiz"
+    }
+   ],
+   "turnIn": "Turn in your completed handout as your instructor directs."
+  },
+  {
+   "id": 2,
+   "title": "Acute Cell Injury",
+   "instructors": "TMB",
+   "date": "2027-01-27",
+   "intro": "Your instructor introduces the topic, then you work through the specimens at the stations and complete the handout.",
+   "objectives": [
+    "Recognize gross and histologic lesions caused by cell swelling.",
+    "Use the terminology for the gross and histologic changes of acute cell swelling."
+   ],
+   "handout": "",
+   "practice": [
+    {
+     "label": "Cell injury timelapse",
+     "url": "practice.html#l2-time"
+    },
+    {
+     "label": "Chloroform liver lobule",
+     "url": "practice.html#l2-lobule"
+    },
+    {
+     "label": "Alive or dead?",
+     "url": "practice.html#l2-alive"
+    },
+    {
+     "label": "Same change, different names",
+     "url": "practice.html#l2-names"
+    },
+    {
+     "label": "Lab 2 quiz",
+     "url": "practice.html#l2-quiz"
+    }
+   ],
+   "turnIn": "Turn in your completed handout as your instructor directs."
+  },
+  {
+   "id": 3,
+   "title": "Necrosis",
+   "instructors": "TMB",
+   "date": "2027-02-03",
+   "intro": "Your instructor introduces the topic, then you work through the specimens at the stations and complete the handout.",
+   "objectives": [
+    "Name and describe each type of necrosis, and how they are related and differ.",
+    "List the expected fate or resolution of each lesion examined grossly.",
+    "List macroscopic and microscopic characteristics of necrotic tissue."
+   ],
+   "handout": "handouts/lab-03-necrosis.docx",
+   "practice": [
+    {
+     "label": "Types of necrosis",
+     "url": "practice.html#l3-types"
+    },
+    {
+     "label": "Renal infarct timelapse",
+     "url": "practice.html#l3-infarct"
+    },
+    {
+     "label": "Necrosis vs. apoptosis",
+     "url": "practice.html#l3-apop"
+    },
+    {
+     "label": "Erosion vs. ulcer",
+     "url": "practice.html#l3-epi"
+    },
+    {
+     "label": "Pancreatitis cascade",
+     "url": "practice.html#l3-pancreas"
+    },
+    {
+     "label": "Lab 3 cases",
+     "url": "practice.html#l3-cases"
+    },
+    {
+     "label": "Lab 3 quiz",
+     "url": "practice.html#l3-quiz"
+    }
+   ],
+   "turnIn": "Turn in your completed handout as your instructor directs."
+  },
+  {
+   "id": 4,
+   "title": "Cell Adaptations, Accumulations, Calcification",
+   "instructors": "EC",
+   "date": "2027-02-10",
+   "intro": "Your instructor introduces the topic, then you work through the specimens at the stations and complete the handout.",
+   "objectives": [
+    "Describe specimens with CLASS-C and tell lesions from normal variation.",
+    "Recognize atrophy, hypertrophy, hyperplasia, metaplasia and dysplasia.",
+    "Link chronic injury (nutrition, workload, hormones) to each adaptation.",
+    "Describe lipid and glycogen accumulations, grossly and microscopically.",
+    "Explain how accumulations affect cell health.",
+    "Differentiate dystrophic from metastatic calcification.",
+    "Identify exogenous and endogenous pigments."
+   ],
+   "handout": "",
+   "practice": [
+    {
+     "label": "Adaptation simulator",
+     "url": "practice.html#l4-adapt"
+    },
+    {
+     "label": "Hyperthyroid cat",
+     "url": "practice.html#l4-heart"
+    },
+    {
+     "label": "Pressure atrophy: hydrocephalus",
+     "url": "practice.html#l4-hydro"
+    },
+    {
+     "label": "Lipid vs. glycogen",
+     "url": "practice.html#l4-lipid"
+    },
+    {
+     "label": "Dystrophic or metastatic calcification?",
+     "url": "practice.html#l4-calc"
+    },
+    {
+     "label": "Pigments",
+     "url": "practice.html#l4-pig"
+    },
+    {
+     "label": "CHHANGS",
+     "url": "practice.html#l4-chhangs"
+    },
+    {
+     "label": "Lab 4 quiz",
+     "url": "practice.html#l4-quiz"
+    }
+   ],
+   "turnIn": "Turn in your completed handout as your instructor directs."
+  },
+  {
+   "id": 5,
+   "title": "Circulatory Disturbances",
+   "instructors": "EC",
+   "date": "2027-02-24",
+   "intro": "Your instructor introduces the topic, then you work through the specimens at the stations and complete the handout.",
+   "objectives": [
+    "Identify the gross features of subcutaneous and pulmonary edema.",
+    "Contrast local and generalized edema and relate them to cardiac or protein-losing disease.",
+    "Tell active hyperemia from passive congestion, grossly and hemodynamically.",
+    "Describe Virchow's triad and how it leads to an antemortem thrombus.",
+    "Distinguish an antemortem thrombus from a postmortem clot.",
+    "Recognize petechiae, ecchymoses and hematomas, and how platelet or coagulation defects cause them.",
+    "Explain infarction and recognize pale and hemorrhagic infarcts.",
+    "Relate venous obstruction (torsion, intussusception, strangulation) to venous infarction.",
+    "Define embolism and explain septic vs. bland emboli."
+   ],
+   "handout": "",
+   "practice": [],
+   "turnIn": "Turn in your completed handout as your instructor directs."
+  },
+  {
+   "id": 6,
+   "title": "Acute Inflammation",
+   "instructors": "TMB",
+   "date": "2027-03-03",
+   "intro": "Your instructor introduces the topic, then you work through the specimens at the stations and complete the handout.",
+   "objectives": [
+    "Recognize acute inflammation by gross and microscopic examination of tissues.",
+    "Classify inflammatory lesions on the basis of gross and microscopic features.",
+    "Practice formulating a morphologic diagnosis."
+   ],
+   "handout": "handouts/lab-06-acute-inflammation.pdf",
+   "practice": [],
+   "turnIn": "Turn in your completed handout as your instructor directs."
+  },
+  {
+   "id": 7,
+   "title": "Chronic Inflammation",
+   "instructors": "TMB",
+   "date": "2027-03-10",
+   "intro": "Your instructor introduces the topic, then you work through the specimens at the stations and complete the handout.",
+   "objectives": [
+    "State under what circumstances inflammation becomes chronic.",
+    "Contrast acute and chronic inflammatory lesions by their gross and microscopic features.",
+    "Explain the difference between fibrinous and fibrous, especially for adhesions, and the fate of each."
+   ],
+   "handout": "handouts/lab-07-chronic-inflammation.docx",
+   "practice": [],
+   "turnIn": "Turn in your completed handout as your instructor directs."
+  },
+  {
+   "id": 8,
+   "title": "Neoplasia I",
+   "instructors": "TMB",
+   "date": "2027-03-31",
+   "intro": "Your instructor introduces the topic, then you work through the specimens at the stations and complete the handout.",
+   "objectives": [
+    "Name neoplasms, both benign and malignant.",
+    "Use CHHANGS to tell neoplasia from other masses.",
+    "List the features that suggest benign versus malignant behavior."
+   ],
+   "handout": "",
+   "practice": [],
+   "turnIn": "Turn in your completed handout as your instructor directs."
+  },
+  {
+   "id": 9,
+   "title": "Neoplasia II and Congenital Defects",
+   "instructors": "EC",
+   "date": "2027-04-07",
+   "intro": "Your instructor introduces the topic, then you work through the specimens at the stations and complete the handout.",
+   "objectives": [
+    "Distinguish primary from metastatic neoplasms, grossly and microscopically.",
+    "Describe lymphatic, hematogenous and transcoelomic spread.",
+    "Contrast the direct effects of a mass with paraneoplastic syndromes.",
+    "Characterize malignancy: infiltrative growth, anaplasia, pleomorphism and mitotic figures.",
+    "Name neoplasms by tissue of origin and behavior.",
+    "Differentiate genetic from congenital defects.",
+    "Define a teratogen and its role in developmental pathology.",
+    "List the three main categories of developmental anomalies."
+   ],
+   "handout": "",
+   "practice": [],
+   "turnIn": "Turn in your completed handout as your instructor directs."
+  },
+  {
+   "id": 10,
+   "title": "Neuropathology",
+   "instructors": "TMB",
+   "date": "2027-04-21",
+   "intro": "Your instructor introduces the topic, then you work through the specimens at the stations and complete the handout.",
+   "objectives": [
+    "Describe, in general terms, lesions of the central and peripheral nervous system.",
+    "Produce morphologic diagnoses for lesions in the nervous system."
+   ],
+   "handout": "handouts/lab-10-neuropathology.docx",
+   "practice": [],
+   "turnIn": "Turn in your completed handout as your instructor directs."
+  },
+  {
+   "id": 11,
+   "title": "Hepatobiliary Pathology",
+   "instructors": "EC",
+   "date": "2027-04-28",
+   "intro": "Your instructor introduces the topic, then you work through the specimens at the stations and complete the handout.",
+   "objectives": [
+    "Recognize hepatic lipidosis and explain its pathogenesis.",
+    "Build a differential list for diffuse hepatomegaly.",
+    "Interpret an enhanced reticular (lobular) pattern and list its differentials.",
+    "Diagnose end-stage liver (cirrhosis) and explain how ascites develops.",
+    "Characterize cholangiocarcinoma, hepatocellular carcinoma and metastatic disease.",
+    "Recognize hepatic histoplasmosis, omphalophlebitis and necrosuppurative hepatitis."
+   ],
+   "handout": "",
+   "practice": [],
+   "turnIn": "Turn in your completed handout as your instructor directs."
+  },
+  {
+   "id": 12,
+   "title": "Pancreatic Pathology",
+   "instructors": "EC",
+   "date": "2027-05-05",
+   "intro": "Your instructor introduces the topic, then you work through the specimens at the stations and complete the handout.",
+   "objectives": [
+    "Describe gross lesions of the pancreas, mesentery and intestinal serosa with CLASS-C.",
+    "Use lesion distribution to separate localized insults from systemic or chronic processes.",
+    "Write morphologic diagnoses for acute necrohemorrhagic pancreatitis, chronic fibrosing pancreatitis and fat necrosis.",
+    "Outline the autodigestion cascade of acute pancreatitis.",
+    "Explain how chronic pancreatitis progresses to fibrosis and pseudolobules.",
+    "Predict the outcomes of end-stage pancreatic disease: exocrine pancreatic insufficiency and diabetes mellitus.",
+    "Tell neoplasia from inflammation grossly and recognize signs of malignancy."
+   ],
+   "handout": "",
+   "practice": [],
+   "turnIn": "Turn in your completed handout as your instructor directs."
+  }
+ ],
+ "exams": [
+  {
+   "id": 1,
+   "title": "Exam 1",
+   "date": "2027-02-17",
+   "time": "During the lab period",
+   "covers": "Labs 1–4 and Lectures 1–8",
+   "labs": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "lectures": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "practice": [
+    {
+     "label": "Exam 1 practice questions",
+     "url": "practice.html#exam1"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": 2,
+   "title": "Exam 2",
+   "date": "2027-03-24",
+   "time": "During the lab period",
+   "covers": "Labs 1–7 and Lectures 1–16",
+   "labs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "lectures": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "practice": [],
+   "notes": ""
+  },
+  {
+   "id": 3,
+   "title": "Exam 3",
+   "date": "2027-04-14",
+   "time": "During the lab period",
+   "covers": "Labs 1–9 and Lectures 1–21",
+   "labs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "lectures": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "practice": [
+    {
+     "label": "Lecture 22: Exam 3 Review slides",
+     "url": "#lecture-22"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": 4,
+   "title": "Final Exam",
+   "date": "2027-05-12",
+   "time": "1:00–4:00 pm",
+   "covers": "Comprehensive: all labs and lectures",
+   "labs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "lectures": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "practice": [
+    {
+     "label": "Lecture 29: Final Exam Review slides",
+     "url": "#lecture-29"
+    }
+   ],
+   "notes": "Tentative date. Check Canvas for the confirmed date and room."
+  }
+ ],
+ "resources": [
+  {
+   "title": "How to write a CLASS-C description",
+   "url": "resources/class-c-description-guide.pdf",
+   "note": "Guide to describing gross lesions (PDF)."
+  },
+  {
+   "title": "Lab practice stations",
+   "url": "practice.html",
+   "note": "Animated, interactive practice for Labs 1–4, plus Exam 1 practice questions."
+  },
+  {
+   "title": "Morphologic Diagnosis Toolkit",
+   "url": "",
+   "note": "Link to be added."
+  },
+  {
+   "title": "Supplemental teaching: liver and pancreas",
+   "url": "",
+   "note": "Link to be added."
+  }
+ ],
+ "admin": {
+  "owner": "Divya-Suresh-24",
+  "repo": "Pathology",
+  "branch": "main"
+ }
+}
