@@ -1,16 +1,42 @@
-# VPTH 7342 Lab Studio
+# VPTH 7342 Anatomic Pathology I: course site
 
-Animated, interactive practice stations and quizzes for VPTH 7342 Anatomic Pathology I, Labs 1–4:
-
-1. Describing lesions (distribution, CLASS-C)
-2. Acute cell swelling
-3. Necrosis
-4. Adaptations, accumulations and calcification
-
-Plus a mixed Exam 1 practice set.
+Lectures, podcasts, lab handouts and lab practice for VPTH 7342 at the Iowa State University College of Veterinary Medicine.
 
 **Open the site:** https://divya-suresh-24.github.io/Pathology/
 
-The whole site is one self-contained file, `index.html`. To update it, replace that file and commit; GitHub Pages republishes in about a minute.
+## What is where
 
-Content is drawn from the course lab keys (Drs. Bell and Cassmann), the CLASS-C guide, and Zachary, *Pathologic Basis of Veterinary Disease*, 7th ed., Ch. 1. All illustrations are original schematics.
+| File | What it is |
+|---|---|
+| `index.html`, `assets/` | The course site: all weeks, week pages, lecture pages, lab pages, exams, resources |
+| `content.json` | All course content: titles, dates, objectives, links, flashcards, quizzes |
+| `admin.html` | Instructor tools for editing `content.json` and replacing handouts |
+| `handouts/` | Student lab handouts (never put answer keys here; the site is public) |
+| `practice.html` | Interactive practice stations for Labs 1–4 and Exam 1 practice |
+| `resources/` | Course-wide files such as the CLASS-C guide |
+
+## Updating the site each year
+
+Open **Instructor tools** (link at the bottom of the site menu, or `admin.html`).
+
+1. Create a GitHub fine-grained token for this repository with **Contents: Read and write**.
+2. Paste it into Instructor tools and choose **Connect**.
+3. Edit the course, weeks, lectures, labs, exams and resources. Replace a lab handout by choosing a new Word or PDF file.
+4. Choose **Save changes to the site**. The site updates in about a minute.
+
+Text formats used in Instructor tools:
+
+- Flashcards: one per line, `term | answer`
+- Quiz: one block per question, separated by a blank line
+
+```
+Q: Which type of necrosis is typical of the CNS?
+- Coagulative
+* Liquefactive
+- Caseous
+Why: The CNS lacks a fibrous interstitium and is rich in lytic enzymes.
+```
+
+## Moving to the Vet Med server
+
+The site is plain static files. Copy the whole folder to the server. On the server, edit in Instructor tools without connecting, choose **Download content.json**, and replace the file on the server (put new handouts in `handouts/` and use the same file name the lab page links to).
