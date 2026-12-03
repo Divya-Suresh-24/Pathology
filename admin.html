@@ -37,7 +37,7 @@ details.sec[open]>summary{margin-bottom:12px}
 </style>
 </head>
 <body>
-<div class="adm">
+<div class="adm" role="main">
   <div class="banner"><div class="isu"><b>IOWA STATE UNIVERSITY</b><span>College of Veterinary Medicine</span></div><div class="div"></div><div class="ttl"><b>VPTH 7342 · Instructor tools</b><span>Update the course site each year</span></div></div>
   <p><a href="index.html">← Back to the course site</a></p>
   <h1>Instructor tools</h1>
@@ -74,13 +74,13 @@ details.sec[open]>summary{margin-bottom:12px}
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let C = null, sha = null, connected = false, dirty = false, tab = 'lectures', sel = { lectures: 1, labs: 1, exams: 1 };
-const uploads = {}; // lab id -> File
+const uploads = {}; // 'lab:3' | 'pod:12' | 'tr:12' -> File
 const ss = { get(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} } };
 
 function setDirty(v = true) {
   dirty = v; $('#status').hidden = false;
   const n = Object.keys(uploads).length;
-  $('#status-msg').textContent = dirty ? `Unsaved changes${n ? ` (including ${n} new handout file${n > 1 ? 's' : ''})` : ''}.` : 'All changes saved.';
+  $('#status-msg').textContent = dirty ? `Unsaved changes${n ? ` (including ${n} new file${n > 1 ? 's' : ''} to upload)` : ''}.` : 'All changes saved.';
   $('#save').disabled = !connected;
   $('#save').title = connected ? '' : 'Connect with a token to save directly to the site';
 }
@@ -185,11 +185,13 @@ function render() {
       <div class="grid2">${field('l-title', 'Title', l.title)}${field('l-date', 'Date', l.date, 'date')}${field('l-ins', 'Instructor', l.instructors, 'text', instrHelp())}${field('l-read', 'Reading', l.reading, 'text', 'For example: PBVD pp. 30–36')}</div>
       ${area('l-intro', 'Introduction', l.intro, 'Optional short paragraph. Leave a blank line between paragraphs.')}
       ${area('l-obj', 'Learning objectives', (l.objectives || []).join('\n'), 'One per line.')}
-      <div class="grid2">${field('l-slides', 'Slides link', l.slides, 'url', 'Canvas or Box link')}${field('l-rec', 'Recording link', l.recording, 'url', 'Echo360 link')}${field('l-pod', 'Podcast link', l.podcast, 'url', 'Box link, or a direct link to an audio file to play it on the page')}${field('l-tr', 'Transcript link', l.transcript, 'url')}</div>
+      <div class="grid2">${field('l-slides', 'Slides link', l.slides, 'url', 'Canvas or Box link')}${field('l-rec', 'Recording link', l.recording, 'url', 'Echo360 link')}${field('l-pod', 'Podcast', l.podcast, 'text', 'An uploaded audio file plays on the page. An Echo360 or Box link is embedded in a player.')}${field('l-tr', 'Transcript', l.transcript, 'text', 'An uploaded .txt or .vtt file is shown on the page and can be downloaded.')}</div>
+      <div class="grid2">${fileField('pod', l.id, 'Upload the podcast audio', 'MP3 or M4A, up to 25 MB (about 40 minutes at 96 kbps). Export WAV files as MP3 first.', '.mp3,.m4a,.aac,.ogg')}${fileField('tr', l.id, 'Upload the transcript', 'Plain text (.txt) or captions (.vtt) show on the page; Word or PDF are offered as a download.', '.txt,.vtt,.docx,.pdf')}</div>
       ${area('l-fc', 'Flashcards', pairsToText(l.flashcards, 'front', 'back'), 'One card per line: term | answer', 'tall')}
       ${area('l-quiz', 'Quiz', quizToText(l.quiz), 'One question per block, with a blank line between blocks. Start the question with Q:, each wrong answer with -, the right answer with *, and the explanation with Why:', 'tall')}
       <p class="help" id="quiz-msg"></p></div>`;
     $('#pick').onchange = e => { sel.lectures = +e.target.value; render(); };
+    wireFile('pod', l.id, 25); wireFile('tr', l.id, 10);
     bind({ 'l-title': v => l.title = v, 'l-date': v => l.date = v, 'l-ins': v => l.instructors = v, 'l-read': v => l.reading = v, 'l-intro': v => l.intro = v,
       'l-obj': v => l.objectives = lines(v), 'l-slides': v => l.slides = v.trim(), 'l-rec': v => l.recording = v.trim(), 'l-pod': v => l.podcast = v.trim(), 'l-tr': v => l.transcript = v.trim(),
       'l-fc': v => l.flashcards = textToPairs(v, 'front', 'back').filter(x => x.front && x.back),
@@ -197,7 +199,7 @@ function render() {
   }
   if (tab === 'labs') {
     const L = C.labs.find(x => x.id === sel.labs) || C.labs[0];
-    const up = uploads[L.id];
+    const up = uploads['lab:' + L.id];
     p.innerHTML = `<div class="sec stack">${picker('labs', C.labs, x => `Lab ${x.id} · ${x.title}`)}
       <div class="grid2">${field('b-title', 'Title', L.title)}${field('b-date', 'Date', L.date, 'date')}${field('b-ins', 'Instructor', L.instructors, 'text', instrHelp())}</div>
       ${area('b-intro', 'Introduction', L.intro)}
@@ -212,9 +214,9 @@ function render() {
     $('#pick').onchange = e => { sel.labs = +e.target.value; render(); };
     bind({ 'b-title': v => L.title = v, 'b-date': v => L.date = v, 'b-ins': v => L.instructors = v, 'b-intro': v => L.intro = v, 'b-obj': v => L.objectives = lines(v),
       'b-practice': v => L.practice = textToPairs(v, 'label', 'url').filter(x => x.label), 'b-turn': v => L.turnIn = v });
-    $('#b-file').onchange = e => { const f = e.target.files[0]; if (!f) return; if (f.size > 50 * 1048576) { alertBox('That file is over 50 MB. Compress the images in Word (File → Compress Pictures) and try again.'); return; } uploads[L.id] = f; setDirty(); render(); };
-    if ($('#cancel-up')) $('#cancel-up').onclick = () => { delete uploads[L.id]; setDirty(); render(); };
-    if ($('#rm-handout')) $('#rm-handout').onclick = () => { L.handout = ''; L.handoutPage = ''; delete uploads[L.id]; setDirty(); render(); };
+    $('#b-file').onchange = e => { const f = e.target.files[0]; if (!f) return; if (f.size > 50 * 1048576) { alertBox('That file is over 50 MB. Compress the images in Word (File → Compress Pictures) and try again.'); return; } uploads['lab:' + L.id] = f; setDirty(); render(); };
+    if ($('#cancel-up')) $('#cancel-up').onclick = () => { delete uploads['lab:' + L.id]; setDirty(); render(); };
+    if ($('#rm-handout')) $('#rm-handout').onclick = () => { L.handout = ''; L.handoutPage = ''; delete uploads['lab:' + L.id]; setDirty(); render(); };
   }
   if (tab === 'exams') {
     const e = C.exams.find(x => x.id === sel.exams) || C.exams[0];
@@ -233,6 +235,16 @@ function render() {
   }
 }
 function bind(map) { Object.entries(map).forEach(([id, fn]) => { const el = document.getElementById(id); if (!el) return; el.addEventListener('input', () => { fn(el.value); setDirty(); }); }); }
+
+function fileField(kind, id, label, help, accept) {
+  const f = uploads[kind + ':' + id];
+  return `<div class="f"><label class="f" style="margin:0">${label}<small>${help}${connected ? '' : ' Connect first to upload files.'}</small><input type="file" id="${kind}-file" accept="${accept}"${connected ? '' : ' disabled'}></label>${f ? `<p class="help">Ready to upload: <b>${esc(f.name)}</b> <button class="btn alt" type="button" id="${kind}-cancel">Cancel</button></p>` : ''}</div>`;
+}
+function wireFile(kind, id, maxMB) {
+  const i = $('#' + kind + '-file'); if (!i) return;
+  i.onchange = e => { const f = e.target.files[0]; if (!f) return; if (f.size > maxMB * 1048576) { alertBox(`That file is over ${maxMB} MB. ${kind === 'pod' ? 'Export it as MP3 at 64–96 kbps and try again, or post it on Echo360 and paste the link.' : 'Save it as plain text and try again.'}`); i.value = ''; return; } uploads[kind + ':' + id] = f; setDirty(); render(); };
+  const c = $('#' + kind + '-cancel'); if (c) c.onclick = () => { delete uploads[kind + ':' + id]; setDirty(); render(); };
+}
 function alertBox(t) { $('#status').hidden = false; $('#status-msg').textContent = t; }
 
 /* ---------- save / download ---------- */
@@ -240,18 +252,25 @@ const slug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^
 $('#download').addEventListener('click', () => {
   const blob = new Blob([JSON.stringify(C, null, 1)], { type: 'application/json' });
   const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'content.json'; document.body.appendChild(a); a.click(); a.remove();
-  if (Object.keys(uploads).length) alertBox('Downloaded content.json. New handout files are not included in the download; upload them to the handouts folder yourself.');
+  if (Object.keys(uploads).length) alertBox('Downloaded content.json. New files (handouts, podcasts, transcripts) are not included in the download; copy them to the server yourself.');
 });
 $('#save').addEventListener('click', async () => {
   if (!connected) return;
   const btn = $('#save'); btn.disabled = true;
   try {
-    for (const [id, f] of Object.entries(uploads)) {
-      const L = C.labs.find(x => x.id === +id); const ext = f.name.split('.').pop().toLowerCase();
-      const path = `handouts/lab-${String(id).padStart(2, '0')}-${slug(L.title)}.${ext}`;
+    for (const [key, f] of Object.entries(uploads)) {
+      const [kind, idS] = key.split(':'), id = +idS, nn = String(id).padStart(2, '0'), ext = f.name.split('.').pop().toLowerCase();
       $('#status-msg').textContent = `Uploading ${f.name}…`;
-      await putFile(path, await fileToB64(f), `Update Lab ${id} handout (instructor tools)`);
-      L.handout = path; L.handoutPage = ''; delete uploads[id];
+      if (kind === 'lab') {
+        const L = C.labs.find(x => x.id === id); const path = `handouts/lab-${nn}-${slug(L.title)}.${ext}`;
+        await putFile(path, await fileToB64(f), `Update Lab ${id} handout (instructor tools)`);
+        L.handout = path; L.handoutPage = '';
+      } else {
+        const l = C.lectures.find(x => x.id === id); const path = `${kind === 'pod' ? 'podcasts' : 'transcripts'}/lecture-${nn}.${ext}`;
+        await putFile(path, await fileToB64(f), `Update Lecture ${id} ${kind === 'pod' ? 'podcast' : 'transcript'} (instructor tools)`);
+        if (kind === 'pod') l.podcast = path; else l.transcript = path;
+      }
+      delete uploads[key];
     }
     $('#status-msg').textContent = 'Saving content…';
     const r = await gh('contents/content.json', { method: 'PUT', body: JSON.stringify({ message: 'Update course content (instructor tools)', content: textToB64(JSON.stringify(C, null, 1)), branch: cfg().branch, sha: sha || await getSha('content.json') }) });
