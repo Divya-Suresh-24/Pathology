@@ -1,0 +1,412 @@
+{
+ "lab": 6,
+ "title": "Acute Inflammation",
+ "instructor": "Dr. Todd M. Bell",
+ "date": "2027-03-03",
+ "course": "VPTH 7342 Anatomic Pathology I",
+ "term": "Spring 2027",
+ "objectives": [
+  "Recognize acute inflammation by gross and microscopic examination.",
+  "Classify inflammatory lesions by their gross and microscopic features.",
+  "Practice writing morphologic diagnoses."
+ ],
+ "blocks": [
+  {
+   "kind": "section",
+   "title": "Distribution exercise",
+   "text": [
+    "Write the distribution pattern of the lesions in each image."
+   ]
+  },
+  {
+   "kind": "figs",
+   "figs": [
+    {
+     "src": "handouts/img/lab-06/01.jpg",
+     "cap": "Image A",
+     "w": 565,
+     "h": 452
+    },
+    {
+     "src": "handouts/img/lab-06/02.jpg",
+     "cap": "Image B",
+     "w": 670,
+     "h": 580
+    },
+    {
+     "src": "handouts/img/lab-06/03.jpg",
+     "cap": "Image C",
+     "w": 883,
+     "h": 524
+    },
+    {
+     "src": "handouts/img/lab-06/04.jpg",
+     "cap": "Image D",
+     "w": 470,
+     "h": 624
+    },
+    {
+     "src": "handouts/img/lab-06/05.jpg",
+     "cap": "Image E",
+     "w": 896,
+     "h": 672
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "title": "Gross specimens",
+   "text": [
+    "Describe each lesion with CLASS-C (color, location, appearance, shape, size, consistency) and give its distribution (focal, multifocal, multifocal to coalescing, locally extensive, diffuse). Always start with the organ or tissue: [Organ/location] + [distribution] + [CLASS-C attributes].",
+    "Morphologic diagnosis: organ, then degree, duration, distribution, exudate, modifier and tissue (DDDEMT)."
+   ]
+  },
+  {
+   "kind": "case",
+   "title": "Case 1: Canine",
+   "id": "Canine 11",
+   "history": "Golden retriever with a 1-day history of vomiting, lethargy and not acting right.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-06/06.jpg",
+     "cap": "Case 1",
+     "w": 1113,
+     "h": 741
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "What is the medical term for inflammation of the small intestine?",
+    "Give a morphologic diagnosis (DDDEMT).",
+    "What is an exudate? List its characteristics.",
+    "This is an acute process. Which cells and proteins would you expect in the tissue and the exudate?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 2: Bovine",
+   "id": "15H2204",
+   "history": "2-week-old male Red Angus calf with lethargy and depression. Septicemia was suspected.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-06/07.jpg",
+     "cap": "Case 2, image 1",
+     "w": 893,
+     "h": 724
+    },
+    {
+     "src": "handouts/img/lab-06/08.jpg",
+     "cap": "Case 2, image 2",
+     "w": 884,
+     "h": 738
+    },
+    {
+     "src": "handouts/img/lab-06/09.jpg",
+     "cap": "Case 2, cut section",
+     "w": 836,
+     "h": 583
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "What are the medical terms for inflammation of the meninges and of the ventricles?",
+    "Give a morphologic diagnosis.",
+    "Why are the sulci not clearly seen?",
+    "The meninges are diffusely bright red with prominent vessels. Why are the vessels engorged?",
+    "Propose a pathogenesis."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 3: Ovine",
+   "id": "17H2373",
+   "history": "14-week-old castrated male show lamb with suspected urethral obstruction and preputial rupture. He stood with hind legs far apart, had a fever (105 °F) and fast breathing, and the preputial region was markedly swollen and warm. At necropsy, viscous straw-colored fluid was in the abdomen.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-06/10.jpg",
+     "cap": "Case 3, abdomen",
+     "w": 1299,
+     "h": 736
+    },
+    {
+     "src": "handouts/img/lab-06/11.jpg",
+     "cap": "Case 3, image 2",
+     "w": 1041,
+     "h": 645
+    },
+    {
+     "src": "handouts/img/lab-06/12.jpg",
+     "cap": "Case 3, urethra",
+     "w": 771,
+     "h": 443
+    },
+    {
+     "src": "handouts/img/lab-06/13.jpg",
+     "cap": "Case 3, bladder",
+     "w": 1333,
+     "h": 891
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Recall last week's lab: what are the 4 mechanisms of edema formation?",
+    "Describe the lesion(s).",
+    "What terms describe inflammation of the bladder and of the urethra?",
+    "Give morphologic diagnoses.",
+    "What is the shaggy, friable, tan material in the lumen of the urethra?",
+    "Which inflammatory cells do you expect in the urethra?",
+    "Propose a pathogenesis: why is the urethra inflamed?"
+   ],
+   "after": [
+    {
+     "text": "Damage from uroliths can extend up the urinary tract to the kidney. Below is this lamb's kidney.",
+     "figs": [
+      {
+       "src": "handouts/img/lab-06/14.jpg",
+       "cap": "Case 3, kidney",
+       "w": 1152,
+       "h": 864
+      }
+     ],
+     "qs": [
+      "Propose a pathogenesis for the kidney changes. Why is the renal pelvis dilated, and why is there hemorrhage in the cortex and medulla?"
+     ]
+    }
+   ],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 4: Feline",
+   "id": "16M861",
+   "history": "5-month-old kitten with an unknown history.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-06/15.jpg",
+     "cap": "Case 4",
+     "w": 1060,
+     "h": 871
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give morphologic diagnoses.",
+    "Name the shaggy, friable material on the pleural surface.",
+    "How did this material get onto the surface of the lung?",
+    "The pleural space was filled with fibrinopurulent fluid (fibrin and neutrophils). What is the term for a pleural space filled with purulent fluid?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 5: Porcine",
+   "id": "Porcine 92",
+   "history": "12-week-old pig with wasting, dyspnea and cyanosis. In the herd: fluctuating fever, inappetence, depression and shifting lameness.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-06/16.jpg",
+     "cap": "Case 5, heart",
+     "w": 1114,
+     "h": 806
+    },
+    {
+     "src": "handouts/img/lab-06/17.jpg",
+     "cap": "Case 5, heart, closer view",
+     "w": 997,
+     "h": 746
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "What is the term for inflammation of serosal membranes (pericardium, pleura, peritoneum)?",
+    "Give a morphologic diagnosis.",
+    "What is the most likely cause of fibrinous inflammation of serous membranes?"
+   ],
+   "after": [
+    {
+     "text": "This pig also had swollen joints. Opened at necropsy, they looked like this.",
+     "figs": [
+      {
+       "src": "handouts/img/lab-06/18.jpg",
+       "cap": "Case 5, joint",
+       "w": 697,
+       "h": 836
+      }
+     ],
+     "qs": [
+      "Describe what you see.",
+      "What are the terms for inflammation of the synovial membrane and of the joint?",
+      "Give a morphologic diagnosis for the joint."
+     ]
+    }
+   ],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 6: Bovine",
+   "id": "Bovine 206",
+   "history": "4-year-old Holstein cow that calved a few weeks ago with considerable complications.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-06/19.jpg",
+     "cap": "Case 6, reproductive tract",
+     "w": 1222,
+     "h": 916
+    },
+    {
+     "src": "handouts/img/lab-06/20.jpg",
+     "cap": "Case 6, opened",
+     "w": 1232,
+     "h": 924
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Name the lesion (give a morphologic diagnosis if you can).",
+    "What is the material in the uterine lumen? What type of inflammation is this?",
+    "How do inflammatory cells get into the uterus?",
+    "Propose a pathogenesis for this lesion in a cow."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "section",
+   "title": "Histopathology",
+   "text": []
+  },
+  {
+   "kind": "case",
+   "title": "VP 045: Lung, bovine",
+   "id": null,
+   "history": null,
+   "figs": [
+    {
+     "src": "handouts/img/lab-06/21.jpg",
+     "cap": "VP 045, low magnification",
+     "w": 967,
+     "h": 844
+    },
+    {
+     "src": "handouts/img/lab-06/22.jpg",
+     "cap": "VP 045, alveoli",
+     "w": 700,
+     "h": 584
+    }
+   ],
+   "text": [
+    "The interlobular septa are widely expanded by exudate, and many alveoli contain cellular exudate. Note the engorged alveolar capillaries (hyperemia) and hemorrhage in some areas. The tangled eosinophilic fibrillar material in the septa is fibrin mixed with neutrophils."
+   ],
+   "qs": [
+    "Are there fibrin thrombi in septal lymphatics? How does this affect exudation?",
+    "Give a histomorphologic diagnosis.",
+    "Be ready to explain why you chose each part of your diagnosis."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "VP 182: Kidney, foal",
+   "id": null,
+   "history": "Foal born healthy that soon developed fever, was reluctant to stand and died 2 days later.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-06/23.jpg",
+     "cap": "VP 182",
+     "w": 726,
+     "h": 616
+    }
+   ],
+   "text": [
+    "The kidney has scattered lesions in the cortex: some glomeruli and nearby tubules are obliterated by aggregates of inflammatory cells. Many glomeruli also contain basophilic aggregates of small particles, which are bacterial colonies trapped and growing in capillaries. The bacteria are suspected to have entered the blood through an umbilicus contaminated around the time of birth."
+   ],
+   "qs": [
+    "What are these inflammatory cells, and what do they imply about duration?",
+    "Are these postmortem bacteria, or are they important in the pathogenesis? Why?",
+    "What would you call bacteria entering and circulating in the blood?",
+    "Give a morphologic diagnosis."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "VPTH 342/13H3166C: Umbilicus, calf",
+   "id": null,
+   "history": "2-week-old Holstein calf.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-06/24.jpg",
+     "cap": "13H3166C, umbilical vessel",
+     "w": 999,
+     "h": 556
+    }
+   ],
+   "text": [
+    "Note the thrombus in the umbilical vein, an example of physiologically normal thrombus formation. Look for the vessel wall, the luminal thrombus, lines of Zahn and fibrin."
+   ],
+   "qs": [],
+   "after": [],
+   "table": null
+  }
+ ],
+ "quickref": [
+  {
+   "title": "CLASS-C",
+   "items": [
+    "Color",
+    "Location (and distribution)",
+    "Appearance of surface and cut surface",
+    "Shape",
+    "Size (metric)",
+    "Consistency and texture"
+   ]
+  },
+  {
+   "title": "Distribution",
+   "items": [
+    "Focal",
+    "Multifocal",
+    "Multifocal to coalescing",
+    "Locally extensive",
+    "Diffuse"
+   ]
+  },
+  {
+   "title": "Morphologic diagnosis (DDDEMT)",
+   "items": [
+    "Organ, then: degree (severity)",
+    "Duration",
+    "Distribution",
+    "Exudate",
+    "Modifier",
+    "Tissue (the -itis word)"
+   ]
+  },
+  {
+   "title": "CHHANGS: differentials for a lump or bump",
+   "items": [
+    "Cyst: fluid-filled pocket lined by epithelium",
+    "Hematoma: localized collection of blood in a tissue",
+    "Hyperplasia: non-neoplastic increase in normal cells",
+    "Abscess: localized collection of pus",
+    "Neoplasia: uncontrolled cell growth",
+    "Granuloma: chronic inflammation dominated by macrophages",
+    "Seroma: sterile fluid in a pocket or tissue plane"
+   ]
+  }
+ ],
+ "docx": "handouts/lab-06-acute-inflammation.docx"
+}

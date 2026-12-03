@@ -1,0 +1,229 @@
+{
+ "lab": 5,
+ "title": "Circulatory Disturbances",
+ "instructor": "Dr. Eric Cassmann",
+ "date": "2027-02-24",
+ "course": "VPTH 7342 Anatomic Pathology I",
+ "term": "Spring 2027",
+ "objectives": [
+  "Identify the gross features of subcutaneous and pulmonary edema.",
+  "Contrast local and generalized edema and relate signs such as ventral edema to cardiac or protein-losing disease.",
+  "Differentiate active hyperemia from passive congestion and explain the hemodynamic difference.",
+  "Describe Virchow's triad and how it leads to an antemortem thrombus.",
+  "Distinguish an antemortem thrombus from a postmortem clot by gross features.",
+  "Define and recognize petechiae, ecchymoses and hematomas, and explain how platelet or coagulation defects cause them.",
+  "Explain the pathogenesis of infarction and recognize pale and hemorrhagic infarcts.",
+  "Relate venous obstruction (torsion, intussusception, strangulation) to venous infarction.",
+  "Define embolism and explain the significance of septic versus bland emboli."
+ ],
+ "blocks": [
+  {
+   "kind": "section",
+   "title": "Gross specimens",
+   "text": [
+    "Describe each lesion with CLASS-C (color, location, appearance, shape, size, consistency) and give its distribution (focal, multifocal, multifocal to coalescing, locally extensive, diffuse). Always start with the organ or tissue: [Organ/location] + [distribution] + [CLASS-C attributes]."
+   ]
+  },
+  {
+   "kind": "case",
+   "title": "Case 1: Equine",
+   "id": "07H5226",
+   "history": "Horse with colic.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "What do you expect to happen to the mesenteric arteries and veins supplying these segments of intestine?",
+    "What are three sequelae of the vascular changes you predicted, and why?",
+    "Explain the relationship between venous congestion and venous infarction.",
+    "Name the lesion(s)."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 2: Equine",
+   "id": "Equine 4",
+   "history": "7-month-old castrated male Quarter Horse with a history of colic.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Propose how this lesion developed (pathogenesis).",
+    "What is the significance of this lesion?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 3: Canine",
+   "id": "17H3651",
+   "history": "6-year-old castrated male Rottweiler with lymphadenomegaly, chronic vomiting and ventral edema.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Name the lesion(s).",
+    "What are the 4 mechanisms that can cause this lesion?",
+    "This specimen is from the ventrum. If you saw this lesion on the muzzle of a dog just stung by a bee or vaccinated, which mechanism would you propose?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 4: Canine",
+   "id": "154 / 03H1074",
+   "history": "14-year-old mixed-breed dog with a 1-month history of pleural effusion.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Describe the pathogenesis of this lesion (hint: explain the cause of the color change).",
+    "Name the lesion(s)."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 5: Equine",
+   "id": "22H3274",
+   "history": "17-year-old Quarter Horse gelding.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Name the lesion(s).",
+    "How do arterial infarcts differ from venous infarcts? Why are the infarcts in this case pale?",
+    "Propose a pathogenesis for these lesions (there are many possible causes)."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 6: Canine (picture only)",
+   "id": null,
+   "history": "11-year-old mixed-breed female dog brought to the ER in anaphylactic shock. She did not respond to treatment and was euthanized.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "What are the 3 patterns of hemorrhage you learned in lecture?",
+    "How does hemorrhage occur? What are some causes?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "section",
+   "title": "Histopathology",
+   "text": []
+  },
+  {
+   "kind": "case",
+   "title": "Histo 1: Lung, pig",
+   "id": "VP107",
+   "history": null,
+   "figs": [],
+   "text": [
+    "The alveolar capillaries are engorged with blood, the interlobular septa are expanded and the pleura is raised from the parenchyma. Many alveoli contain pale eosinophilic material. Note the large, irregular, endothelium-lined clear spaces in the interlobular septa."
+   ],
+   "qs": [
+    "What is the pale pink material in the alveoli?",
+    "What are the dilated, endothelium-lined clear spaces in the interlobular septa?",
+    "Give a possible cause of this lung lesion.",
+    "What would this lung look like grossly?",
+    "Give a histomorphologic diagnosis."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Histo 2: Elastic artery",
+   "id": "VP126",
+   "history": null,
+   "figs": [],
+   "text": [
+    "There is chronic focal inflammation of the arterial wall with an attached thrombus. The wall is focally distorted and thickened by granulation tissue and subintimal cellular exudate. The thrombus is made of cellular exudate, fibrin and colonies of coccoid bacteria."
+   ],
+   "qs": [
+    "What could happen if fragments of this thrombus broke free into the lumen? Choose a location (e.g., the right renal artery) and explain the consequences.",
+    "Imagine a thrombus forming at different sites in the circulation. Where would the resulting emboli lodge?",
+    "How would you name this arterial lesion?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Histo 3: Nasal mass, horse",
+   "id": "17H1157",
+   "history": null,
+   "figs": [],
+   "text": [
+    "This mass had been in the nasal cavity for several weeks and caused epistaxis. It is covered by stratified squamous epithelium, although nasal epithelium is normally ciliated pseudostratified columnar.",
+    "Beneath the epithelium, granulation tissue surrounds large numbers of free red blood cells. Many macrophages contain yellow to brown granular pigment, and a brighter yellow pigment lies free or in macrophages. A few areas have dark purple to black granular material (mineral in chronically injured tissue)."
+   ],
+   "qs": [
+    "What is the term for the change in the epithelium?",
+    "What is the term for the free blood in the tissue?",
+    "What is the yellow to brown granular pigment in macrophages, and how did it get there?",
+    "What is the bright yellow pigment called?"
+   ],
+   "after": [],
+   "table": null
+  }
+ ],
+ "quickref": [
+  {
+   "title": "CLASS-C",
+   "items": [
+    "Color",
+    "Location (and distribution)",
+    "Appearance of surface and cut surface",
+    "Shape",
+    "Size (metric)",
+    "Consistency and texture"
+   ]
+  },
+  {
+   "title": "Distribution",
+   "items": [
+    "Focal",
+    "Multifocal",
+    "Multifocal to coalescing",
+    "Locally extensive",
+    "Diffuse"
+   ]
+  },
+  {
+   "title": "Morphologic diagnosis (DDDEMT)",
+   "items": [
+    "Organ, then: degree (severity)",
+    "Duration",
+    "Distribution",
+    "Exudate",
+    "Modifier",
+    "Tissue (the -itis word)"
+   ]
+  },
+  {
+   "title": "CHHANGS: differentials for a lump or bump",
+   "items": [
+    "Cyst: fluid-filled pocket lined by epithelium",
+    "Hematoma: localized collection of blood in a tissue",
+    "Hyperplasia: non-neoplastic increase in normal cells",
+    "Abscess: localized collection of pus",
+    "Neoplasia: uncontrolled cell growth",
+    "Granuloma: chronic inflammation dominated by macrophages",
+    "Seroma: sterile fluid in a pocket or tissue plane"
+   ]
+  }
+ ],
+ "docx": "handouts/lab-05-circulatory-disturbances.docx"
+}

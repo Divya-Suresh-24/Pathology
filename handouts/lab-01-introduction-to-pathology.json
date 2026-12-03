@@ -1,0 +1,219 @@
+{
+ "lab": 1,
+ "title": "Introduction to Pathology: Describing Lesions",
+ "instructor": "Dr. Todd M. Bell",
+ "date": "2027-01-20",
+ "course": "VPTH 7342 Anatomic Pathology I",
+ "term": "Spring 2027",
+ "objectives": [
+  "Hone your skills of observation and description.",
+  "Apply these descriptive skills to lesions."
+ ],
+ "blocks": [
+  {
+   "kind": "note",
+   "title": "Before you start",
+   "text": [],
+   "items": [
+    "Bring your lab coat, name tag and gloves.",
+    "No food or drinks in the lab, ever.",
+    "Schedule: introduction (15 min), rotating stations (60 min), class discussion of descriptions (15 min)."
+   ]
+  },
+  {
+   "kind": "section",
+   "title": "Descriptions in gross pathology",
+   "text": [
+    "At necropsy or biopsy, describe each lesion carefully so you can write complete records and communicate with other professionals. A good description gives an accurate picture of the lesion to someone who was not there. Use CLASS-C so you cover every category."
+   ]
+  },
+  {
+   "kind": "note",
+   "title": "Descriptive terminology",
+   "text": [],
+   "items": [
+    "Shape: ovoid, oval, spherical, conical, elliptical, triangular, flattened, nodular, lobulated, tortuous, discoid, punctate, crateriform, bulbous, wedge-shaped, spindle-shaped, filiform, lace-like, frilled, angular, fungoid, mushroom-shaped, dome-shaped, irregular.",
+    "Color: use precise words and qualify them as dark, bright, light, pale, mottled, streaked or stippled. Describe every color and where it is.",
+    "Consistency (especially cut surfaces): hard, tough, firm, pits on pressure, friable, soft, gelatinous, mucoid, dry, inspissated, caseous, crepitant, turgid, stringy, gritty, granular, pliable, cartilaginous, bony.",
+    "Surface: smooth, rough, nodular, shiny, dull, pitted, ulcerated, covered with (name the exudate), eroded, elevated, depressed, glistening, rugose, scaly.",
+    "Tubular structures: patent, dilated, obstructed, obliterated, narrowed, diverticulate, branched, tortuous. Say whether you mean the serosal or mucosal surface.",
+    "Sometimes useful: odor, weight (e.g., heart compared with body weight), contents of cavities and hollow organs, and the lumen of tubular organs."
+   ]
+  },
+  {
+   "kind": "note",
+   "title": "Sample description",
+   "text": [
+    "This item is roughly spherical and 9 × 9 × 11 cm. Its surface is uniformly thin and dark red except for a distinct, round, brown spot on the dorsolateral aspect about 3 cm from the stem. The spot is 2 cm in diameter, slightly depressed and soft; on cut surface it is dark brown, extends 1 cm into the otherwise white contents and smells like vinegar. The remaining white material has a sweet odor.",
+    "Interpretation: a red delicious apple with a rotten spot."
+   ],
+   "items": []
+  },
+  {
+   "kind": "section",
+   "title": "Description stations",
+   "text": [
+    "Items are set up around the room. Groups 1–9 start with items 1–4 and groups 10–18 with items 5–8; spend about 5 minutes per item and 20 minutes per side of the room. Describe each item so someone else could picture it, and answer the questions at each station. It gets loud, so talk clearly and quietly within your group."
+   ]
+  },
+  {
+   "kind": "case",
+   "title": "Item 1",
+   "id": null,
+   "history": null,
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the item using CLASS-C.",
+    "Answer the question posted at the station."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Item 2",
+   "id": null,
+   "history": null,
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the item using CLASS-C.",
+    "Answer the question posted at the station."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Item 3",
+   "id": null,
+   "history": null,
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the item using CLASS-C.",
+    "Answer the question posted at the station."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Item 4",
+   "id": null,
+   "history": null,
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the item using CLASS-C.",
+    "Answer the question posted at the station."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Item 5",
+   "id": null,
+   "history": null,
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the item using CLASS-C.",
+    "Answer the question posted at the station."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Item 6",
+   "id": null,
+   "history": null,
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the item using CLASS-C.",
+    "Answer the question posted at the station."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Item 7",
+   "id": null,
+   "history": null,
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the item using CLASS-C.",
+    "Answer the question posted at the station."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Item 8",
+   "id": null,
+   "history": null,
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the item using CLASS-C.",
+    "Answer the question posted at the station."
+   ],
+   "after": [],
+   "table": null
+  }
+ ],
+ "quickref": [
+  {
+   "title": "CLASS-C",
+   "items": [
+    "Color",
+    "Location (and distribution)",
+    "Appearance of surface and cut surface",
+    "Shape",
+    "Size (metric)",
+    "Consistency and texture"
+   ]
+  },
+  {
+   "title": "Distribution",
+   "items": [
+    "Focal",
+    "Multifocal",
+    "Multifocal to coalescing",
+    "Locally extensive",
+    "Diffuse"
+   ]
+  },
+  {
+   "title": "Morphologic diagnosis (DDDEMT)",
+   "items": [
+    "Organ, then: degree (severity)",
+    "Duration",
+    "Distribution",
+    "Exudate",
+    "Modifier",
+    "Tissue (the -itis word)"
+   ]
+  },
+  {
+   "title": "CHHANGS: differentials for a lump or bump",
+   "items": [
+    "Cyst: fluid-filled pocket lined by epithelium",
+    "Hematoma: localized collection of blood in a tissue",
+    "Hyperplasia: non-neoplastic increase in normal cells",
+    "Abscess: localized collection of pus",
+    "Neoplasia: uncontrolled cell growth",
+    "Granuloma: chronic inflammation dominated by macrophages",
+    "Seroma: sterile fluid in a pocket or tissue plane"
+   ]
+  }
+ ],
+ "docx": "handouts/lab-01-introduction-to-pathology.docx"
+}

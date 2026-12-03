@@ -11,8 +11,8 @@ Lectures, podcasts, lab handouts and lab practice for VPTH 7342 at the Iowa Stat
 | `index.html`, `assets/` | The course site: all weeks, week pages, lecture pages, lab pages, exams, resources |
 | `content.json` | All course content: titles, dates, objectives, links, flashcards, quizzes |
 | `admin.html` | Instructor tools for editing `content.json` and replacing handouts |
-| `handouts/` | Student lab handouts (never put answer keys here; the site is public) |
-| `practice.html` | Interactive practice stations for Labs 1–4 and Exam 1 practice |
+| `handouts/` | Student lab handouts: a Word file per lab plus a `.json` file that draws the on-page preview, and `img/` with the specimen photos (never put answer keys here; the site is public) |
+| `practice.html` | Interactive practice stations for all 12 labs plus exam practice sets. Lab pages show one station at a time with `practice.html?embed=1#station-id` |
 | `resources/` | Course-wide files such as the CLASS-C guide |
 
 ## Updating the site each year
@@ -40,3 +40,9 @@ Why: The CNS lacks a fibrous interstitium and is rich in lytic enzymes.
 ## Moving to the Vet Med server
 
 The site is plain static files. Copy the whole folder to the server. On the server, edit in Instructor tools without connecting, choose **Download content.json**, and replace the file on the server (put new handouts in `handouts/` and use the same file name the lab page links to).
+
+## Handouts
+
+Each lab handout exists twice from one source: the Word download (`handouts/lab-NN-*.docx`) and the on-page preview (`handouts/lab-NN-*.json`). Both were built in the same template (cardinal title band, objectives, cases with history, photos, numbered questions with answer lines, quick reference page).
+
+If an instructor uploads a replacement handout in Instructor tools, the lab page switches to a download link only, so students never see a preview that no longer matches the file.

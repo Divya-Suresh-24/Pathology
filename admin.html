@@ -205,7 +205,7 @@ function render() {
       <div class="stack"><b>Handout</b>
         <p class="help">Current file: ${L.handout ? `<a href="${esc(L.handout)}">${esc(L.handout)}</a>` : 'none posted'}</p>
         ${up ? `<p class="pending">New file ready to upload when you save: <b>${esc(up.name)}</b> (${(up.size / 1048576).toFixed(1)} MB). <button class="btn alt" type="button" id="cancel-up">Cancel</button></p>` : ''}
-        <label class="f">Replace the handout<small>Word or PDF. Student version only; never upload an answer key here, because the site is public.${connected ? '' : ' Connect first to upload files.'}</small><input type="file" id="b-file" accept=".docx,.doc,.pdf"${connected ? '' : ' disabled'}></label>
+        <label class="f">Replace the handout<small>Word or PDF. Student version only; never upload an answer key here, because the site is public. Uploading a new file replaces the on-page preview with a download link.${connected ? '' : ' Connect first to upload files.'}</small><input type="file" id="b-file" accept=".docx,.doc,.pdf"${connected ? '' : ' disabled'}></label>
         ${L.handout ? '<div class="row" style="margin-top:0"><button class="btn alt" type="button" id="rm-handout">Remove the handout from this lab</button></div>' : ''}</div>
       ${area('b-practice', 'Practice links', pairsToText(L.practice, 'label', 'url'), 'One per line: label | link')}
       ${area('b-turn', 'Turn-in instructions', L.turnIn)}</div>`;
@@ -214,7 +214,7 @@ function render() {
       'b-practice': v => L.practice = textToPairs(v, 'label', 'url').filter(x => x.label), 'b-turn': v => L.turnIn = v });
     $('#b-file').onchange = e => { const f = e.target.files[0]; if (!f) return; if (f.size > 50 * 1048576) { alertBox('That file is over 50 MB. Compress the images in Word (File → Compress Pictures) and try again.'); return; } uploads[L.id] = f; setDirty(); render(); };
     if ($('#cancel-up')) $('#cancel-up').onclick = () => { delete uploads[L.id]; setDirty(); render(); };
-    if ($('#rm-handout')) $('#rm-handout').onclick = () => { L.handout = ''; delete uploads[L.id]; setDirty(); render(); };
+    if ($('#rm-handout')) $('#rm-handout').onclick = () => { L.handout = ''; L.handoutPage = ''; delete uploads[L.id]; setDirty(); render(); };
   }
   if (tab === 'exams') {
     const e = C.exams.find(x => x.id === sel.exams) || C.exams[0];
@@ -251,7 +251,7 @@ $('#save').addEventListener('click', async () => {
       const path = `handouts/lab-${String(id).padStart(2, '0')}-${slug(L.title)}.${ext}`;
       $('#status-msg').textContent = `Uploading ${f.name}…`;
       await putFile(path, await fileToB64(f), `Update Lab ${id} handout (instructor tools)`);
-      L.handout = path; delete uploads[id];
+      L.handout = path; L.handoutPage = ''; delete uploads[id];
     }
     $('#status-msg').textContent = 'Saving content…';
     const r = await gh('contents/content.json', { method: 'PUT', body: JSON.stringify({ message: 'Update course content (instructor tools)', content: textToB64(JSON.stringify(C, null, 1)), branch: cfg().branch, sha: sha || await getSha('content.json') }) });

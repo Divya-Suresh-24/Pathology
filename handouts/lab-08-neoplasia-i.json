@@ -1,0 +1,181 @@
+{
+ "lab": 8,
+ "title": "Neoplasia I",
+ "instructor": "Dr. Todd M. Bell",
+ "date": "2027-03-31",
+ "course": "VPTH 7342 Anatomic Pathology I",
+ "term": "Spring 2027",
+ "objectives": [
+  "Name neoplasms: practice naming each mass as benign or malignant.",
+  "Recall what CHHANGS stands for and how to distinguish neoplasia (N) from the others.",
+  "List the features that suggest benign versus malignant behavior."
+ ],
+ "blocks": [
+  {
+   "kind": "section",
+   "title": "Gross images",
+   "text": []
+  },
+  {
+   "kind": "case",
+   "title": "Case 1: Thyroid gland, horse (image only)",
+   "id": null,
+   "history": null,
+   "figs": [],
+   "text": [],
+   "qs": [
+    "What morphologic diagnosis would you give this lesion, and why?",
+    "What are the differentials for a nodular or mass-like lesion (CHHANGS)?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 2: Perianal skin, dog (image only)",
+   "id": null,
+   "history": null,
+   "figs": [],
+   "text": [],
+   "qs": [
+    "What morphologic diagnosis would you give this lesion, and why?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 3: Mandible, horse (image only)",
+   "id": null,
+   "history": null,
+   "figs": [],
+   "text": [],
+   "qs": [
+    "What morphologic diagnosis would you give this lesion, and why?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "section",
+   "title": "Gross specimens",
+   "text": [
+    "Describe each lesion with CLASS-C (color, location, appearance, shape, size, consistency) and give its distribution (focal, multifocal, multifocal to coalescing, locally extensive, diffuse). Always start with the organ or tissue: [Organ/location] + [distribution] + [CLASS-C attributes]."
+   ]
+  },
+  {
+   "kind": "case",
+   "title": "Case 4: Skin, bull snake",
+   "id": "4-638585",
+   "history": "Female bull snake with several weeks of lethargy, anorexia and a large black mass on its body.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis (name the neoplasm).",
+    "What cell type is most likely involved? What are the names of the benign and malignant forms?",
+    "Is this neoplasm benign or malignant, and why?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 5: Bone, dog",
+   "id": "14H2866; 11H3232",
+   "history": "12-year-old male Jack Russell terrier with a 3-week history of right hind limb lameness.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion.",
+    "Is this normal wound healing (a fracture callus) or a neoplastic process? List the features that helped you decide.",
+    "Histology shows spindle cells resembling osteoblasts surrounding osteoid, with a high mitotic rate, invading and replacing medullary and cortical bone. What is the best morphologic diagnosis?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 6: Thymus, cat",
+   "id": "13H1588",
+   "history": "1.5-year-old female domestic shorthair cat with 4 days of labored breathing. Tested FeLV positive as a kitten.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion.",
+    "Histology shows sheets of small to intermediate round cells with a high N:C ratio, resembling lymphocytes, replacing the thymus, with a high mitotic index and areas of necrosis. Based on location and histology, what is the histomorphologic diagnosis and the likely differential(s)?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "section",
+   "title": "Histologic correlation and comparison",
+   "text": []
+  },
+  {
+   "kind": "case",
+   "title": "VP 038: Granulation tissue, horse",
+   "id": null,
+   "history": "This tissue grew at the site of a wire cut that was not sutured. The section is from the middle of the wound.",
+   "figs": [],
+   "text": [
+    "The section is well-vascularized fibrous tissue with many neutrophils. The deep half is very eosinophilic, mature fibrous tissue rich in collagen. Superficially, immature fibroblasts run parallel to the surface and new capillaries run perpendicular to them. The tissue is not covered by epithelium, so expect acute inflammation near the surface. In horses, excessive granulation tissue is called proud flesh."
+   ],
+   "qs": [
+    "What is the function of granulation tissue?",
+    "Where is the more immature granulation tissue on this slide, and why do you think so?",
+    "Where is the more mature granulation tissue, and why?"
+   ],
+   "after": [],
+   "table": null
+  }
+ ],
+ "quickref": [
+  {
+   "title": "CLASS-C",
+   "items": [
+    "Color",
+    "Location (and distribution)",
+    "Appearance of surface and cut surface",
+    "Shape",
+    "Size (metric)",
+    "Consistency and texture"
+   ]
+  },
+  {
+   "title": "Distribution",
+   "items": [
+    "Focal",
+    "Multifocal",
+    "Multifocal to coalescing",
+    "Locally extensive",
+    "Diffuse"
+   ]
+  },
+  {
+   "title": "Morphologic diagnosis (DDDEMT)",
+   "items": [
+    "Organ, then: degree (severity)",
+    "Duration",
+    "Distribution",
+    "Exudate",
+    "Modifier",
+    "Tissue (the -itis word)"
+   ]
+  },
+  {
+   "title": "CHHANGS: differentials for a lump or bump",
+   "items": [
+    "Cyst: fluid-filled pocket lined by epithelium",
+    "Hematoma: localized collection of blood in a tissue",
+    "Hyperplasia: non-neoplastic increase in normal cells",
+    "Abscess: localized collection of pus",
+    "Neoplasia: uncontrolled cell growth",
+    "Granuloma: chronic inflammation dominated by macrophages",
+    "Seroma: sterile fluid in a pocket or tissue plane"
+   ]
+  }
+ ],
+ "docx": "handouts/lab-08-neoplasia-i.docx"
+}

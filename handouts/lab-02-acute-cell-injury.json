@@ -1,0 +1,138 @@
+{
+ "lab": 2,
+ "title": "Acute Cell Injury",
+ "instructor": "Dr. Todd M. Bell",
+ "date": "2027-01-27",
+ "course": "VPTH 7342 Anatomic Pathology I",
+ "term": "Spring 2027",
+ "objectives": [
+  "Recognize gross and histologic lesions caused by cell swelling.",
+  "Use the terminology specific to the tissue and to the changes seen on gross and histologic examination in acute cell swelling.",
+  "Use CLASS-C to describe lesions and understand why we describe things."
+ ],
+ "blocks": [
+  {
+   "kind": "section",
+   "title": "Gross specimens",
+   "text": [
+    "Describe each lesion with CLASS-C (color, location, appearance, shape, size, consistency) and give its distribution (focal, multifocal, multifocal to coalescing, locally extensive, diffuse). Always start with the organ or tissue: [Organ/location] + [distribution] + [CLASS-C attributes].",
+    "For now, focus on building your descriptive skills. The morphologic diagnosis for these lesions will be discussed in class."
+   ]
+  },
+  {
+   "kind": "case",
+   "title": "Case 1: Liver, cat",
+   "id": "Feline digestive system 223, 15M468; 158478; 24H13751",
+   "history": "5-year-old spayed female domestic shorthair cat with a 2-day history of anorexia.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe a normal liver using CLASS-C.",
+    "Describe the gross lesions in the liver specimen."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 2: Skin, pig",
+   "id": "5 specimens",
+   "history": "16-week-old piglet presented with unusual skin lesions.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe normal skin.",
+    "Describe the lesions in the skin specimen.",
+    "This specimen matches the histologic lesions in the pig skin below. What terms would you use to describe the skin and skin cells?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "section",
+   "title": "Histopathology and gross correlation",
+   "text": []
+  },
+  {
+   "kind": "case",
+   "title": "VP 115: Liver and kidney, mouse",
+   "id": "Image ID 64175",
+   "history": "A young male mouse was euthanized with IV pentobarbital 24 hours after it was given 0.1 mL of a 1:10 dilution of chloroform in vegetable oil by gavage. Before euthanasia it showed reduced activity, a ruffled hair coat and isolation.",
+   "figs": [],
+   "text": [
+    "Throughout the liver, centrilobular hepatocytes are enlarged and pale, and many lack a nucleus. These cells died antemortem.",
+    "At the edge of the centrilobular zones is a band of enlarged hepatocytes with very pale, sometimes granular cytoplasm and a clear space around the nucleus. In the liver, note the central vein and the necrotic cells around it; one nucleus is pyknotic and another karyolytic. Swollen cells sit at the interface of normal and necrotic zones. In the kidney, necrotic tubular epithelium is homogeneous and lacks nuclei, while more viable epithelium is mildly swollen."
+   ],
+   "qs": [
+    "What is the appropriate term for these cells?",
+    "What is the pathogenesis of the changes in the liver and kidney?",
+    "What are two reliable criteria you can use to tell whether a cell is dead or irreversibly swollen?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 2 (histology): Skin, pig",
+   "id": null,
+   "history": null,
+   "figs": [],
+   "text": [
+    "As in the previous slide, normal tissue is included for comparison: normal skin is on the left and lesions are on the right. Compare the thickness of the epithelium and the size and color of the cells in each area."
+   ],
+   "qs": [
+    "Why are the cells pale?",
+    "What is the term for this process in skin cells?"
+   ],
+   "after": [],
+   "table": null
+  }
+ ],
+ "quickref": [
+  {
+   "title": "CLASS-C",
+   "items": [
+    "Color",
+    "Location (and distribution)",
+    "Appearance of surface and cut surface",
+    "Shape",
+    "Size (metric)",
+    "Consistency and texture"
+   ]
+  },
+  {
+   "title": "Distribution",
+   "items": [
+    "Focal",
+    "Multifocal",
+    "Multifocal to coalescing",
+    "Locally extensive",
+    "Diffuse"
+   ]
+  },
+  {
+   "title": "Morphologic diagnosis (DDDEMT)",
+   "items": [
+    "Organ, then: degree (severity)",
+    "Duration",
+    "Distribution",
+    "Exudate",
+    "Modifier",
+    "Tissue (the -itis word)"
+   ]
+  },
+  {
+   "title": "CHHANGS: differentials for a lump or bump",
+   "items": [
+    "Cyst: fluid-filled pocket lined by epithelium",
+    "Hematoma: localized collection of blood in a tissue",
+    "Hyperplasia: non-neoplastic increase in normal cells",
+    "Abscess: localized collection of pus",
+    "Neoplasia: uncontrolled cell growth",
+    "Granuloma: chronic inflammation dominated by macrophages",
+    "Seroma: sterile fluid in a pocket or tissue plane"
+   ]
+  }
+ ],
+ "docx": "handouts/lab-02-acute-cell-injury.docx"
+}

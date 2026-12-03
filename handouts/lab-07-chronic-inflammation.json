@@ -1,0 +1,363 @@
+{
+ "lab": 7,
+ "title": "Chronic Inflammation",
+ "instructor": "Dr. Todd M. Bell",
+ "date": "2027-03-10",
+ "course": "VPTH 7342 Anatomic Pathology I",
+ "term": "Spring 2027",
+ "objectives": [
+  "State when inflammation becomes chronic.",
+  "Contrast acute and chronic inflammatory lesions by gross and microscopic features.",
+  "Explain the difference between fibrinous and fibrous, especially fibrinous and fibrous adhesions, and the fate of each."
+ ],
+ "blocks": [
+  {
+   "kind": "section",
+   "title": "Gross specimens",
+   "text": [
+    "Describe each lesion with CLASS-C (color, location, appearance, shape, size, consistency) and give its distribution (focal, multifocal, multifocal to coalescing, locally extensive, diffuse). Always start with the organ or tissue: [Organ/location] + [distribution] + [CLASS-C attributes].",
+    "Morphologic diagnosis: organ plus DDDEMT."
+   ]
+  },
+  {
+   "kind": "case",
+   "title": "Case 1: Bovine",
+   "id": "Bovine 16",
+   "history": "2-year-old Holstein with a 3-week history of weight loss, inappetence and diarrhea.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-07/01.jpg",
+     "cap": "Case 1, ileum beside a normal ileum",
+     "w": 1400,
+     "h": 1050
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "This chronic lesion is granulomatous. Which cells are seen in granulomatous inflammation?",
+    "What is diffuse (lepromatous) granulomatous inflammation, and how does it differ from tuberculoid (nodular) granulomas? Case 2 has nodular granulomas.",
+    "An acid-fast stain of the ileum is shown. What kind of pathogen takes up the stain?"
+   ],
+   "after": [
+    {
+     "figs": [
+      {
+       "src": "handouts/img/lab-07/02.jpg",
+       "cap": "Case 1, acid-fast stain",
+       "w": 499,
+       "h": 327
+      }
+     ]
+    }
+   ],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 2: Bovine",
+   "id": "Bovine 401, 16H2414",
+   "history": "5-month-old black and white heifer with a 1-month history of coughing, going off feed and failure to gain.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-07/03.jpg",
+     "cap": "Case 2, image 1",
+     "w": 1046,
+     "h": 653
+    },
+    {
+     "src": "handouts/img/lab-07/04.jpg",
+     "cap": "Case 2, image 2",
+     "w": 703,
+     "h": 469
+    },
+    {
+     "src": "handouts/img/lab-07/05.jpg",
+     "cap": "Case 2, cut surface",
+     "w": 468,
+     "h": 826
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the changes.",
+    "Give a morphologic diagnosis.",
+    "What makes this lesion chronic?",
+    "How does a fibrous tag differ from fibrin?",
+    "How does the granulomatous inflammation here differ from that in case 1?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 3: Ovine",
+   "id": "Ovine 2, Klatz",
+   "history": "4-year-old Suffolk wether with weight loss for several weeks and lethargy and depression for a few days.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-07/06.jpg",
+     "cap": "Case 3",
+     "w": 1141,
+     "h": 856
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "Which bacterium causes this lesion in sheep?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 4: Equine",
+   "id": "Equine 388, 15H6684",
+   "history": "5-year-old castrated male American Saddlebred with a 2-month history of laminitis.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-07/07.jpg",
+     "cap": "Case 4, hoof",
+     "w": 1271,
+     "h": 953
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "Is this lesion acute or chronic? How do you know?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 5: Equine",
+   "id": "H 6687",
+   "history": "6-year-old Paint mare with a large, bulging wound on the right forelimb. She has been on pasture and the owners don't know how it happened.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-07/08.jpg",
+     "cap": "Case 5",
+     "w": 1046,
+     "h": 785
+    },
+    {
+     "src": "handouts/img/lab-07/09.jpg",
+     "cap": "Case 5, cross section",
+     "w": 1132,
+     "h": 849
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "What is granulation tissue?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 6: Bovine",
+   "id": "Bovine 423, 19H4775",
+   "history": "3-year-old Hereford cow with respiratory problems for a week that did not improve with two antibiotics. On arrival she was febrile and breathing with her mouth open.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-07/10.jpg",
+     "cap": "Case 6, heart opened",
+     "w": 1262,
+     "h": 946
+    },
+    {
+     "src": "handouts/img/lab-07/11.jpg",
+     "cap": "Case 6, pericardium",
+     "w": 974,
+     "h": 730
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give morphologic diagnoses.",
+    "At necropsy the pericardial space held purulent fluid. What is the significance of this together with the gross lesions?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 7: Bovine",
+   "id": "Bovine 17, 18H7719",
+   "history": "The liver of a 13-month-old feedlot steer was condemned for multifocal lesions in the parenchyma.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-07/12.jpg",
+     "cap": "Case 7, liver",
+     "w": 1366,
+     "h": 1024
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "Propose a pathogenesis for these lesions in a feedlot steer.",
+    "List differentials for nodules in the liver (CHHANGS)."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "section",
+   "title": "Histopathology",
+   "text": []
+  },
+  {
+   "kind": "case",
+   "title": "VP 227: Lung, canine",
+   "id": null,
+   "history": "Dog with a cough for several weeks, dyspnea and exercise intolerance.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-07/13.jpg",
+     "cap": "VP 227, low magnification",
+     "w": 520,
+     "h": 385
+    },
+    {
+     "src": "handouts/img/lab-07/14.jpg",
+     "cap": "VP 227, granuloma",
+     "w": 687,
+     "h": 554
+    }
+   ],
+   "text": [
+    "Multiple confluent granulomas are scattered through the lung. Their centers are sheets of epithelioid macrophages with variable neutrophils, surrounded by macrophages, neutrophils, fibroblasts and lymphocyte aggregates. In some granuloma centers you may find spherical yeasts 10–20 µm across, with a lightly basophilic nucleus and a thick refractile wall: Blastomyces dermatitidis, the cause of blastomycosis."
+   ],
+   "qs": [
+    "Why do these fungi cause a granulomatous reaction?",
+    "Give a morphologic diagnosis."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "VP 342a/b: Skin mass, box turtle",
+   "id": "15M2581",
+   "history": null,
+   "figs": [
+    {
+     "src": "handouts/img/lab-07/15.jpg",
+     "cap": "VP 342, H&E",
+     "w": 1179,
+     "h": 907
+    },
+    {
+     "src": "handouts/img/lab-07/16.jpg",
+     "cap": "VP 342, acid-fast stain",
+     "w": 1320,
+     "h": 1035
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Which inflammatory cells do you see in this section?",
+    "What do you see in the acid-fast stain?",
+    "What type of inflammation is present? Remember that reptiles have heterophils rather than neutrophils."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "VP 318a: Skin mass, canine",
+   "id": "15M860, H&E and Gram stains",
+   "history": "Skin mass that has been present and draining for several weeks.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-07/17.jpg",
+     "cap": "VP 318, inflammatory cells",
+     "w": 1179,
+     "h": 907
+    },
+    {
+     "src": "handouts/img/lab-07/18.jpg",
+     "cap": "VP 318, colony with surrounding material",
+     "w": 1179,
+     "h": 907
+    },
+    {
+     "src": "handouts/img/lab-07/19.jpg",
+     "cap": "VP 318, Gram stain",
+     "w": 1179,
+     "h": 907
+    }
+   ],
+   "text": [
+    "A vertical band of intense cellularity effaces the dermis, panniculus and underlying soft tissue, with a wide range of cell types."
+   ],
+   "qs": [
+    "Which inflammatory cells can you recognize? Find lymphocytes, plasma cells, neutrophils and macrophages, and list the features of each.",
+    "Given this cell population, what type of exudate is this?",
+    "Give a morphologic diagnosis.",
+    "The Gram-positive filamentous rods are Actinomyces spp. How do these bacteria cause the lesion?"
+   ],
+   "after": [],
+   "table": null
+  }
+ ],
+ "quickref": [
+  {
+   "title": "CLASS-C",
+   "items": [
+    "Color",
+    "Location (and distribution)",
+    "Appearance of surface and cut surface",
+    "Shape",
+    "Size (metric)",
+    "Consistency and texture"
+   ]
+  },
+  {
+   "title": "Distribution",
+   "items": [
+    "Focal",
+    "Multifocal",
+    "Multifocal to coalescing",
+    "Locally extensive",
+    "Diffuse"
+   ]
+  },
+  {
+   "title": "Morphologic diagnosis (DDDEMT)",
+   "items": [
+    "Organ, then: degree (severity)",
+    "Duration",
+    "Distribution",
+    "Exudate",
+    "Modifier",
+    "Tissue (the -itis word)"
+   ]
+  },
+  {
+   "title": "CHHANGS: differentials for a lump or bump",
+   "items": [
+    "Cyst: fluid-filled pocket lined by epithelium",
+    "Hematoma: localized collection of blood in a tissue",
+    "Hyperplasia: non-neoplastic increase in normal cells",
+    "Abscess: localized collection of pus",
+    "Neoplasia: uncontrolled cell growth",
+    "Granuloma: chronic inflammation dominated by macrophages",
+    "Seroma: sterile fluid in a pocket or tissue plane"
+   ]
+  }
+ ],
+ "docx": "handouts/lab-07-chronic-inflammation.docx"
+}
