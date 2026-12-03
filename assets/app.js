@@ -89,14 +89,61 @@ function week(wk) {
 function objectivesList(list) { return list && list.length ? `<p><b>By the end you should be able to:</b></p><ul>${list.map(o => `<li>${esc(o)}</li>`).join('')}</ul>` : ''; }
 function jump(ids) { return `<nav class="jump" aria-label="Sections on this page">${ids.map(([id, l]) => `<a href="#" data-jump="${id}">${l}</a>`).join('')}</nav>`; }
 
+/* Podcast: an uploaded audio file plays in a native player; an Echo360 or Box link is embedded. */
+function podcastKind(u) {
+  if (!u) return '';
+  if (/\.(mp3|m4a|aac|ogg|oga|wav)(\?|$)/i.test(u) || /\/shared\/static\//.test(u)) return 'audio';
+  if (/echo360\.(org|com)/i.test(u)) return 'echo';
+  if (/\.box\.com\/s\//i.test(u)) return 'box';
+  return 'link';
+}
+function embedSrc(u, kind) {
+  if (kind === 'box') return u.replace(/\.box\.com\/s\//i, '.box.com/embed/s/') + (u.includes('?') ? '&' : '?') + 'showParentPath=false&showItemFeedActions=false';
+  return u;
+}
 function podcastBlock(l) {
-  if (!l.podcast) return `<p class="empty">The podcast for this lecture has not been posted yet.</p>`;
-  const audio = /\.(mp3|m4a|wav|ogg|aac)(\?|$)/i.test(l.podcast) || /\/shared\/static\//.test(l.podcast);
+  const u = l.podcast, kind = podcastKind(u);
+  if (!u) return `<p class="empty">The podcast for this lecture has not been posted yet.</p>`;
   let h = `<p>An AI-generated audio review of this lecture, checked by the instructor. The slides and textbook remain the authoritative source.</p>`;
-  h += audio ? `<audio controls preload="none" src="${esc(l.podcast)}">Your browser cannot play this audio.</audio><p><a href="${esc(l.podcast)}"${linkAttrs(l.podcast)}>Download the audio${newTab(l.podcast)}</a></p>`
-             : `<p><a href="${esc(l.podcast)}"${linkAttrs(l.podcast)}>Listen to the Lecture ${l.id} podcast${newTab(l.podcast)}</a></p>`;
-  if (l.transcript) h += `<p><a href="${esc(l.transcript)}"${linkAttrs(l.transcript)}>Read the transcript${newTab(l.transcript)}</a></p>`;
+  if (kind === 'audio') {
+    h += `<div class="pod"><audio id="pod-audio" controls preload="metadata" src="${esc(u)}">Your browser cannot play this audio. Use the download link below.</audio>
+      <div class="pod-row"><span class="pod-lbl" id="spd-lbl">Speed</span><div class="spd" role="group" aria-labelledby="spd-lbl">${[0.75, 1, 1.25, 1.5, 2].map(r => `<button type="button" class="spd-b" data-rate="${r}" aria-pressed="${r === 1}">${r}×</button>`).join('')}</div>
+      <a class="btn alt" href="${esc(u)}" download>Download the audio</a></div></div>`;
+  } else if (kind === 'echo' || kind === 'box') {
+    h += `<div class="pod-frame"><iframe src="${esc(embedSrc(u, kind))}" title="Lecture ${l.id} podcast player" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
+      <p class="note">If the player does not load, <a href="${esc(u)}" target="_blank" rel="noopener">open the podcast on ${kind === 'echo' ? 'Echo360' : 'Box'} (opens in a new tab)</a>. You may need to sign in with your ISU account.</p>`;
+  } else {
+    h += `<p><a href="${esc(u)}"${linkAttrs(u)}>Listen to the Lecture ${l.id} podcast${newTab(u)}</a></p>`;
+  }
+  h += transcriptBlock(l);
   return h;
+}
+function transcriptBlock(l) {
+  const t = l.transcript;
+  if (!t) return `<p class="note" style="margin-top:12px">A transcript will be posted here.</p>`;
+  const text = /\.(txt|vtt|md)(\?|$)/i.test(t) && !isExternal(t);
+  return `<details class="tr" ${text ? 'data-src="' + esc(t) + '"' : ''}><summary>Read the transcript</summary><div class="tr-body" tabindex="0" role="region" aria-label="Transcript">${text ? '<p class="empty">Loading…</p>' : `<p><a href="${esc(t)}"${linkAttrs(t)}>Open the transcript${newTab(t)}</a></p>`}</div></details>
+    <p style="margin-top:8px"><a href="${esc(t)}" download${linkAttrs(t)}>Download the transcript</a></p>`;
+}
+function vttToParas(raw) {
+  const isVtt = /^WEBVTT/.test(raw.trim());
+  if (!isVtt) return raw.split(/\n\s*\n/).map(p => p.replace(/\s*\n\s*/g, ' ').trim()).filter(Boolean);
+  const lines = raw.replace(/\r/g, '').split('\n').filter(x => x && !/^WEBVTT|^NOTE|-->|^\d+$/.test(x.trim())).map(x => x.replace(/<[^>]+>/g, '').trim());
+  const out = []; let cur = '', speaker = '';
+  lines.forEach(x => { const m = x.match(/^([^:]{2,30}):\s(.*)$/); if (m && m[1] !== speaker) { if (cur) out.push(cur); speaker = m[1]; cur = x; } else { cur += (cur ? ' ' : '') + (m ? m[2] : x); if (cur.length > 700 && /[.?!]$/.test(cur)) { out.push(cur); cur = ''; } } });
+  if (cur) out.push(cur);
+  return out;
+}
+function wirePodcast() {
+  const a = $('#pod-audio');
+  if (a) view.querySelectorAll('.spd-b').forEach(b => b.addEventListener('click', () => { a.playbackRate = +b.dataset.rate; view.querySelectorAll('.spd-b').forEach(x => x.setAttribute('aria-pressed', String(x === b))); }));
+  const d = view.querySelector('details.tr[data-src]');
+  if (d) d.addEventListener('toggle', () => {
+    if (!d.open || d.dataset.loaded) return; d.dataset.loaded = 1;
+    fetch(d.dataset.src, { cache: 'no-cache' }).then(r => r.ok ? r.text() : Promise.reject(r.status))
+      .then(t => { d.querySelector('.tr-body').innerHTML = vttToParas(t).map(p => `<p>${esc(p)}</p>`).join(''); })
+      .catch(() => { d.querySelector('.tr-body').innerHTML = '<p class="empty">The transcript could not load. Use the download link.</p>'; });
+  });
 }
 
 function lecture(n) {
@@ -115,6 +162,7 @@ function lecture(n) {
    <section class="sec" id="s-pod" aria-labelledby="h-pod"><h2 id="h-pod">Podcast</h2>${podcastBlock(l)}</section>
    <section class="sec" id="s-fc" aria-labelledby="h-fc"><h2 id="h-fc">Flashcards</h2><div id="fc-mount"></div></section>
    <section class="sec" id="s-quiz" aria-labelledby="h-quiz"><h2 id="h-quiz">Quiz</h2><div id="quiz-mount"></div></section>`);
+  wirePodcast();
   flashcards($('#fc-mount'), l.flashcards || []);
   quiz($('#quiz-mount'), l.quiz || [], `Lecture ${n}`);
 }
