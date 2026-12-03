@@ -1,0 +1,351 @@
+{
+ "lab": 10,
+ "title": "Neuropathology",
+ "instructor": "Dr. Todd M. Bell",
+ "date": "2027-04-21",
+ "course": "VPTH 7342 Anatomic Pathology I",
+ "term": "Spring 2027",
+ "objectives": [
+  "Describe, in general terms, lesions of the central and peripheral nervous system.",
+  "Write morphologic diagnoses for lesions in the nervous system."
+ ],
+ "blocks": [
+  {
+   "kind": "section",
+   "title": "Gross specimens",
+   "text": [
+    "Describe each lesion with CLASS-C (color, location, appearance, shape, size, consistency) and give its distribution (focal, multifocal, multifocal to coalescing, locally extensive, diffuse). Always start with the organ or tissue: [Organ/location] + [distribution] + [CLASS-C attributes].",
+    "Reading: Zachary, Pathologic Basis of Veterinary Disease, 7th ed., chapter 14."
+   ]
+  },
+  {
+   "kind": "section",
+   "title": "Congenital anomaly station",
+   "text": []
+  },
+  {
+   "kind": "case",
+   "title": "Case 1: Canine",
+   "id": "14H1415",
+   "history": "10-week-old male Goldendoodle unable to stand, with excessive vocalization, disorientation, ataxia and incoordination.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-10/01.jpg",
+     "cap": "Case 1, brain",
+     "w": 768,
+     "h": 1024
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "Hydrocephalus can be congenital or acquired. Which is most likely here?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 2: Feline",
+   "id": "30",
+   "history": "One brain is from a 3-week-old female domestic shorthair kitten with a wide-based stance and hypermetric gait. The other brain is normal.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-10/02.jpg",
+     "cap": "Case 2, brains",
+     "w": 1050,
+     "h": 1400
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "What is the likely pathogenesis?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 3: Bovine",
+   "id": "14M3364",
+   "history": "10-month-old dairy heifer with a history of head trauma. Ataxia and incoordination progressed to blindness and abnormal mentation.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-10/03.jpg",
+     "cap": "Case 3, brain",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "src": "handouts/img/lab-10/04.jpg",
+     "cap": "Case 3, ventricles",
+     "w": 768,
+     "h": 1024
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "What are the differentials for the mass?",
+    "Histology of the brainstem lesion shows many macrophages and neutrophils with fibrovascular tissue. What morphologic diagnosis fits? The calf also had a small defect at the back of the skull, perhaps a fracture or puncture. Could the inflammation be related?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 4: Bovine",
+   "id": "VDL",
+   "history": "9-month-old feedlot steer from North Dakota found recumbent with opisthotonos and nystagmus.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-10/05.jpg",
+     "cap": "Case 4, cut sections",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "src": "handouts/img/lab-10/06.jpg",
+     "cap": "Case 4, cut sections, closer",
+     "w": 597,
+     "h": 796
+    },
+    {
+     "src": "handouts/img/lab-10/07.jpg",
+     "cap": "Case 4, under ultraviolet light",
+     "w": 576,
+     "h": 800
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "What are some possible causes of this lesion?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 5: Foal",
+   "id": "23H6795",
+   "history": "8-day-old foal with failure of passive transfer and multiple swollen, warm joints. Alert but depressed, the foal developed neurologic signs soon after arrival and did not respond to treatment.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-10/08.jpg",
+     "cap": "Case 5, brain",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "src": "handouts/img/lab-10/09.jpg",
+     "cap": "Case 5, brain, closer",
+     "w": 768,
+     "h": 1024
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "What is a lethal result of marked inflammation of the leptomeninges?",
+    "What are some potential causes of this lesion in calves?",
+    "Given the history, what is the most likely pathogenesis? Start with failure of passive transfer and finish with purulent meningitis.",
+    "In acute inflammation the blood–brain barrier breaks down and vascular permeability rises. What sequela of this can you see in this specimen?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 6: Canine",
+   "id": "14H2873; 20H6895",
+   "history": "6-year-old mixed-breed dog found near the street after playing unattended in the yard, down in the hind end. Spinal cord segments T3–T4.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-10/10.jpg",
+     "cap": "Case 6, spinal cord",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "src": "handouts/img/lab-10/11.jpg",
+     "cap": "Case 6, spinal cord, closer",
+     "w": 768,
+     "h": 1024
+    },
+    {
+     "src": "handouts/img/lab-10/12.jpg",
+     "cap": "Case 6, vertebral column",
+     "w": 551,
+     "h": 756
+    },
+    {
+     "src": "handouts/img/lab-10/13.jpg",
+     "cap": "Case 6, histology, low magnification",
+     "w": 725,
+     "h": 569
+    },
+    {
+     "src": "handouts/img/lab-10/14.jpg",
+     "cap": "Case 6, histology, higher magnification",
+     "w": 725,
+     "h": 569
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "What microscopic changes do you see in the spinal cord overlying the protruded discs?",
+    "Give a morphologic diagnosis.",
+    "Give two potential causes of this lesion."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "section",
+   "title": "Neoplasia station",
+   "text": []
+  },
+  {
+   "kind": "case",
+   "title": "Case 7A: Canine",
+   "id": "12H1476",
+   "history": "10-year-old Boston terrier with a pacing gait, truncal sway, slight anisocoria (right pupil larger) and positional nystagmus, plus changes in behavior, eating and drinking.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-10/15.jpg",
+     "cap": "Case 7A, brain",
+     "w": 1333,
+     "h": 1000
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion.",
+    "List differential diagnoses."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 7B: Canine",
+   "id": "#524 15H2702",
+   "history": "14-year-old mixed-breed dog with declining mentation and generalized muscle wasting.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-10/16.jpg",
+     "cap": "Case 7B, head",
+     "w": 908,
+     "h": 527
+    },
+    {
+     "src": "handouts/img/lab-10/17.jpg",
+     "cap": "Case 7B, histology",
+     "w": 723,
+     "h": 567
+    },
+    {
+     "src": "handouts/img/lab-10/18.jpg",
+     "cap": "Case 7B, another brain with the same condition",
+     "w": 864,
+     "h": 668
+    }
+   ],
+   "text": [
+    "Histology: a non-encapsulated, sparsely cellular mass of oval to spindle cells forming irregular blood-filled vascular channels within a fine fibrovascular stroma."
+   ],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "What does the distribution pattern indicate?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 7C: Canine",
+   "id": "#267 07H5422",
+   "history": "15-year-old spayed female Golden retriever with recent seizures.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-10/19.jpg",
+     "cap": "Case 7C, image 1",
+     "w": 756,
+     "h": 567
+    },
+    {
+     "src": "handouts/img/lab-10/20.jpg",
+     "cap": "Case 7C, image 2",
+     "w": 962,
+     "h": 722
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "This mass arises from the membranes that cover the brain and spinal cord. What are they called?",
+    "Give a morphologic diagnosis based on the histopathology.",
+    "Is this neoplasm benign or malignant? Justify your answer.",
+    "This mass caused the seizures. Why can a benign neoplasm cause severe signs here?"
+   ],
+   "after": [],
+   "table": null
+  }
+ ],
+ "quickref": [
+  {
+   "title": "CLASS-C",
+   "items": [
+    "Color",
+    "Location (and distribution)",
+    "Appearance of surface and cut surface",
+    "Shape",
+    "Size (metric)",
+    "Consistency and texture"
+   ]
+  },
+  {
+   "title": "Distribution",
+   "items": [
+    "Focal",
+    "Multifocal",
+    "Multifocal to coalescing",
+    "Locally extensive",
+    "Diffuse"
+   ]
+  },
+  {
+   "title": "Morphologic diagnosis (DDDEMT)",
+   "items": [
+    "Organ, then: degree (severity)",
+    "Duration",
+    "Distribution",
+    "Exudate",
+    "Modifier",
+    "Tissue (the -itis word)"
+   ]
+  },
+  {
+   "title": "CHHANGS: differentials for a lump or bump",
+   "items": [
+    "Cyst: fluid-filled pocket lined by epithelium",
+    "Hematoma: localized collection of blood in a tissue",
+    "Hyperplasia: non-neoplastic increase in normal cells",
+    "Abscess: localized collection of pus",
+    "Neoplasia: uncontrolled cell growth",
+    "Granuloma: chronic inflammation dominated by macrophages",
+    "Seroma: sterile fluid in a pocket or tissue plane"
+   ]
+  }
+ ],
+ "docx": "handouts/lab-10-neuropathology.docx"
+}

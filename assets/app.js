@@ -124,23 +124,68 @@ function handoutBlock(L) {
   const ext = (L.handout.split('.').pop() || '').toLowerCase();
   const kind = ext === 'pdf' ? 'PDF' : (ext === 'docx' || ext === 'doc') ? 'Word' : ext.toUpperCase();
   return `<div class="file"><span class="ic ${ext === 'pdf' ? 'pdf' : ''}" aria-hidden="true">${esc(ext.toUpperCase())}</span>
-    <div class="fn"><b>Lab ${L.id} handout · ${esc(L.title)}</b><span>${kind} file. Print it, or fill it in on a laptop or tablet.</span></div>
-    <a class="btn" href="${esc(L.handout)}" download>Download the handout</a></div>`;
+    <div class="fn"><b>Lab ${L.id} handout · ${esc(L.title)}</b><span>${kind} file with space to write. Print it, or fill it in on a laptop or tablet.</span></div>
+    <a class="btn" href="${esc(L.handout)}" download>Download the handout</a></div>
+    ${L.handoutPage ? `<div id="ho-mount" class="ho" aria-live="polite"><p class="empty">Loading the handout preview…</p></div>` : ''}`;
 }
+/* Web preview of the handout, drawn from the same file that builds the Word download. */
+function renderHandout(el, d) {
+  const figs = f => !f || !f.length ? '' : `<div class="ho-figs${f.length === 1 ? ' one' : ''}">${f.map(x => `<figure><a href="${esc(x.src)}" target="_blank" rel="noopener"><img src="${esc(x.src)}" alt="${esc(x.cap)}" width="${x.w}" height="${x.h}" loading="lazy"></a><figcaption>${esc(x.cap)}</figcaption></figure>`).join('')}</div>`;
+  const qs = (list, start) => !list || !list.length ? '' : `<ol class="ho-qs" start="${start}">${list.map(q => `<li>${esc(q)}</li>`).join('')}</ol>`;
+  let h = `<p class="ho-note">Preview of the handout. Write your answers in the Word file or on the printout.</p>`;
+  for (const b of d.blocks) {
+    if (b.kind === 'section') h += `<h3 class="ho-sec">${esc(b.title)}</h3>${(b.text || []).map(t => `<p>${esc(t)}</p>`).join('')}`;
+    else if (b.kind === 'note') h += `<div class="ho-box"><b>${esc(b.title)}</b>${(b.text || []).map(t => `<p>${esc(t)}</p>`).join('')}${(b.items || []).length ? `<ul>${b.items.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}</div>`;
+    else if (b.kind === 'figs') h += figs(b.figs);
+    else if (b.kind === 'case') {
+      let n = (b.qs || []).length + 1;
+      h += `<article class="ho-case"><h4>${esc(b.title)}</h4>${b.id ? `<p class="ho-id">Case ID: ${esc(b.id)}</p>` : ''}${b.history ? `<p><b>History:</b> ${esc(b.history)}</p>` : ''}
+        ${(b.text || []).map(t => `<p>${esc(t)}</p>`).join('')}
+        ${b.table ? `<div class="ho-tbl"><table><thead><tr>${b.table.head.map(x => `<th scope="col">${esc(x)}</th>`).join('')}</tr></thead><tbody>${b.table.rows.map(r => `<tr>${r.map(x => `<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}
+        ${figs(b.figs)}${qs(b.qs, 1)}
+        ${(b.after || []).map(a => { const out = `${a.text ? `<p><i>${esc(a.text)}</i></p>` : ''}${figs(a.figs)}${qs(a.qs, n)}`; n += (a.qs || []).length; return out; }).join('')}</article>`;
+    }
+  }
+  h += `<details class="ho-ref"><summary>Quick reference: CLASS-C, distribution, DDDEMT, CHHANGS</summary>${d.quickref.map(q => `<div><b>${esc(q.title)}</b><ul>${q.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')}</details>`;
+  el.innerHTML = h;
+}
+function practiceBlock(L) {
+  const items = L.practice || [];
+  if (!items.length) return '<p class="empty">Interactive practice for this lab is coming.</p>';
+  return `<p>Pick a station. It opens right here.</p>
+    <div class="st-pick" role="group" aria-label="Practice stations">${items.map((p, i) => `<button type="button" class="st-btn" data-st="${i}" aria-pressed="${i === 0}">${esc(p.label)}</button>`).join('')}</div>
+    <div class="st-stage"><iframe id="st-frame" title="${esc(items[0].label)}" src="${esc(embedUrl(items[0].url))}"></iframe></div>
+    <p class="note"><a id="st-full" href="${esc(items[0].url)}" target="_blank" rel="noopener">Open this station full screen (opens in a new tab)</a></p>`;
+}
+const embedUrl = u => u.replace(/^practice\.html/, 'practice.html?embed=1');
+function wirePractice(L) {
+  const fr = $('#st-frame'); if (!fr) return;
+  view.querySelectorAll('.st-btn').forEach(b => b.addEventListener('click', () => {
+    const p = L.practice[+b.dataset.st];
+    view.querySelectorAll('.st-btn').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    fr.style.height = ''; fr.title = p.label; fr.src = embedUrl(p.url); $('#st-full').href = p.url;
+  }));
+}
+window.addEventListener('message', e => {
+  const fr = $('#st-frame');
+  if (fr && e.source === fr.contentWindow && e.data && typeof e.data.height === 'number') fr.style.height = Math.max(240, Math.ceil(e.data.height) + 8) + 'px';
+});
 function labPage(n) {
   const L = lab(n); if (!L) return notFound();
   const wk = weekOfLab(n);
   baseNav('', [{ label: `Week ${wk}`, href: `#week-${wk}`, sub: true }, { label: `Lab ${n}`, href: `#lab-${n}`, on: true, sub: true }]);
-  const practice = (L.practice || []).length
-    ? `<p>Interactive stations to use during or after lab:</p><ol class="steps">${L.practice.map(p => `<li><a href="${esc(p.url)}"${linkAttrs(p.url)}>${esc(p.label)}${newTab(p.url)}</a></li>`).join('')}</ol>`
-    : '<p class="empty">Interactive practice for this lab is coming.</p>';
   page(`Lab ${n}: ${L.title}`, `<h1>Lab ${n} · ${esc(L.title)}</h1>${back(`#week-${wk}`, `Back to Week ${wk}`)}
    ${jump([['s-intro', 'Introduction'], ['s-handout', 'Handout'], ['s-practice', 'Practice'], ['s-turnin', 'Turn in']])}
    <section class="sec" id="s-intro" aria-labelledby="h-intro"><h2 id="h-intro">Introduction</h2>
      <p>${esc(who(L.instructors))} · ${esc(fmt(L.date, true))}</p>${paras(L.intro)}${objectivesList(L.objectives)}</section>
    <section class="sec" id="s-handout" aria-labelledby="h-handout"><h2 id="h-handout">Handout</h2>${handoutBlock(L)}</section>
-   <section class="sec" id="s-practice" aria-labelledby="h-practice"><h2 id="h-practice">Practice</h2>${practice}</section>
+   <section class="sec" id="s-practice" aria-labelledby="h-practice"><h2 id="h-practice">Practice</h2>${practiceBlock(L)}</section>
    <section class="sec" id="s-turnin" aria-labelledby="h-turnin"><h2 id="h-turnin">Turn in</h2>${paras(L.turnIn) || '<p class="empty">Your instructor will tell you how to turn in the handout.</p>'}</section>`);
+  wirePractice(L);
+  const m = $('#ho-mount');
+  if (m) fetch(L.handoutPage, { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject(r.status))
+    .then(d => { if ($('#ho-mount') === m) renderHandout(m, d); })
+    .catch(() => { m.innerHTML = '<p class="empty">The preview could not load. Use the download above.</p>'; });
 }
 
 function examPage(n) {

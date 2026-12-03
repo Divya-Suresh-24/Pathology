@@ -1,0 +1,181 @@
+{
+ "lab": 4,
+ "title": "Cell Adaptations, Accumulations, Calcification",
+ "instructor": "Dr. Eric Cassmann",
+ "date": "2027-02-10",
+ "course": "VPTH 7342 Anatomic Pathology I",
+ "term": "Spring 2027",
+ "objectives": [
+  "Describe specimens with CLASS-C and distinguish lesions from normal anatomic variation.",
+  "Define and recognize atrophy, hypertrophy, hyperplasia, metaplasia and dysplasia.",
+  "Identify causes of chronic cell injury (nutrient deprivation, workload imbalance, hormonal disturbance) and explain how they lead to adaptations.",
+  "Describe the gross and microscopic features of intracellular lipid (steatosis) and glycogen.",
+  "Analyze how accumulations affect cell health, e.g., glucocorticoid excess or impaired lipoprotein release.",
+  "Differentiate dystrophic from metastatic calcification.",
+  "Identify and interpret exogenous (e.g., carbon) and endogenous pigments (melanin, lipofuscin, hemosiderin, bilirubin)."
+ ],
+ "blocks": [
+  {
+   "kind": "section",
+   "title": "Gross specimens",
+   "text": [
+    "Describe each lesion with CLASS-C (color, location, appearance, shape, size, consistency) and give its distribution (focal, multifocal, multifocal to coalescing, locally extensive, diffuse). Always start with the organ or tissue: [Organ/location] + [distribution] + [CLASS-C attributes]."
+   ]
+  },
+  {
+   "kind": "case",
+   "title": "Case 1: Brain, ram",
+   "id": "57 Gabe",
+   "history": "Brain from a 4-year-old ram that died.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the change(s).",
+    "Name the change(s).",
+    "What is the significance of this lesion? How does it relate to the death of the animal?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 2: Canine",
+   "id": "13 / 09H5582",
+   "history": "Tissue from a 12-year-old dog presented for humane euthanasia.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the change(s), including the cut surface.",
+    "If the microscopic findings rule out neoplasia, hemorrhage and inflammatory infiltrates, what is the most likely lesion (morphologic diagnosis)?",
+    "What is the significance of this lesion?",
+    "What adaptive process is occurring in this lesion?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 3: Foal",
+   "id": "20",
+   "history": "Newborn foal unable to stand, disoriented and having seizures.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the change(s).",
+    "Name the lesion(s).",
+    "What adaptive process is occurring here?",
+    "What is the duration of this lesion (acute or chronic)?",
+    "Is this lesion congenital or acquired, or can it be both?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 4: Feline",
+   "id": "17H8443",
+   "history": "8-year-old cat in shock with thready femoral pulses, tachypnea, bradycardia, severe icterus and dull mentation. The owners think the cat has not eaten in a while.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the change(s).",
+    "Name the lesion(s).",
+    "Describe the process occurring in this case and give three broad causes for it in the liver."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 5: Bovine",
+   "id": "16H2414",
+   "history": "10-month-old heifer with pneumonia over the winter and recent marked weight loss.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the change(s).",
+    "Name the lesion(s).",
+    "What are the two types of pathologic calcification? Describe the possible pathogenesis of each."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 6: Sulcata tortoise",
+   "id": "15H4181",
+   "history": "The owners tried to induce hibernation, which Sulcata tortoises do not do. Dehydration and malnutrition are suspected, and bloodwork suggests multisystemic organ failure.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the change(s).",
+    "What is the likely cause and name of this disease?",
+    "When these crystals precipitate in the synovium they are not inert. What type of response, and which cells, would you expect around these tophi on histology?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 7: Feline",
+   "id": "17H1157",
+   "history": "15-year-old domestic shorthair cat, declining for months, with elevated circulating T4. The cat decompensated and was euthanized.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the changes.",
+    "Name the lesions.",
+    "What adaptive changes are occurring, and how are they related?"
+   ],
+   "after": [],
+   "table": null
+  }
+ ],
+ "quickref": [
+  {
+   "title": "CLASS-C",
+   "items": [
+    "Color",
+    "Location (and distribution)",
+    "Appearance of surface and cut surface",
+    "Shape",
+    "Size (metric)",
+    "Consistency and texture"
+   ]
+  },
+  {
+   "title": "Distribution",
+   "items": [
+    "Focal",
+    "Multifocal",
+    "Multifocal to coalescing",
+    "Locally extensive",
+    "Diffuse"
+   ]
+  },
+  {
+   "title": "Morphologic diagnosis (DDDEMT)",
+   "items": [
+    "Organ, then: degree (severity)",
+    "Duration",
+    "Distribution",
+    "Exudate",
+    "Modifier",
+    "Tissue (the -itis word)"
+   ]
+  },
+  {
+   "title": "CHHANGS: differentials for a lump or bump",
+   "items": [
+    "Cyst: fluid-filled pocket lined by epithelium",
+    "Hematoma: localized collection of blood in a tissue",
+    "Hyperplasia: non-neoplastic increase in normal cells",
+    "Abscess: localized collection of pus",
+    "Neoplasia: uncontrolled cell growth",
+    "Granuloma: chronic inflammation dominated by macrophages",
+    "Seroma: sterile fluid in a pocket or tissue plane"
+   ]
+  }
+ ],
+ "docx": "handouts/lab-04-cell-adaptations-accumulations.docx"
+}

@@ -1,0 +1,140 @@
+{
+ "lab": 12,
+ "title": "Pancreatic Pathology",
+ "instructor": "Dr. Eric Cassmann",
+ "date": "2027-05-05",
+ "course": "VPTH 7342 Anatomic Pathology I",
+ "term": "Spring 2027",
+ "objectives": [
+  "Use CLASS-C to describe gross lesions of the pancreas, mesentery and intestinal serosa.",
+  "Use lesion distribution to separate localized insults from systemic or chronic processes.",
+  "Write morphologic diagnoses for acute necrohemorrhagic pancreatitis, chronic fibrosing pancreatitis and fat necrosis.",
+  "Outline the autodigestion cascade of acute pancreatitis: trypsinogen activation and failure of protective inhibitors.",
+  "Explain how recurrent inflammation leads to parenchymal loss, fibrosis and pseudolobules in chronic pancreatitis.",
+  "Predict outcomes of end-stage pancreatic disease, such as exocrine pancreatic insufficiency and diabetes mellitus.",
+  "Weigh gross features of neoplasia against inflammation, including local invasion and peritoneal seeding (carcinomatosis)."
+ ],
+ "blocks": [
+  {
+   "kind": "section",
+   "title": "Gross specimens",
+   "text": [
+    "Describe each lesion with CLASS-C (color, location, appearance, shape, size, consistency) and give its distribution (focal, multifocal, multifocal to coalescing, locally extensive, diffuse). Always start with the organ or tissue: [Organ/location] + [distribution] + [CLASS-C attributes]."
+   ]
+  },
+  {
+   "kind": "case",
+   "title": "Case 1: Feline",
+   "id": "285_19H8954; 154_10H1033",
+   "history": "Two young cats adopted from the humane society two weeks ago, with lethargy, anorexia and distended abdomens.",
+   "figs": [],
+   "text": [
+    "Microscopically, foci on the intestinal serosa are made of many macrophages mixed with neutrophils and fibrin."
+   ],
+   "qs": [
+    "Describe the lesions.",
+    "Give a morphologic diagnosis for the intestinal and mesenteric lesions.",
+    "Name the disease.",
+    "Briefly outline the pathogenesis.",
+    "Which clinical pathology findings would support your diagnosis?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 2: Pancreas, several specimens",
+   "id": null,
+   "history": null,
+   "figs": [],
+   "text": [
+    "Examples of normal pancreas (A), chronic pancreatitis (B), and pancreatic and peripancreatic fat necrosis with acute pancreatitis (C)."
+   ],
+   "qs": [
+    "Describe the specimens in groups B and C.",
+    "Give morphologic diagnoses.",
+    "Outline the pathogenesis of the acute pancreatitis lesion."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 3: Canine",
+   "id": "280-19H6147",
+   "history": "14-year-old obese female Sheltie.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesions.",
+    "Give a morphologic diagnosis.",
+    "What sort of process do you think led to these lesions?",
+    "What might have happened if this process had continued?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 4: Feline pancreas",
+   "id": "24H13987",
+   "history": null,
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the changes.",
+    "Is this most likely inflammatory or neoplastic? Can you tell grossly? Which features suggest a malignant neoplasm?",
+    "What is the biologic behavior of a malignant neoplasm of the exocrine pancreas?"
+   ],
+   "after": [],
+   "table": null
+  }
+ ],
+ "quickref": [
+  {
+   "title": "CLASS-C",
+   "items": [
+    "Color",
+    "Location (and distribution)",
+    "Appearance of surface and cut surface",
+    "Shape",
+    "Size (metric)",
+    "Consistency and texture"
+   ]
+  },
+  {
+   "title": "Distribution",
+   "items": [
+    "Focal",
+    "Multifocal",
+    "Multifocal to coalescing",
+    "Locally extensive",
+    "Diffuse"
+   ]
+  },
+  {
+   "title": "Morphologic diagnosis (DDDEMT)",
+   "items": [
+    "Organ, then: degree (severity)",
+    "Duration",
+    "Distribution",
+    "Exudate",
+    "Modifier",
+    "Tissue (the -itis word)"
+   ]
+  },
+  {
+   "title": "CHHANGS: differentials for a lump or bump",
+   "items": [
+    "Cyst: fluid-filled pocket lined by epithelium",
+    "Hematoma: localized collection of blood in a tissue",
+    "Hyperplasia: non-neoplastic increase in normal cells",
+    "Abscess: localized collection of pus",
+    "Neoplasia: uncontrolled cell growth",
+    "Granuloma: chronic inflammation dominated by macrophages",
+    "Seroma: sterile fluid in a pocket or tissue plane"
+   ]
+  }
+ ],
+ "docx": "handouts/lab-12-pancreatic-pathology.docx"
+}

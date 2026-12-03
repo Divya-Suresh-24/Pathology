@@ -1,0 +1,330 @@
+{
+ "lab": 3,
+ "title": "Necrosis",
+ "instructor": "Dr. Todd M. Bell",
+ "date": "2027-02-03",
+ "course": "VPTH 7342 Anatomic Pathology I",
+ "term": "Spring 2027",
+ "objectives": [
+  "Name and describe each type of necrosis, and explain how they are related and how they differ.",
+  "List the expected fate or resolution of each lesion examined grossly.",
+  "List several macroscopic and microscopic features of necrotic tissue."
+ ],
+ "blocks": [
+  {
+   "kind": "note",
+   "title": "How this lab runs",
+   "text": [],
+   "items": [
+    "Look at all the gross specimens and answer the questions. Your group will describe its assigned specimen to the class.",
+    "Then examine three virtual slides: canine pancreas (VPTH 342/17H7250B-82331), bovine lung (17H7210E) and porcine skeletal muscle (VPTH 342/14M1737B2-38688).",
+    "For every case, think about how the lesion will resolve."
+   ]
+  },
+  {
+   "kind": "section",
+   "title": "Gross specimens",
+   "text": [
+    "Describe each lesion with CLASS-C (color, location, appearance, shape, size, consistency) and give its distribution (focal, multifocal, multifocal to coalescing, locally extensive, diffuse). Always start with the organ or tissue: [Organ/location] + [distribution] + [CLASS-C attributes]."
+   ]
+  },
+  {
+   "kind": "case",
+   "title": "Case 1: Bovine",
+   "id": null,
+   "history": "5-month-old black and white heifer with a 1-month history of coughing, going off feed and failure to gain.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-03/01.jpg",
+     "cap": "Case 1, image 1",
+     "w": 1046,
+     "h": 653
+    },
+    {
+     "src": "handouts/img/lab-03/02.jpg",
+     "cap": "Case 1, image 2",
+     "w": 748,
+     "h": 495
+    },
+    {
+     "src": "handouts/img/lab-03/03.jpg",
+     "cap": "Case 1, cut surface",
+     "w": 494,
+     "h": 879
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the changes.",
+    "What type of necrosis is this?",
+    "How does it compare with other types of necrosis?",
+    "Explain in detail.",
+    "Will this lesion resolve?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 2: Canine",
+   "id": null,
+   "history": "14-year-old castrated male Yorkshire terrier with lethargy, depression and severe abdominal pain.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-03/04.jpg",
+     "cap": "Case 2, pancreas",
+     "w": 1001,
+     "h": 477
+    },
+    {
+     "src": "handouts/img/lab-03/05.jpg",
+     "cap": "Case 2, an example from a different case",
+     "w": 706,
+     "h": 561
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the changes.",
+    "What type of necrosis is this?",
+    "Describe the features of this type of necrosis.",
+    "How will this lesion resolve?",
+    "What effect could this lesion have on the rest of the body?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 3: Equine",
+   "id": null,
+   "history": "2-year-old female Quarter Horse with abdominal discomfort, poor appetite and behavioral changes.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-03/06.jpg",
+     "cap": "Case 3, stomach",
+     "w": 740,
+     "h": 987
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the changes.",
+    "What is this lesion?",
+    "List at least 3 potential causes for this lesion."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 4: Feline",
+   "id": null,
+   "history": "An adult intact male domestic shorthair cat was found laterally recumbent and in respiratory distress in Central Park, New York, and died on the way to an emergency clinic.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-03/07.jpg",
+     "cap": "Case 4 (courtesy of Noah's Arkive)",
+     "w": 1076,
+     "h": 717
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the changes.",
+    "What type of necrosis is this?",
+    "Explain in detail.",
+    "How will this lesion resolve?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 5: Bovine",
+   "id": null,
+   "history": "No history provided.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-03/08.jpg",
+     "cap": "Case 5, kidney",
+     "w": 1241,
+     "h": 807
+    },
+    {
+     "src": "handouts/img/lab-03/09.jpg",
+     "cap": "Case 5, kidney, cut section",
+     "w": 821,
+     "h": 364
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the changes.",
+    "What type of necrosis is this?",
+    "Explain in detail.",
+    "How will this lesion resolve?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 6: Bovine (image only)",
+   "id": "Courtesy of Noah's Arkive 23891",
+   "history": "Steer with lameness on fescue pasture.",
+   "figs": [
+    {
+     "src": "handouts/img/lab-03/10.jpg",
+     "cap": "Case 6, distal limbs",
+     "w": 544,
+     "h": 315
+    }
+   ],
+   "text": [],
+   "qs": [
+    "Describe the changes.",
+    "What type of necrosis is this?",
+    "Explain in detail.",
+    "List at least 2 potential causes for this lesion in cattle."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "section",
+   "title": "Histopathology",
+   "text": [
+    "Normal histology for comparison: PathWeb (medicine.nus.edu.sg/pathweb/normal-histology) has pancreas, lung and skeletal muscle."
+   ]
+  },
+  {
+   "kind": "case",
+   "title": "Slide 1: Pancreas, canine",
+   "id": "VPTH 342/17H7250B-82331",
+   "history": null,
+   "figs": [
+    {
+     "src": "handouts/img/lab-03/11.jpg",
+     "cap": "Slide 1, subgross",
+     "w": 877,
+     "h": 688
+    },
+    {
+     "src": "handouts/img/lab-03/12.jpg",
+     "cap": "Slide 1, higher magnification",
+     "w": 921,
+     "h": 721
+    }
+   ],
+   "text": [
+    "View with gross case 2. This slide introduces the microscopic appearance of fat necrosis associated with pancreatitis."
+   ],
+   "qs": [
+    "Describe the cellular changes in the slide that are related to necrosis.",
+    "What is saponification?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Slide 2: Lung, bovine",
+   "id": "17H7210E",
+   "history": null,
+   "figs": [
+    {
+     "src": "handouts/img/lab-03/13.jpg",
+     "cap": "Slide 2, low magnification",
+     "w": 907,
+     "h": 711
+    },
+    {
+     "src": "handouts/img/lab-03/14.jpg",
+     "cap": "Slide 2, higher magnification",
+     "w": 881,
+     "h": 691
+    }
+   ],
+   "text": [
+    "This slide introduces the microscopic appearance of caseous necrosis associated with Mycoplasma bovis, a bacterial respiratory pathogen of cattle."
+   ],
+   "qs": [
+    "Describe the cellular changes in the slide that are related to necrosis.",
+    "How do you think these bacteria cause necrosis in the lungs?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Slide 3: Skeletal muscle, porcine",
+   "id": "VPTH 342/14M1737B2-38688",
+   "history": null,
+   "figs": [
+    {
+     "src": "handouts/img/lab-03/15.jpg",
+     "cap": "Slide 3",
+     "w": 1019,
+     "h": 592
+    }
+   ],
+   "text": [
+    "This slide introduces the microscopic appearance of coagulative necrosis."
+   ],
+   "qs": [
+    "Describe the cellular changes in the muscle that are related to necrosis.",
+    "What type of necrosis is present?"
+   ],
+   "after": [],
+   "table": null
+  }
+ ],
+ "quickref": [
+  {
+   "title": "CLASS-C",
+   "items": [
+    "Color",
+    "Location (and distribution)",
+    "Appearance of surface and cut surface",
+    "Shape",
+    "Size (metric)",
+    "Consistency and texture"
+   ]
+  },
+  {
+   "title": "Distribution",
+   "items": [
+    "Focal",
+    "Multifocal",
+    "Multifocal to coalescing",
+    "Locally extensive",
+    "Diffuse"
+   ]
+  },
+  {
+   "title": "Morphologic diagnosis (DDDEMT)",
+   "items": [
+    "Organ, then: degree (severity)",
+    "Duration",
+    "Distribution",
+    "Exudate",
+    "Modifier",
+    "Tissue (the -itis word)"
+   ]
+  },
+  {
+   "title": "CHHANGS: differentials for a lump or bump",
+   "items": [
+    "Cyst: fluid-filled pocket lined by epithelium",
+    "Hematoma: localized collection of blood in a tissue",
+    "Hyperplasia: non-neoplastic increase in normal cells",
+    "Abscess: localized collection of pus",
+    "Neoplasia: uncontrolled cell growth",
+    "Granuloma: chronic inflammation dominated by macrophages",
+    "Seroma: sterile fluid in a pocket or tissue plane"
+   ]
+  }
+ ],
+ "docx": "handouts/lab-03-necrosis.docx"
+}

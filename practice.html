@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Animated, interactive practice stations and quizzes for VPTH 7342 Labs 1–4.">
+<meta name="description" content="Animated, interactive practice stations and quizzes for VPTH 7342 Labs 1–12.">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}</style>
 <title>Lab practice stations · VPTH 7342</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -249,6 +249,16 @@ footer .wrap{display:grid;gap:6px}
 
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* embed mode: one station inside the course site's lab page */
+.embed header.top,.embed footer,.embed .lab-hero{display:none!important}
+.embed body{background:transparent}
+.embed .station{display:none}
+.embed .station.embed-on{display:block;margin:0;padding-top:4px}
+.embed .wrap{padding-left:2px;padding-right:2px;max-width:none}
+.embed main{padding:0}
+.embed .station-head .no{display:none}
+.embed .station-head{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.embed .station-head p{max-width:none}
 </style>
 </head>
 <body>
@@ -262,6 +272,17 @@ footer .wrap{display:grid;gap:6px}
       <a href="#lab3" data-nav="lab3">Lab 3 · Necrosis</a>
       <a href="#lab4" data-nav="lab4">Lab 4 · Adaptations</a>
       <a href="#exam1" data-nav="exam1">Exam 1 practice</a>
+      <a href="#lab5" data-nav="lab5">Lab 5 · Circulation</a>
+      <a href="#lab6" data-nav="lab6">Lab 6 · Acute inflammation</a>
+      <a href="#lab7" data-nav="lab7">Lab 7 · Chronic inflammation</a>
+      <a href="#lab8" data-nav="lab8">Lab 8 · Neoplasia I</a>
+      <a href="#lab9" data-nav="lab9">Lab 9 · Neoplasia II</a>
+      <a href="#lab10" data-nav="lab10">Lab 10 · Neuro</a>
+      <a href="#lab11" data-nav="lab11">Lab 11 · Liver</a>
+      <a href="#lab12" data-nav="lab12">Lab 12 · Pancreas</a>
+      <a href="#exam2" data-nav="exam2">Exam 2 practice</a>
+      <a href="#exam3" data-nav="exam3">Exam 3 practice</a>
+      <a href="#exam4" data-nav="exam4">Final practice</a>
     </nav>
   </div>
 </header>
@@ -272,7 +293,7 @@ footer .wrap{display:grid;gap:6px}
   <div class="wrap home-hero">
     <div class="bar"></div>
     <h1>Practise the lab before, between and after lab.</h1>
-    <p class="lede">Animated, interactive stations for Labs 1–4 of VPTH 7342. Scrub through a cell as it swells and dies, watch an infarct age, press on tissue to feel the consistency terms, and test yourself with questions written from the lab keys.</p>
+    <p class="lede">Animated, interactive stations for all 12 labs of VPTH 7342. Scrub through a cell as it swells and dies, watch an infarct age, press on tissue to feel the consistency terms, and test yourself with questions written from the lab keys.</p>
     <div class="controls" style="margin-top:22px">
       <a class="btn" href="#l2-time">Open the cell injury timelapse</a>
       <a class="btn ghost" href="#exam1">Exam 1 practice</a>
@@ -300,12 +321,52 @@ footer .wrap{display:grid;gap:6px}
         <ul><li>Adaptation simulator</li><li>Hyperthyroid cat and hydrocephalus</li><li>Lipid vs. glycogen, float test</li><li>Calcification, pigments, CHHANGS</li></ul>
         <span class="who">Dr. Cassmann</span>
       </a>
+      <a class="labcard" href="#lab5">
+        <span class="ln">05</span><h3>Circulatory Disturbances</h3>
+        <ul><li>Edema: four ways fluid escapes</li><li>Thrombosis: Virchow’s triad</li><li>Infarcts: pale or red?</li><li>Lab 5 quiz</li></ul>
+        <span class="who">Dr. Cassmann</span>
+      </a>
+      <a class="labcard" href="#lab6">
+        <span class="ln">06</span><h3>Acute Inflammation</h3>
+        <ul><li>Leukocyte emigration</li><li>Name the exudate and the -itis</li><li>Build a morphologic diagnosis</li><li>Lab 6 quiz</li></ul>
+        <span class="who">Dr. Bell</span>
+      </a>
+      <a class="labcard" href="#lab7">
+        <span class="ln">07</span><h3>Chronic Inflammation</h3>
+        <ul><li>Acute or chronic?</li><li>Lab 7 quiz</li></ul>
+        <span class="who">Dr. Bell</span>
+      </a>
+      <a class="labcard" href="#lab8">
+        <span class="ln">08</span><h3>Neoplasia I</h3>
+        <ul><li>Name the neoplasm</li><li>Lab 8 quiz</li></ul>
+        <span class="who">Dr. Bell</span>
+      </a>
+      <a class="labcard" href="#lab9">
+        <span class="ln">09</span><h3>Neoplasia II and Congenital Defects</h3>
+        <ul><li>How did it spread?</li><li>Lab 9 quiz</li></ul>
+        <span class="who">Dr. Cassmann</span>
+      </a>
+      <a class="labcard" href="#lab10">
+        <span class="ln">10</span><h3>Neuropathology</h3>
+        <ul><li>Inflammation pattern → likely agent</li><li>Lab 10 quiz</li></ul>
+        <span class="who">Dr. Bell</span>
+      </a>
+      <a class="labcard" href="#lab11">
+        <span class="ln">11</span><h3>Hepatobiliary Pathology</h3>
+        <ul><li>Liver: patterns of necrosis</li><li>Lab 11 quiz</li></ul>
+        <span class="who">Dr. Cassmann</span>
+      </a>
+      <a class="labcard" href="#lab12">
+        <span class="ln">12</span><h3>Pancreatic Pathology</h3>
+        <ul><li>Acute pancreatitis step by step</li><li>Lab 12 quiz</li></ul>
+        <span class="who">Dr. Cassmann</span>
+      </a>
     </div>
     <h2 style="margin-top:28px">How to use it</h2>
     <div class="howto">
       <div><b>Before lab</b>Work through the stations for that week. Each one takes 3–8 minutes.</div>
       <div><b>In lab</b>Keep the CLASS-C tagger and description builder open while you write your descriptions.</div>
-      <div><b>Before Exam 1</b>Do the quiz at the end of each lab, then the mixed Exam 1 practice set.</div>
+      <div><b>Before an exam</b>Do the quiz at the end of each lab, then the mixed exam practice set.</div>
       <div><b>About the images</b>All illustrations are schematic drawings, not specimen photos. Use them to learn the pattern, then look for it on the real specimens.</div>
     </div>
   </div>
@@ -532,6 +593,211 @@ footer .wrap{display:grid;gap:6px}
     </section>
   </div>
 </section>
+<section class="view" id="lab5" data-view="lab5">
+  <div class="wrap lab-hero">
+    <div class="bar"></div>
+    <h1>Lab 5 · Circulatory Disturbances</h1>
+    <div class="meta"><span>Dr. Eric Cassmann</span></div>
+    <ol class="obj"><li>Identify the gross features of subcutaneous and pulmonary edema.</li><li>Contrast local and generalized edema and relate them to cardiac or protein-losing disease.</li><li>Tell active hyperemia from passive congestion, grossly and hemodynamically.</li><li>Describe Virchow&#x27;s triad and how it leads to an antemortem thrombus.</li><li>Distinguish an antemortem thrombus from a postmortem clot.</li><li>Recognize petechiae, ecchymoses and hematomas, and how platelet or coagulation defects cause them.</li><li>Explain infarction and recognize pale and hemorrhagic infarcts.</li><li>Relate venous obstruction (torsion, intussusception, strangulation) to venous infarction.</li><li>Define embolism and explain septic vs. bland emboli.</li></ol>
+    <nav class="toc" aria-label="Lab 5 stations"><a href="#l5-edema">Edema: four ways fluid escapes</a><a href="#l5-virchow">Thrombosis: Virchow’s triad</a><a href="#l5-infarct">Infarcts: pale or red?</a><a href="#l5-quiz">Lab 5 quiz</a></nav>
+  </div>
+  <div class="wrap">
+    <section class="station" id="l5-edema">
+      <div class="station-head"><span class="no">1</span><h2>Edema: four ways fluid escapes</h2><p>Move the sliders or pick a case. Watch fluid leave the capillary and build up in the tissue when the balance fails.</p></div>
+      <div data-mount="l5Edema"></div>
+      <p class="src"><b>Source:</b> Lab 5 worksheet, cases 3 and histo 1; Zachary, PBVD 7th ed., ch. 2.</p>
+    </section>
+    <section class="station" id="l5-virchow">
+      <div class="station-head"><span class="no">2</span><h2>Thrombosis: Virchow’s triad</h2><p>Pick a scenario to see which arms of the triad it activates, then sort thrombus from clot.</p></div>
+      <div data-mount="l5Virchow"></div>
+      <p class="src"><b>Source:</b> Lab 5 worksheet, cases 1–2 and histo 2.</p>
+    </section>
+    <section class="station" id="l5-infarct">
+      <div class="station-head"><span class="no">3</span><h2>Infarcts: pale or red?</h2><p>Choose an organ and a blocked vessel, then play the timeline.</p></div>
+      <div data-mount="l5Infarct"></div>
+      <p class="src"><b>Source:</b> Lab 5 worksheet, cases 1 and 5.</p>
+    </section>
+    <section class="station" id="l5-quiz">
+      <div class="station-head"><span class="no">4</span><h2>Lab 5 quiz</h2><p>Mixed questions on Lab 5. Each answer shows the reasoning.</p></div>
+      <div class="card" data-mount="l5Quiz"></div>
+    </section>
+  </div>
+</section>
+
+<section class="view" id="lab6" data-view="lab6">
+  <div class="wrap lab-hero">
+    <div class="bar"></div>
+    <h1>Lab 6 · Acute Inflammation</h1>
+    <div class="meta"><span>Dr. Todd M. Bell</span></div>
+    <ol class="obj"><li>Recognize acute inflammation by gross and microscopic examination of tissues.</li><li>Classify inflammatory lesions on the basis of gross and microscopic features.</li><li>Practice formulating a morphologic diagnosis.</li></ol>
+    <nav class="toc" aria-label="Lab 6 stations"><a href="#l6-emig">Leukocyte emigration</a><a href="#l6-exudate">Name the exudate and the -itis</a><a href="#l6-mdx">Build a morphologic diagnosis</a><a href="#l6-quiz">Lab 6 quiz</a></nav>
+  </div>
+  <div class="wrap">
+    <section class="station" id="l6-emig">
+      <div class="station-head"><span class="no">1</span><h2>Leukocyte emigration</h2><p>Step through how a neutrophil leaves a venule and reaches bacteria.</p></div>
+      <div data-mount="l6Emig"></div>
+      <p class="src"><b>Source:</b> Zachary, PBVD 7th ed., ch. 3.</p>
+    </section>
+    <section class="station" id="l6-exudate">
+      <div class="station-head"><span class="no">2</span><h2>Name the exudate and the -itis</h2><p>Turn on what you see in the exudate, then name inflammation at each site from the lab.</p></div>
+      <div data-mount="l6Exudate"></div>
+      <p class="src"><b>Source:</b> Lab 6 handout, cases 1–6.</p>
+    </section>
+    <section class="station" id="l6-mdx">
+      <div class="station-head"><span class="no">3</span><h2>Build a morphologic diagnosis</h2><p>Choose each part of DDDEMT, then check it.</p></div>
+      <div data-mount="l6Mdx"></div>
+      <p class="src"><b>Source:</b> Lab 6 handout, VP 045 and VP 182.</p>
+    </section>
+    <section class="station" id="l6-quiz">
+      <div class="station-head"><span class="no">4</span><h2>Lab 6 quiz</h2><p>Mixed questions on Lab 6. Each answer shows the reasoning.</p></div>
+      <div class="card" data-mount="l6Quiz"></div>
+    </section>
+  </div>
+</section>
+
+<section class="view" id="lab7" data-view="lab7">
+  <div class="wrap lab-hero">
+    <div class="bar"></div>
+    <h1>Lab 7 · Chronic Inflammation</h1>
+    <div class="meta"><span>Dr. Todd M. Bell</span></div>
+    <ol class="obj"><li>State under what circumstances inflammation becomes chronic.</li><li>Contrast acute and chronic inflammatory lesions by their gross and microscopic features.</li><li>Explain the difference between fibrinous and fibrous, especially for adhesions, and the fate of each.</li></ol>
+    <nav class="toc" aria-label="Lab 7 stations"><a href="#l7-sort">Acute or chronic?</a><a href="#l7-quiz">Lab 7 quiz</a></nav>
+  </div>
+  <div class="wrap">
+    <section class="station" id="l7-sort">
+      <div class="station-head"><span class="no">1</span><h2>Acute or chronic?</h2><p>Decide whether each finding is acute or chronic.</p></div>
+      <div data-mount="l7Sort"></div>
+      <p class="src"><b>Source:</b> Lab 7 handout.</p>
+    </section>
+    <section class="station" id="l7-quiz">
+      <div class="station-head"><span class="no">2</span><h2>Lab 7 quiz</h2><p>Mixed questions on Lab 7. Each answer shows the reasoning.</p></div>
+      <div class="card" data-mount="l7Quiz"></div>
+    </section>
+  </div>
+</section>
+
+<section class="view" id="lab8" data-view="lab8">
+  <div class="wrap lab-hero">
+    <div class="bar"></div>
+    <h1>Lab 8 · Neoplasia I</h1>
+    <div class="meta"><span>Dr. Todd M. Bell</span></div>
+    <ol class="obj"><li>Name neoplasms, both benign and malignant.</li><li>Use CHHANGS to tell neoplasia from other masses.</li><li>List the features that suggest benign versus malignant behavior.</li></ol>
+    <nav class="toc" aria-label="Lab 8 stations"><a href="#l8-name">Name the neoplasm</a><a href="#l8-quiz">Lab 8 quiz</a></nav>
+  </div>
+  <div class="wrap">
+    <section class="station" id="l8-name">
+      <div class="station-head"><span class="no">1</span><h2>Name the neoplasm</h2><p>Pick the tissue of origin and the behavior to build the tumor name.</p></div>
+      <div data-mount="l8Name"></div>
+      <p class="src"><b>Source:</b> Lab 8 handout; Zachary, PBVD 7th ed., ch. 6.</p>
+    </section>
+    <section class="station" id="l8-quiz">
+      <div class="station-head"><span class="no">2</span><h2>Lab 8 quiz</h2><p>Mixed questions on Lab 8. Each answer shows the reasoning.</p></div>
+      <div class="card" data-mount="l8Quiz"></div>
+    </section>
+  </div>
+</section>
+
+<section class="view" id="lab9" data-view="lab9">
+  <div class="wrap lab-hero">
+    <div class="bar"></div>
+    <h1>Lab 9 · Neoplasia II and Congenital Defects</h1>
+    <div class="meta"><span>Dr. Eric Cassmann</span></div>
+    <ol class="obj"><li>Distinguish primary from metastatic neoplasms, grossly and microscopically.</li><li>Describe lymphatic, hematogenous and transcoelomic spread.</li><li>Contrast the direct effects of a mass with paraneoplastic syndromes.</li><li>Characterize malignancy: infiltrative growth, anaplasia, pleomorphism and mitotic figures.</li><li>Name neoplasms by tissue of origin and behavior.</li><li>Differentiate genetic from congenital defects.</li><li>Define a teratogen and its role in developmental pathology.</li><li>List the three main categories of developmental anomalies.</li></ol>
+    <nav class="toc" aria-label="Lab 9 stations"><a href="#l9-spread">How did it spread?</a><a href="#l9-quiz">Lab 9 quiz</a></nav>
+  </div>
+  <div class="wrap">
+    <section class="station" id="l9-spread">
+      <div class="station-head"><span class="no">1</span><h2>How did it spread?</h2><p>Sort each finding by route of metastasis.</p></div>
+      <div data-mount="l9Spread"></div>
+      <p class="src"><b>Source:</b> Lab 9 worksheet, cases 1, 4 and 6.</p>
+    </section>
+    <section class="station" id="l9-quiz">
+      <div class="station-head"><span class="no">2</span><h2>Lab 9 quiz</h2><p>Mixed questions on Lab 9. Each answer shows the reasoning.</p></div>
+      <div class="card" data-mount="l9Quiz"></div>
+    </section>
+  </div>
+</section>
+
+<section class="view" id="lab10" data-view="lab10">
+  <div class="wrap lab-hero">
+    <div class="bar"></div>
+    <h1>Lab 10 · Neuropathology</h1>
+    <div class="meta"><span>Dr. Todd M. Bell</span></div>
+    <ol class="obj"><li>Describe, in general terms, lesions of the central and peripheral nervous system.</li><li>Produce morphologic diagnoses for lesions in the nervous system.</li></ol>
+    <nav class="toc" aria-label="Lab 10 stations"><a href="#l10-agent">Inflammation pattern → likely agent</a><a href="#l10-quiz">Lab 10 quiz</a></nav>
+  </div>
+  <div class="wrap">
+    <section class="station" id="l10-agent">
+      <div class="station-head"><span class="no">1</span><h2>Inflammation pattern → likely agent</h2><p>Sort each CNS lesion by its most likely cause.</p></div>
+      <div data-mount="l10Agent"></div>
+      <p class="src"><b>Source:</b> Lab 10 handout; Zachary, PBVD 7th ed., ch. 14.</p>
+    </section>
+    <section class="station" id="l10-quiz">
+      <div class="station-head"><span class="no">2</span><h2>Lab 10 quiz</h2><p>Mixed questions on Lab 10. Each answer shows the reasoning.</p></div>
+      <div class="card" data-mount="l10Quiz"></div>
+    </section>
+  </div>
+</section>
+
+<section class="view" id="lab11" data-view="lab11">
+  <div class="wrap lab-hero">
+    <div class="bar"></div>
+    <h1>Lab 11 · Hepatobiliary Pathology</h1>
+    <div class="meta"><span>Dr. Eric Cassmann</span></div>
+    <ol class="obj"><li>Recognize hepatic lipidosis and explain its pathogenesis.</li><li>Build a differential list for diffuse hepatomegaly.</li><li>Interpret an enhanced reticular (lobular) pattern and list its differentials.</li><li>Diagnose end-stage liver (cirrhosis) and explain how ascites develops.</li><li>Characterize cholangiocarcinoma, hepatocellular carcinoma and metastatic disease.</li><li>Recognize hepatic histoplasmosis, omphalophlebitis and necrosuppurative hepatitis.</li></ol>
+    <nav class="toc" aria-label="Lab 11 stations"><a href="#l11-pattern">Liver: patterns of necrosis</a><a href="#l11-quiz">Lab 11 quiz</a></nav>
+  </div>
+  <div class="wrap">
+    <section class="station" id="l11-pattern">
+      <div class="station-head"><span class="no">1</span><h2>Liver: patterns of necrosis</h2><p>Pick a pattern to see where in the lobule it strikes and what causes it.</p></div>
+      <div data-mount="l11Pattern"></div>
+      <p class="src"><b>Source:</b> Lab 11 worksheet, cases 4 and 7.</p>
+    </section>
+    <section class="station" id="l11-quiz">
+      <div class="station-head"><span class="no">2</span><h2>Lab 11 quiz</h2><p>Mixed questions on Lab 11. Each answer shows the reasoning.</p></div>
+      <div class="card" data-mount="l11Quiz"></div>
+    </section>
+  </div>
+</section>
+
+<section class="view" id="lab12" data-view="lab12">
+  <div class="wrap lab-hero">
+    <div class="bar"></div>
+    <h1>Lab 12 · Pancreatic Pathology</h1>
+    <div class="meta"><span>Dr. Eric Cassmann</span></div>
+    <ol class="obj"><li>Describe gross lesions of the pancreas, mesentery and intestinal serosa with CLASS-C.</li><li>Use lesion distribution to separate localized insults from systemic or chronic processes.</li><li>Write morphologic diagnoses for acute necrohemorrhagic pancreatitis, chronic fibrosing pancreatitis and fat necrosis.</li><li>Outline the autodigestion cascade of acute pancreatitis.</li><li>Explain how chronic pancreatitis progresses to fibrosis and pseudolobules.</li><li>Predict the outcomes of end-stage pancreatic disease: exocrine pancreatic insufficiency and diabetes mellitus.</li><li>Tell neoplasia from inflammation grossly and recognize signs of malignancy.</li></ol>
+    <nav class="toc" aria-label="Lab 12 stations"><a href="#l12-cascade">Acute pancreatitis step by step</a><a href="#l12-quiz">Lab 12 quiz</a></nav>
+  </div>
+  <div class="wrap">
+    <section class="station" id="l12-cascade">
+      <div class="station-head"><span class="no">1</span><h2>Acute pancreatitis step by step</h2><p>Follow the autodigestion cascade from trigger to outcome.</p></div>
+      <div data-mount="l12Cascade"></div>
+      <p class="src"><b>Source:</b> Lab 12 worksheet, case 2.</p>
+    </section>
+    <section class="station" id="l12-quiz">
+      <div class="station-head"><span class="no">2</span><h2>Lab 12 quiz</h2><p>Mixed questions on Lab 12. Each answer shows the reasoning.</p></div>
+      <div class="card" data-mount="l12Quiz"></div>
+    </section>
+  </div>
+</section>
+
+<section class="view" id="exam2" data-view="exam2">
+  <div class="wrap lab-hero"><div class="bar"></div><h1>Exam 2 practice</h1><div class="meta"><span>Covers Labs 1–7</span></div>
+    <p class="lede">A mixed set drawn from the lab quizzes, in random order. Start a new set for a different mix.</p></div>
+  <div class="wrap"><section class="station" id="exam2-q"><div class="card" data-mount="exam2Quiz"></div></section></div>
+</section>
+
+<section class="view" id="exam3" data-view="exam3">
+  <div class="wrap lab-hero"><div class="bar"></div><h1>Exam 3 practice</h1><div class="meta"><span>Covers Labs 1–9</span></div>
+    <p class="lede">A mixed set drawn from the lab quizzes, in random order. Start a new set for a different mix.</p></div>
+  <div class="wrap"><section class="station" id="exam3-q"><div class="card" data-mount="exam3Quiz"></div></section></div>
+</section>
+
+<section class="view" id="exam4" data-view="exam4">
+  <div class="wrap lab-hero"><div class="bar"></div><h1>Final exam practice</h1><div class="meta"><span>Covers Labs 1–12</span></div>
+    <p class="lede">A mixed set drawn from the lab quizzes, in random order. Start a new set for a different mix.</p></div>
+  <div class="wrap"><section class="station" id="exam4-q"><div class="card" data-mount="exam4Quiz"></div></section></div>
+</section>
 </main>
 
 <footer>
@@ -676,6 +942,12 @@ function mountWithin(view) {
     try { MOUNTS[k](el); } catch (e) { console.error(k, e); el.appendChild(H('p', { class: 'note', text: 'This station failed to load. Reload the page to try again.' })); }
   });
 }
+const EMBED = new URLSearchParams(location.search).has('embed');
+if (EMBED) {
+  document.documentElement.classList.add('embed');
+  const send = () => parent.postMessage({ vpthFrame: location.hash.slice(1), height: document.documentElement.scrollHeight }, '*');
+  new ResizeObserver(send).observe(document.body); window.addEventListener('load', send);
+}
 function route() {
   let h = (location.hash || '#home').slice(1);
   let target = document.getElementById(h);
@@ -683,6 +955,10 @@ function route() {
   if (!view) { view = document.getElementById('home'); target = view; h = 'home'; }
   document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v === view));
   document.querySelectorAll('[data-nav]').forEach(a => { if (a.dataset.nav === view.id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  if (EMBED) {
+    document.querySelectorAll('.station').forEach(st => st.classList.toggle('embed-on', st === target));
+    mountWithin(target && target.classList.contains('station') ? target : view); return;
+  }
   mountWithin(view);
   const navA = document.querySelector(`[data-nav="${view.id}"]`); if (navA) navA.scrollIntoView({ inline: 'nearest', block: 'nearest' });
   if (target === view) window.scrollTo(0, 0); else target.scrollIntoView({ block: 'start' });
@@ -2484,6 +2760,611 @@ MOUNTS.l4Quiz = el => quiz(el, BANK.lab4);
 
 /* =================== EXAM 1 =================== */
 MOUNTS.examQuiz = el => quiz(el, [...BANK.lab1, ...BANK.lab2, ...BANK.lab3, ...BANK.lab4], { count: 20 });
+
+
+/* =================== SHARED (Labs 5–12) =================== */
+function slider(label, id, onInput, val = 0) {
+  const inp = H('input', { type: 'range', min: 0, max: 100, value: val, id, 'aria-label': label });
+  inp.addEventListener('input', () => onInput(+inp.value / 100));
+  return { wrap: H('div', { class: 'range' }, H('label', { for: id, text: label }), inp), inp };
+}
+/* sort each item into one of several bins; instant feedback with the reason */
+function sorter(el, bins, items, title = 'Sort the examples') {
+  let got = 0, done = 0;
+  const score = H('span', { class: 'pill', text: `0 / ${items.length}` });
+  const list = H('div', { class: 'opts' });
+  shuffle(items).forEach(it => {
+    const why = H('p', { class: 'note', hidden: true, style: { margin: 0 } });
+    const btns = H('div', { class: 'controls', style: { marginTop: 0 } });
+    const row = H('div', { class: 'opt', style: { cursor: 'default', flexDirection: 'column', gap: '8px' } }, H('span', { text: it.t }), btns, why);
+    bins.forEach(([v, l]) => {
+      const b = H('button', { class: 'btn ghost', type: 'button', text: l, style: { padding: '4px 12px', fontSize: '.88rem' } });
+      b.addEventListener('click', () => {
+        if (row.dataset.done) return; row.dataset.done = 1; done++;
+        const ok = v === it.a; if (ok) got++;
+        row.classList.add(ok ? 'correct' : 'incorrect');
+        why.hidden = false; why.innerHTML = `<b>${ok ? 'Correct' : 'Not quite'}: ${esc5(bins.find(x => x[0] === it.a)[1])}.</b> ${esc5(it.w || '')}`;
+        score.textContent = `${got} / ${items.length}`;
+        btns.querySelectorAll('button').forEach(x => x.disabled = true);
+      });
+      btns.appendChild(b);
+    });
+    list.appendChild(row);
+  });
+  el.append(H('div', { class: 'card panel' }, H('div', { class: 'controls', style: { marginTop: 0, justifyContent: 'space-between' } }, H('h3', { text: title }), score), list));
+}
+const esc5 = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+/* =================== LAB 5 · Circulatory disturbances =================== */
+MOUNTS.l5Edema = (el) => {
+  const W = 640, Hh = 320, P = { hp: 0, alb: 0, perm: 0, lym: 0 };
+  const svg = S('svg', { viewBox: `0 0 ${W} ${Hh}`, role: 'img', 'aria-label': 'Capillary, interstitium and lymphatic. Fluid leaves the capillary into the tissue; the lymphatic drains the excess.' });
+  S('rect', { x: 0, y: 0, width: W, height: Hh, fill: 'var(--stage)' }, svg);
+  const tissue = S('rect', { x: 0, y: 0, width: W, height: Hh, fill: '#F3D9C9' }, svg);
+  const cellsG = S('g', null, svg);
+  const base = []; const r0 = rng(55);
+  for (let i = 0; i < 26; i++) { const x = 30 + r0() * 580, up = i % 2 === 0, d = 40 + r0() * 75; base.push({ x, d, up, rx: 15 + r0() * 6, ry: 10 + r0() * 4 }); }
+  const cells = base.map(c => { const g = S('g', null, cellsG); S('ellipse', { rx: c.rx, ry: c.ry, fill: '#E7B9A3', stroke: '#B98468', 'stroke-width': 1.2 }, g); S('circle', { r: 4, fill: '#7B4B8A' }, g); return g; });
+  // capillary
+  S('rect', { x: 30, y: 142, width: 580, height: 36, rx: 18, fill: '#F4C6C6' }, svg);
+  const wallTop = S('g', null, svg), wallBot = S('g', null, svg);
+  function walls() {
+    wallTop.innerHTML = ''; wallBot.innerHTML = '';
+    const gap = 2 + P.perm * 9;
+    for (let x = 34; x < 606; x += 48) {
+      S('rect', { x, y: 136, width: 48 - gap, height: 7, rx: 3, fill: '#B5484C' }, wallTop);
+      S('rect', { x, y: 177, width: 48 - gap, height: 7, rx: 3, fill: '#B5484C' }, wallBot);
+    }
+  }
+  const rbcG = S('g', null, svg); const rbcs = [];
+  for (let i = 0; i < 14; i++) rbcs.push({ x: i * 44, y: 152 + (i % 3) * 8, e: S('ellipse', { rx: 8, ry: 4.5, fill: '#C62F35' }, rbcG) });
+  // lymphatic
+  const lymG = S('g', null, svg);
+  S('path', { d: 'M540,0 C540,30 560,40 575,62 L600,62 C590,40 575,25 572,0 Z', fill: '#E9F0D9', stroke: '#8FA86A', 'stroke-width': 1.5 }, lymG);
+  svgText(svg, 584, 84, 'Lymphatic', 'svglbl t-muted', { 'text-anchor': 'middle' });
+  const block = S('g', { opacity: 0 }, lymG);
+  S('line', { x1: 548, y1: 18, x2: 574, y2: 44, stroke: '#B3261E', 'stroke-width': 4 }, block); S('line', { x1: 574, y1: 18, x2: 548, y2: 44, stroke: '#B3261E', 'stroke-width': 4 }, block);
+  const dotsG = S('g', null, svg); const dots = [];
+  const lblG = S('g', null, svg);
+  [[44, 'start', 'Arterial end'], [596, 'end', 'Venous end']].forEach(([x, a, t]) => svgText(lblG, x, 165, t, 'svglbl', { 'text-anchor': a, fill: '#231F20', stroke: '#F4C6C6', 'stroke-width': 4, 'paint-order': 'stroke' }));
+  // gauge (HTML, below the drawing)
+  const gFillH = H('span', { style: { display: 'block', height: '100%', width: '0%', background: '#3BA3D9', borderRadius: '6px' } });
+  const gauge = H('div', { class: 'range', style: { minWidth: 0 } }, H('label', { text: 'Fluid in the tissue' }), H('span', { role: 'presentation', style: { flex: 1, height: '12px', borderRadius: '6px', background: 'var(--card)', border: '1.5px solid var(--line-strong)', overflow: 'hidden' } }, gFillH));
+  const gFill = { setAttribute: (k, v) => { gFillH.style.width = (v / 1.5) + '%'; } };
+  const out = H('div', { class: 'card panel' });
+  let E = 0, Eshow = 0, net = 0, cap = 0;
+  function calc() {
+    net = 0.3 + 1.0 * P.hp + 0.9 * P.alb + 1.2 * P.perm;
+    cap = (1 - P.lym) * 0.8;
+    E = clamp((net - cap) / 1.3);
+    walls(); block.setAttribute('opacity', P.lym > .5 ? 1 : P.lym * 1.6);
+    const mech = [];
+    if (P.hp > .3) mech.push(['Increased hydrostatic pressure', 'Back-pressure from heart failure or venous obstruction pushes fluid out. Example: left heart failure → pulmonary edema (histo VP107).']);
+    if (P.alb > .3) mech.push(['Decreased colloid osmotic pressure', 'Low plasma albumin (protein-losing enteropathy or nephropathy, liver failure, starvation) lets fluid escape. Example: ventral edema in a dog with hypoalbuminemia.']);
+    if (P.perm > .3) mech.push(['Increased vascular permeability', 'Inflammation opens gaps between endothelial cells, so protein and cells leak too. Example: a bee sting or vaccine reaction on the muzzle.']);
+    if (P.lym > .3) mech.push(['Lymphatic obstruction', 'The safety valve fails, so the normal small excess of filtered fluid accumulates. Example: tumor or inflammation in lymph nodes.']);
+    const fluid = P.perm > .45 ? ['Exudate', 'Protein-rich, cloudy, may contain fibrin and leukocytes; specific gravity > 1.020.'] : (P.lym > .5 && P.perm <= .45 ? ['Protein-rich transudate (lymphedema)', 'Builds slowly; protein stays in the tissue.'] : ['Transudate', 'Clear, watery, low protein; specific gravity < 1.012.']);
+    out.innerHTML = '';
+    out.append(H('span', { class: E > .05 ? 'pill red' : 'pill green', text: E > .05 ? (E > .5 ? 'Marked edema' : 'Edema') : 'No edema' }),
+      mech.length ? H('div', { class: 'opts' }, ...mech.map(([a, b]) => H('div', { class: 'why' }, H('b', { text: a + '. ' }), b))) : H('p', { text: 'Filtration at the arterial end is balanced by reabsorption at the venous end, and the lymphatics carry away the small excess. Move a slider to break the balance.' }),
+      E > .05 ? H('dl', { class: 'kv' }, H('dt', { text: 'Fluid' }), H('dd', { html: `<b>${fluid[0]}</b>: ${fluid[1]}` }), H('dt', { text: 'Gross' }), H('dd', { text: 'Tissue is wet, heavy and swollen; clear to yellow fluid drips from cut surfaces; subcutis looks gelatinous. Lungs are heavy and wet with fluid-filled interlobular septa and froth in airways.' })) : '');
+  }
+  const ctl = [['Hydrostatic pressure', 'hp'], ['Low plasma albumin', 'alb'], ['Vascular permeability', 'perm'], ['Lymphatic blockage', 'lym']].map(([l, k]) => slider(l, 'l5e-' + k, v => { P[k] = v; calc(); }));
+  const presets = seg([{ id: 'n', label: 'Normal' }, { id: 'heart', label: 'Left heart failure' }, { id: 'alb', label: 'Hypoalbuminemia' }, { id: 'sting', label: 'Bee sting' }, { id: 'lym', label: 'Lymph node blocked' }], id => {
+    const v = { n: [0, 0, 0, 0], heart: [.9, 0, 0, 0], alb: [0, .9, 0, 0], sting: [0, 0, .9, 0], lym: [0, 0, 0, 1] }[id];
+    ['hp', 'alb', 'perm', 'lym'].forEach((k, i) => { P[k] = v[i]; ctl[i].inp.value = v[i] * 100; }); calc();
+  }, 'n');
+  let last = performance.now();
+  function frame(now) {
+    if (!svg.isConnected && dots.length) { /* keep running only while shown */ }
+    const dt = Math.min(50, now - last) / 16.7; last = now;
+    Eshow += (E - Eshow) * 0.03 * dt;
+    gFill.setAttribute('width', 150 * Eshow);
+    tissue.setAttribute('fill', mixHex('#F3D9C9', '#D9ECF5', Eshow * .8));
+    base.forEach((c, i) => { const d = c.d * (1 + Eshow * .55); cells[i].setAttribute('transform', `translate(${c.x},${c.up ? 140 - d : 180 + d})`); });
+    const speed = 2.4 - P.hp * 0.8;
+    rbcs.forEach(r => { r.x += speed * dt; if (r.x > 620) r.x = 30; r.e.setAttribute('cx', r.x); r.e.setAttribute('cy', r.y); });
+    const target = Math.round(6 + Eshow * 70);
+    if (dots.length < target && Math.random() < .25 * dt) {
+      const x = 60 + Math.random() * 300 * (1 + P.perm), up = Math.random() < .5, kind = P.perm > .45 && Math.random() < .35 ? (P.perm > .7 && Math.random() < .25 ? 'pmn' : 'prot') : 'h2o';
+      const e = kind === 'pmn' ? S('circle', { r: 6, fill: '#B9A2D9', stroke: '#6B4F99' }, dotsG) : S('circle', { r: kind === 'prot' ? 3.6 : 2.6, fill: kind === 'prot' ? '#E46A8C' : '#3BA3D9' }, dotsG);
+      dots.push({ x, y: up ? 136 : 184, vx: (Math.random() - .5) * .6, vy: up ? -1.2 : 1.2, e });
+    }
+    for (let i = dots.length - 1; i >= 0; i--) {
+      const d = dots[i]; d.vx += (Math.random() - .5) * .15; d.vy += (Math.random() - .5) * .15; d.vx *= .96; d.vy *= .96;
+      if (Math.abs(d.vy) < .2) d.vy += (d.y < 160 ? -.05 : .05);
+      d.x = clamp(d.x + d.vx * dt, 4, W - 4); d.y = clamp(d.y + d.vy * dt, 4, Hh - 4);
+      if (d.y > 128 && d.y < 192) d.y = d.y < 160 ? 128 : 192;
+      const drain = cap > .05 && dots.length > target - 1 && Math.random() < .02 * dt * (cap + .2);
+      if (drain || dots.length > target + 4) { d.e.remove(); dots.splice(i, 1); continue; }
+      d.e.setAttribute('cx', d.x); d.e.setAttribute('cy', d.y);
+    }
+    requestAnimationFrame(frame);
+  }
+  el.append(H('div', { class: 'controls', style: { marginTop: 0, marginBottom: '12px' } }, presets),
+    H('div', { class: 'split' }, H('div', null, H('div', { class: 'stage' }, svg), H('div', { class: 'controls', style: { marginTop: '10px' } }, gauge), H('div', { class: 'controls' }, ...ctl.slice(0, 2).map(c => c.wrap)), H('div', { class: 'controls' }, ...ctl.slice(2).map(c => c.wrap))), out));
+  calc();
+  if (REDUCED) { Eshow = E; } requestAnimationFrame(frame);
+};
+
+MOUNTS.l5Virchow = (el) => {
+  const svg = S('svg', { viewBox: '0 0 420 300', role: 'img', 'aria-label': "Virchow's triad: endothelial injury, abnormal blood flow and hypercoagulability" });
+  S('rect', { width: 420, height: 300, fill: 'var(--stage)' }, svg);
+  const pts = { e: [210, 50], f: [70, 250], h: [350, 250] };
+  S('path', { d: `M${pts.e} L${pts.f} L${pts.h} Z`, fill: 'none', stroke: 'var(--line-strong)', 'stroke-width': 3 }, svg);
+  const center = S('g', { opacity: 0 }, svg);
+  S('circle', { cx: 210, cy: 185, r: 30, fill: '#7E1F23' }, center); svgText(center, 210, 190, 'Thrombus', 'svglbl', { 'text-anchor': 'middle', fill: '#fff' });
+  const nodes = {};
+  [['e', 'Endothelial injury'], ['f', 'Abnormal blood flow'], ['h', 'Hypercoagulability']].forEach(([k, l]) => {
+    const g = S('g', null, svg); const [x, y] = pts[k];
+    nodes[k] = S('circle', { cx: x, cy: y, r: 26, fill: 'var(--card)', stroke: 'var(--line-strong)', 'stroke-width': 3 }, g);
+    svgText(g, x, y + (k === 'e' ? -34 : 46), l, 'svglbl t-ink', { 'text-anchor': 'middle' });
+  });
+  const SC = [
+    { id: 'sv', label: 'Strongylus vulgaris in a horse', on: 'ef', t: 'Migrating larvae damage the cranial mesenteric artery wall and roughen the intima, creating turbulence. Thromboemboli can lodge downstream and infarct the intestine (Lab 5, case 2).' },
+    { id: 'cat', label: 'Cat with cardiomyopathy', on: 'f', t: 'A dilated left atrium lets blood pool (stasis). A thrombus forms there and can embolize to the aortic bifurcation: saddle thrombus.' },
+    { id: 'pln', label: 'Dog with protein-losing nephropathy', on: 'h', t: 'Antithrombin is small enough to be lost in urine, so the blood becomes hypercoagulable. Pulmonary thromboembolism is a risk.' },
+    { id: 'cath', label: 'Jugular catheter', on: 'e', t: 'The catheter and irritating injections damage the endothelium and expose subendothelial collagen and tissue factor.' },
+    { id: 'sep', label: 'Septic arteritis (VP126)', on: 'eh', t: 'Bacteria and inflammation injure the wall, and inflammatory mediators make the blood procoagulant. The thrombus contains bacteria, so emboli are septic.' },
+    { id: 'tor', label: 'Intestinal torsion', on: 'f', t: 'Twisting compresses thin-walled veins first. Blood pools and clots in the veins, leading to a venous (hemorrhagic) infarct (Lab 5, case 1).' },
+  ];
+  const why = H('div', { class: 'why', text: 'Choose a scenario to see which arms of the triad it activates.' });
+  const pick = seg(SC.map(s => ({ id: s.id, label: s.label })), id => {
+    const s = SC.find(x => x.id === id);
+    Object.entries(nodes).forEach(([k, n]) => { const on = s.on.includes(k); n.setAttribute('fill', on ? 'var(--cardinal)' : 'var(--card)'); n.setAttribute('stroke', on ? 'var(--cardinal-ink)' : 'var(--line-strong)'); });
+    animate(500, t => center.setAttribute('opacity', t));
+    why.innerHTML = `<b>${esc5(s.label)}.</b> ${esc5(s.t)}`;
+  });
+  const sortBox = H('div', { style: { marginTop: '16px' } });
+  el.append(H('div', { class: 'split even' }, H('div', { class: 'stage' }, svg), H('div', { class: 'card panel' }, H('h3', { text: 'Scenarios' }), pick, why)), sortBox);
+  sorter(sortBox, [['t', 'Antemortem thrombus'], ['c', 'Postmortem clot']], [
+    { t: 'Attached to the vessel wall at one point', a: 't', w: 'Thrombi form on injured endothelium and stay attached; pulling them off leaves a rough surface.' },
+    { t: 'Slips out easily, leaving a smooth, shiny intima', a: 'c', w: 'Postmortem clots do not attach.' },
+    { t: 'Dry, dull, friable', a: 't', w: 'Layers of platelets and fibrin make thrombi dry and crumbly.' },
+    { t: 'Moist, shiny, rubbery, like currant jelly', a: 'c', w: 'Clotting of static blood after death gives a soft, gelatinous mass.' },
+    { t: 'Lines of Zahn: alternating pale and red layers', a: 't', w: 'Layers of platelets/fibrin alternate with trapped red cells as the thrombus grows in flowing blood.' },
+    { t: 'Yellow "chicken fat" upper layer over a dark red lower layer', a: 'c', w: 'Red cells settle by gravity after death, leaving plasma and white cells on top.' },
+    { t: 'Forms a perfect cast of the vessel or chamber', a: 'c', w: 'A clot fills the space it forms in.' },
+    { t: 'Rough, granular surface', a: 't', w: 'Thrombi have an irregular surface from their layered growth.' },
+  ], 'Thrombus or clot?');
+};
+
+MOUNTS.l5Infarct = (el) => {
+  const W = 560, Hh = 320;
+  const svg = S('svg', { viewBox: `0 0 ${W} ${Hh}`, role: 'img', 'aria-label': 'Schematic organ showing the area affected by a blocked vessel' });
+  S('rect', { width: W, height: Hh, fill: 'var(--stage)' }, svg);
+  const g = S('g', null, svg);
+  const st = { organ: 'kidney', vessel: 'a', t: 0 };
+  const out = H('div', { class: 'card panel' });
+  const COL = { normal: '#8A3B34', red: '#4A0E14', pale: '#E9D2B4', rim: '#C0262E', scar: '#F1E7DA', lung: '#D98C8C', gut: '#E2A48C' };
+  function lerpCol(a, b, t) { return mixHex(a, b, clamp(t)); }
+  function draw() {
+    g.innerHTML = ''; const t = st.t; let name, txt;
+    if (st.organ === 'kidney') {
+      const kd = blob(280, 160, 200, 120, a => { const d = Math.atan2(Math.sin(a + Math.PI), Math.cos(a + Math.PI)); return 1 - .28 * Math.exp(-(d * d) / .12); });
+      S('path', { d: kd, fill: COL.normal, stroke: '#3A1512', 'stroke-width': 3 }, g);
+      S('path', { d: blob(250, 160, 120, 70), fill: '#B1544B', opacity: .55 }, g);
+      S('path', { d: 'M60,160 L130,160', stroke: '#C0262E', 'stroke-width': 9, 'stroke-linecap': 'round' }, g);
+      ['M130,160 C200,150 260,110 330,70', 'M130,160 C210,160 300,160 420,150', 'M130,160 C200,175 260,215 330,250'].forEach(d => S('path', { d, stroke: '#C0262E', 'stroke-width': 4, fill: 'none' }, g));
+      const wedge = 'M300,160 L430,48 C470,80 482,120 480,160 Z';
+      const kc = S('clipPath', { id: 'l5kclip' }, g); S('path', { d: kd }, kc); g.setAttribute('clip-path', '');
+      if (st.vessel === 'a') {
+        const fill = t < .33 ? lerpCol('#6A1A1E', COL.pale, t * 3) : t < .66 ? COL.pale : lerpCol(COL.pale, COL.scar, (t - .66) * 3);
+        const shrink = t > .66 ? 1 - (t - .66) * .45 : 1;
+        S('path', { d: wedge, fill, stroke: t > .2 && t < .9 ? COL.rim : '#C9B9A5', 'stroke-width': t > .2 && t < .9 ? 6 : 2, 'clip-path': 'url(#l5kclip)', transform: `translate(${(1 - shrink) * 300},${(1 - shrink) * 140}) scale(${shrink})` }, g);
+        S('circle', { cx: 300, cy: 92, r: 8, fill: '#2B0A0C' }, g); svgText(g, 312, 86, 'embolus', 'svglbl t-ink');
+        name = 'Pale (anemic) infarct';
+        txt = t < .33 ? 'First hours: the wedge is swollen and dark or mottled as red cells leak from dying capillaries.' : t < .66 ? 'Days: the wedge turns pale tan as red cells lyse and coagulative necrosis sets in. A red rim of hyperemia and inflammation marks the border.' : 'Weeks: granulation tissue replaces the dead tissue and contracts into a pale, depressed, wedge-shaped scar.';
+        txt += ' The kidney has end arteries and no collateral supply, so the base of the wedge sits on the capsule and the tip points to the blocked vessel.';
+      } else {
+        S('path', { d: kd, fill: lerpCol(COL.normal, COL.red, .3 + t * .7), stroke: '#3A1512', 'stroke-width': 3 }, g);
+        name = 'Hemorrhagic (venous) infarct';
+        txt = 'Renal vein thrombosis is uncommon. Outflow stops while arterial blood keeps arriving, so the whole organ swells and turns dark red.';
+      }
+    } else if (st.organ === 'lung') {
+      S('path', { d: 'M90,40 C40,120 50,260 160,290 L420,290 C520,250 520,110 450,40 C360,20 200,20 90,40 Z', fill: COL.lung, stroke: '#8E4D4D', 'stroke-width': 3 }, g);
+      S('path', { d: 'M280,30 L280,170 M280,170 L200,250 M280,170 L380,250', stroke: '#2F5C9A', 'stroke-width': 6, fill: 'none' }, g);
+      S('path', { d: 'M296,30 L296,170 M296,170 L216,250 M296,170 L396,250', stroke: '#C0262E', 'stroke-width': 3, fill: 'none', opacity: .8 }, g);
+      svgText(g, 300, 22, 'pulmonary artery (blue) · bronchial artery (red)', 'svglbl t-ink', { 'text-anchor': 'middle' });
+      if (st.vessel === 'a') {
+        const wedge = 'M380,250 L470,150 C500,210 490,250 440,288 Z';
+        S('path', { d: wedge, fill: lerpCol(COL.lung, '#6E1218', t * .7), opacity: .9 }, g);
+        name = 'Usually no infarct; if one forms, it is red';
+        txt = 'The lung has a dual blood supply. When a pulmonary artery branch is blocked, bronchial arteries keep the tissue alive, so many emboli cause no infarct. If the lung is already congested, the area that dies fills with blood from the bronchial circulation: a red (hemorrhagic) infarct.';
+      } else {
+        S('path', { d: 'M90,40 C40,120 50,260 160,290 L420,290 C520,250 520,110 450,40 C360,20 200,20 90,40 Z', fill: lerpCol(COL.lung, '#7A2A30', .3 + t * .5), opacity: .8 }, g);
+        name = 'Congestion and edema';
+        txt = 'Impaired venous outflow (e.g., left heart failure) causes passive congestion: the lung becomes dark red, heavy and wet, with edema in the interlobular septa (histo VP107).';
+      }
+    } else {
+      const loops = 'M40,90 C120,30 200,150 280,90 S440,30 520,90 M40,200 C120,140 200,260 280,200 S440,140 520,200';
+      S('path', { d: loops, stroke: COL.gut, 'stroke-width': 34, fill: 'none', 'stroke-linecap': 'round' }, g);
+      const seg = 'M200,150 C230,110 260,90 280,90 S330,70 360,62';
+      const twisted = st.vessel === 'v';
+      S('path', { d: seg, stroke: twisted ? lerpCol('#9B3A3A', '#1F0507', t) : lerpCol(COL.gut, '#5A1218', t * .8), 'stroke-width': twisted ? 34 + t * 10 : 34, fill: 'none', 'stroke-linecap': 'round' }, g);
+      if (twisted) { S('path', { d: 'M180,160 C200,140 220,175 240,150', stroke: '#3A1512', 'stroke-width': 4, fill: 'none' }, g); svgText(g, 170, 190, 'twist', 'svglbl t-ink'); }
+      else { S('circle', { cx: 270, cy: 300, r: 9, fill: '#2B0A0C' }, g); S('path', { d: 'M270,300 L285,95', stroke: '#C0262E', 'stroke-width': 3 }, g); svgText(g, 284, 304, 'thromboembolus in a mesenteric artery', 'svglbl t-ink'); }
+      name = twisted ? 'Venous (hemorrhagic) infarct' : 'Arterial infarct of intestine';
+      txt = twisted ? 'Torsion, volvulus, intussusception or strangulation squeezes the thin-walled veins first. Arterial blood keeps flowing in but cannot leave, so the segment becomes congested, edematous, then dark red to black and necrotic. Sequelae: loss of mucosal barrier, endotoxemia, rupture and peritonitis (Lab 5, case 1).'
+        : 'An embolus blocks an arterial branch. Collateral arcades may protect the segment; if not, the segment dies. Reperfusion from collaterals often makes intestinal infarcts red rather than pale.';
+    }
+    out.innerHTML = '';
+    out.append(H('span', { class: 'pill red', text: ['Hours', 'Days', 'Weeks'][Math.min(2, Math.floor(st.t * 3))] }), H('h3', { text: name }), H('p', { text: txt }));
+  }
+  const organ = seg([{ id: 'kidney', label: 'Kidney' }, { id: 'lung', label: 'Lung' }, { id: 'gut', label: 'Intestine' }], v => { st.organ = v; draw(); }, 'kidney');
+  const vessel = seg([{ id: 'a', label: 'Artery blocked' }, { id: 'v', label: 'Vein blocked' }], v => { st.vessel = v; draw(); }, 'a');
+  const time = slider('Time since the block', 'l5i-time', v => { st.t = v; draw(); });
+  const play = H('button', { class: 'btn', type: 'button', text: 'Play' });
+  play.addEventListener('click', () => animate(4000, k => { st.t = k; time.inp.value = k * 100; draw(); }));
+  el.append(H('div', { class: 'controls', style: { marginTop: 0, marginBottom: '12px' } }, organ, vessel),
+    H('div', { class: 'split' }, H('div', null, H('div', { class: 'stage' }, svg), H('div', { class: 'controls' }, play, time.wrap)), out));
+  draw();
+};
+
+BANK.lab5 = [
+  { q: 'Which change causes edema by lowering plasma colloid osmotic pressure?', options: ['Hypoalbuminemia', 'Left heart failure', 'A bee sting', 'Lymph node obstruction'], answer: 0, why: 'Albumin holds water in vessels; protein-losing enteropathy or nephropathy and liver failure lower it.' },
+  { q: 'Edema fluid from increased vascular permeability is best described as…', options: ['An exudate: protein-rich and often cloudy', 'A transudate: clear and low in protein', 'Pure lymph', 'Blood'], answer: 0, why: 'Open endothelial gaps let protein, fibrin and cells leave with the water.' },
+  { q: 'Bright red, engorged vessels in inflamed tissue reflect…', options: ['Active hyperemia', 'Passive congestion', 'Hemorrhage', 'Infarction'], answer: 0, why: 'Hyperemia is an active arteriolar dilation; congestion is passive pooling of venous blood and is darker.' },
+  { q: 'A "nutmeg" liver is a sign of…', options: ['Chronic passive congestion from right heart failure', 'Active hyperemia', 'Hepatic lipidosis', 'Acute hemorrhage'], answer: 0, why: 'Congested centrilobular zones alternate with pale periportal zones.' },
+  { q: "Which is NOT part of Virchow's triad?", options: ['Hypoalbuminemia', 'Endothelial injury', 'Abnormal blood flow', 'Hypercoagulability'], answer: 0, why: 'Low albumin causes edema, not thrombosis (though protein-losing nephropathy also loses antithrombin).' },
+  { q: 'Lines of Zahn indicate that a mass in a vessel is…', options: ['An antemortem thrombus', 'A postmortem clot', 'An embolus of fat', 'A hematoma'], answer: 0, why: 'Alternating layers form only in flowing blood in a living animal.' },
+  { q: 'Pinpoint hemorrhages 1–2 mm across are called…', options: ['Petechiae', 'Ecchymoses', 'Suffusive hemorrhage', 'Hematomas'], answer: 0, why: 'Petechiae often reflect platelet or vessel problems; ecchymoses are larger blotches up to about 2–3 cm.' },
+  { q: 'Why are kidney infarcts usually pale?', options: ['The kidney has end arteries with no collateral supply', 'The kidney has a dual blood supply', 'Renal veins are thick-walled', 'Kidney tissue lacks red cells'], answer: 0, why: 'With no alternative route for blood, the area simply dies and blanches. Lung and intestine infarcts tend to be red.' },
+  { q: 'A twisted segment of horse intestine is dark red to black. Which vessels are compromised first?', options: ['Thin-walled veins', 'Thick-walled arteries', 'Lymphatics only', 'Capillaries only'], answer: 0, why: 'Veins collapse first, so blood enters but cannot leave: a venous (hemorrhagic) infarct.' },
+  { q: 'An embolus containing bacteria is clinically important because it can…', options: ['Start a new infection or abscess where it lodges', 'Dissolve harmlessly', 'Only cause edema', 'Prevent infarction'], answer: 0, why: 'Septic emboli cause both ischemia and infection at the new site.' },
+  { q: 'Golden-brown pigment in macrophages at an old bleed that stains with Prussian blue is…', options: ['Hemosiderin', 'Hematoidin', 'Melanin', 'Lipofuscin'], answer: 0, why: 'Iron from hemoglobin is stored as hemosiderin; hematoidin is iron-free and bright yellow.' },
+  { q: 'A pale wedge with a red rim in the kidney is most likely about…', options: ['A few days old', 'A few minutes old', 'Several months old', 'Postmortem'], answer: 0, why: 'The hyperemic, inflamed border develops over days; old infarcts become depressed white scars.' },
+];
+BANK.lab5.forEach(q => q.lab = 'Lab 5');
+MOUNTS.l5Quiz = el => quiz(el, BANK.lab5);
+
+/* =================== LAB 6 · Acute inflammation =================== */
+MOUNTS.l6Emig = (el) => {
+  const W = 640, Hh = 330;
+  const svg = S('svg', { viewBox: `0 0 ${W} ${Hh}`, role: 'img', 'aria-label': 'Neutrophil leaving a venule: margination, rolling, adhesion, transmigration and chemotaxis' });
+  S('rect', { width: W, height: Hh, fill: 'var(--stage)' }, svg);
+  S('rect', { x: 0, y: 200, width: W, height: 130, fill: '#F3D9C9' }, svg);
+  const lumen = S('rect', { x: 0, y: 40, width: W, height: 150, fill: '#F7DADA' }, svg);
+  const endo = S('g', null, svg);
+  for (let x = 0; x < W; x += 64) { S('rect', { x: x + 3, y: 186, width: 58, height: 14, rx: 6, fill: '#C9787A' }, endo); S('rect', { x: x + 3, y: 30, width: 58, height: 12, rx: 6, fill: '#C9787A' }, endo); }
+  const bacteria = S('g', null, svg);
+  const bact = []; for (let i = 0; i < 7; i++) bact.push(S('rect', { x: 470 + (i % 4) * 14, y: 280 + Math.floor(i / 4) * 12, width: 10, height: 5, rx: 2.5, fill: '#4C6FB0' }, bacteria));
+  svgText(svg, 520, 318, 'bacteria', 'svglbl t-ink', { 'text-anchor': 'middle' });
+  const chem = S('g', { opacity: 0 }, svg);
+  for (let r = 30; r <= 150; r += 30) S('circle', { cx: 500, cy: 286, r, fill: 'none', stroke: '#E8A33D', 'stroke-width': 2, 'stroke-dasharray': '4 6', opacity: 1 - r / 180 }, chem);
+  const rbcG = S('g', null, svg); const rbc = [];
+  for (let i = 0; i < 16; i++) rbc.push({ x: i * 42, y: 70 + (i * 37 % 100), e: S('ellipse', { rx: 10, ry: 5, fill: '#C62F35' }, rbcG) });
+  const N = S('g', null, svg);
+  const body = S('ellipse', { rx: 16, ry: 16, fill: '#E3D6F2', stroke: '#6B4F99', 'stroke-width': 2 }, N);
+  const nuc = S('path', { d: 'M-8,-2 c3,-6 6,4 9,-2 c3,-6 6,4 6,4', stroke: '#4B2F7A', 'stroke-width': 3.5, fill: 'none', 'stroke-linecap': 'round' }, N);
+  const label = svgText(svg, 16, 24, '', 'svglbl t-ink');
+  const STEPS = [
+    { t: 'Normal flow', d: 'Leukocytes ride in the fast central stream of the venule, away from the wall.', pos: [120, 110, 16, 16], speed: 3, chem: 0 },
+    { t: '1 · Margination', d: 'Mediators (histamine, prostaglandins) dilate vessels and fluid leaves, so flow slows (stasis). Leukocytes drift to the edge of the stream, next to the endothelium.', pos: [200, 168, 16, 16], speed: 1.2, chem: .3 },
+    { t: '2 · Rolling', d: 'Selectins on activated endothelium (P- and E-selectin) bind weakly and briefly to ligands on the neutrophil, so it tumbles along the wall.', pos: [300, 168, 16, 16], speed: 1, chem: .5, roll: true },
+    { t: '3 · Firm adhesion', d: 'Chemokines activate neutrophil integrins (LFA-1, Mac-1), which bind ICAM-1 on endothelium. The cell stops and flattens.', pos: [330, 174, 22, 11], speed: 1, chem: .7 },
+    { t: '4 · Transmigration (diapedesis)', d: 'The neutrophil squeezes between endothelial cells at the junctions (PECAM-1/CD31) and crosses the basement membrane.', pos: [355, 214, 12, 18], speed: 1, chem: .9 },
+    { t: '5 · Chemotaxis and phagocytosis', d: 'It crawls up the gradient of chemoattractants (bacterial products, C5a, LTB4, IL-8) and engulfs the bacteria. Neutrophils dominate for the first 6–24 hours.', pos: [482, 272, 16, 16], speed: 1, chem: 1, eat: true },
+  ];
+  let i = 0, cur = STEPS[0].pos.slice(), speed = 3, rollA = 0, stopAnim = null;
+  const cap = H('div', { class: 'why' });
+  function place() { N.setAttribute('transform', `translate(${cur[0]},${cur[1]}) rotate(${rollA})`); body.setAttribute('rx', cur[2]); body.setAttribute('ry', cur[3]); }
+  function go(k) {
+    i = clamp(k, 0, STEPS.length - 1); const s = STEPS[i], from = cur.slice();
+    label.textContent = s.t; cap.innerHTML = `<b>${esc5(s.t)}.</b> ${esc5(s.d)}`;
+    stopAnim && stopAnim();
+    stopAnim = animate(1600, t => {
+      const e = sstep(0, 1, t); cur = from.map((v, j) => lerp(v, s.pos[j], e));
+      if (s.roll) rollA = lerp(0, 360, e);
+      chem.setAttribute('opacity', s.chem);
+      bact.forEach((b, j) => b.setAttribute('opacity', s.eat ? 1 - clamp(e * 1.4 - j * .08) : 1));
+      place();
+    });
+    speed = s.speed; prev.disabled = i === 0; next.disabled = i === STEPS.length - 1;
+  }
+  const prev = H('button', { class: 'btn ghost', type: 'button', text: '← Back' }), next = H('button', { class: 'btn', type: 'button', text: 'Next step →' }), all = H('button', { class: 'btn ghost', type: 'button', text: 'Play all' });
+  prev.addEventListener('click', () => go(i - 1)); next.addEventListener('click', () => go(i + 1));
+  all.addEventListener('click', () => { let k = 0; go(0); const tick = () => { if (++k < STEPS.length) { go(k); setTimeout(tick, 2600); } }; setTimeout(tick, 2000); });
+  let last = performance.now();
+  (function loop(now) { const dt = Math.min(50, now - last) / 16.7; last = now; rbc.forEach(r => { r.x += speed * dt * (r.y > 150 || r.y < 60 ? .6 : 1); if (r.x > W + 10) r.x = -10; r.e.setAttribute('cx', r.x); r.e.setAttribute('cy', r.y); }); requestAnimationFrame(loop); })(last);
+  el.append(H('div', { class: 'stage' }, svg), H('div', { class: 'controls' }, prev, next, all), H('div', { style: { marginTop: '12px' } }, cap));
+  go(0);
+};
+
+MOUNTS.l6Exudate = (el) => {
+  const C = [['fluid', 'Watery fluid'], ['fibrin', 'Fibrin'], ['pmn', 'Neutrophils'], ['rbc', 'Red blood cells'], ['mucus', 'Mucus'], ['mac', 'Macrophages']];
+  const on = new Set();
+  const out = H('div', { class: 'card panel' });
+  function name() {
+    const has = k => on.has(k);
+    if (!on.size) return null;
+    let n, look;
+    if (has('mac') && has('pmn')) { n = 'Pyogranulomatous'; look = 'Firm nodules with soft, pus-filled centers. Macrophages mean the process has lasted longer (Lab 7).'; }
+    else if (has('mac')) { n = 'Granulomatous'; look = 'Firm, tan to white, often nodular tissue. A chronic pattern (Lab 7).'; }
+    else if (has('fibrin') && has('pmn')) { n = 'Fibrinopurulent (fibrinosuppurative)'; look = 'Yellow-tan, shaggy, friable material mixed with cloudy fluid, e.g., the pleural surface in a cat with pyothorax.'; }
+    else if (has('fibrin')) { n = 'Fibrinous'; look = 'Yellow-tan, dry, shaggy strands or sheets that peel off the surface, leaving it red and rough. Typical on serosal surfaces.'; }
+    else if (has('pmn') && has('mucus')) { n = 'Mucopurulent'; look = 'Thick, opaque, yellow-white mucus on a mucosal surface.'; }
+    else if (has('pmn')) { n = 'Purulent (suppurative)'; look = 'Pus: creamy, opaque white to yellow fluid, e.g., the uterus in pyometra.'; }
+    else if (has('mucus')) { n = 'Catarrhal (mucous)'; look = 'Excess clear to grey mucus on a mucosal surface, e.g., the nose in an early cold.'; }
+    else if (has('fluid')) { n = 'Serous'; look = 'Clear to slightly yellow, watery fluid with little protein: the mildest exudate, e.g., a blister.'; }
+    else { n = 'Hemorrhagic'; look = 'Red fluid or tissue full of red cells.'; }
+    if (has('rbc') && n !== 'Hemorrhagic') n = n.replace(/^(\w)/, c => c) + ' and hemorrhagic';
+    return [n, look];
+  }
+  function show() {
+    const r = name(); out.innerHTML = '';
+    if (!r) { out.append(H('p', { class: 'note', text: 'Turn on what you see in the exudate.' })); return; }
+    out.append(H('span', { class: 'pill', text: 'Exudate' }), H('h3', { text: r[0] }), H('p', { text: r[1] }));
+  }
+  const pick = H('div', { class: 'controls', style: { marginTop: 0 } }, ...C.map(([k, l]) => { const b = H('button', { class: 'btn ghost', type: 'button', 'aria-pressed': 'false', text: l }); b.addEventListener('click', () => { on.has(k) ? on.delete(k) : on.add(k); b.setAttribute('aria-pressed', String(on.has(k))); b.className = on.has(k) ? 'btn' : 'btn ghost'; show(); }); return b; }));
+  const SITES = [['Small intestine', 'Enteritis'], ['Meninges', 'Meningitis'], ['Ventricles of the brain', 'Ventriculitis (ependymitis)'], ['Urinary bladder', 'Cystitis'], ['Urethra', 'Urethritis'], ['Renal pelvis and kidney', 'Pyelonephritis'], ['Pleura', 'Pleuritis'], ['Pleural space full of pus', 'Pyothorax (empyema)'], ['Pericardium', 'Pericarditis'], ['Several serosal surfaces', 'Polyserositis'], ['Synovial membrane', 'Synovitis'], ['Joint', 'Arthritis'], ['Endometrium', 'Endometritis'], ['Uterus filled with pus', 'Pyometra']];
+  const flips = H('div', { class: 'flips' });
+  SITES.forEach(([s, t]) => { const b = H('button', { class: 'flip', type: 'button', 'aria-label': `${s}. Select to see the term.` }, H('div', { class: 'in' }, H('div', { class: 'f' }, H('span', { text: s, style: { fontSize: '1.05rem' } })), H('div', { class: 'b' }, H('b', { text: t })))); b.addEventListener('click', () => b.classList.toggle('open')); flips.appendChild(b); });
+  el.append(H('div', { class: 'split' }, H('div', { class: 'card panel' }, H('h3', { text: 'What is in the exudate?' }), pick), out),
+    H('div', { class: 'card panel', style: { marginTop: '16px' } }, H('h3', { text: 'Name the inflammation: tap a site' }), flips));
+  show();
+};
+
+MOUNTS.l6Mdx = (el) => {
+  const EX = [
+    { t: 'VP 045 · Bovine lung', d: 'Most of the section is affected. Septa are widely expanded by fibrin with neutrophils, alveoli hold neutrophils and fibrin, and lymphatics contain fibrin thrombi. Airways are involved.',
+      key: { deg: 'Severe', dur: 'Acute', dis: 'Diffuse', exu: 'Fibrinopurulent', tis: 'Bronchopneumonia' } },
+    { t: 'VP 182 · Foal kidney', d: 'Scattered foci in the cortex where glomeruli and nearby tubules are obliterated by neutrophils and bacterial colonies. The foal was sick for 2 days.',
+      key: { deg: 'Severe', dur: 'Acute', dis: 'Multifocal', exu: 'Purulent', tis: 'Glomerulonephritis' } },
+    { t: 'Practice · Dog pleura', d: 'A thin layer of yellow, shaggy, dry strands covers the entire pleural surface and peels away easily. Signs began 2 days ago. No pus is present.',
+      key: { deg: 'Moderate', dur: 'Acute', dis: 'Diffuse', exu: 'Fibrinous', tis: 'Pleuritis' } },
+  ];
+  const OPT = { deg: ['Mild', 'Moderate', 'Severe'], dur: ['Peracute', 'Acute', 'Subacute', 'Chronic'], dis: ['Focal', 'Multifocal', 'Locally extensive', 'Diffuse'], exu: ['Serous', 'Fibrinous', 'Purulent', 'Fibrinopurulent', 'Hemorrhagic', 'Granulomatous'], tis: ['Bronchopneumonia', 'Glomerulonephritis', 'Pleuritis', 'Enteritis', 'Meningitis'] };
+  const NAMES = { deg: 'Degree', dur: 'Duration', dis: 'Distribution', exu: 'Exudate', tis: 'Tissue (-itis)' };
+  let ex = 0; const ans = {};
+  const desc = H('div', { class: 'why' }), res = H('div');
+  const rows = H('div', { class: 'panel' });
+  function build() {
+    rows.innerHTML = ''; res.innerHTML = ''; Object.keys(ans).forEach(k => delete ans[k]);
+    desc.innerHTML = `<b>${esc5(EX[ex].t)}.</b> ${esc5(EX[ex].d)}`;
+    Object.keys(OPT).forEach(k => rows.append(H('div', { style: { display: 'grid', gap: '4px' } }, H('h4', { text: NAMES[k] }), seg(OPT[k].map(o => ({ id: o, label: o })), v => { ans[k] = v; }))));
+  }
+  const check = H('button', { class: 'btn', type: 'button', text: 'Check my diagnosis' });
+  check.addEventListener('click', () => {
+    const key = EX[ex].key; const parts = Object.keys(OPT).map(k => [k, ans[k], key[k]]);
+    if (parts.some(p => !p[1])) { res.innerHTML = '<p class="note">Choose one option in every row first.</p>'; return; }
+    const right = parts.filter(p => p[1] === p[2]).length;
+    res.innerHTML = `<div class="why"><b>${right} of 5 match.</b> ${parts.map(([k, a, b]) => `${NAMES[k]}: ${a === b ? '✓ ' + esc5(a) : '✗ ' + esc5(a) + ' → <b>' + esc5(b) + '</b>'}`).join('<br>')}<br><br>Written out: <b>${esc5(EX[ex].t.split('·')[1].trim().split(' ').pop().replace(/^\w/, c => c.toUpperCase()))}: ${key.deg}, ${key.dur.toLowerCase()}, ${key.dis.toLowerCase()}, ${key.exu.toLowerCase()} ${key.tis.toLowerCase()}</b>. Degree is a judgment call; be ready to defend yours.</div>`;
+  });
+  const pick = seg(EX.map((e, i) => ({ id: i, label: e.t })), v => { ex = v; build(); }, 0);
+  el.append(H('div', { class: 'controls', style: { marginTop: 0, marginBottom: '12px' } }, pick), desc, H('div', { class: 'card', style: { marginTop: '12px' } }, rows, H('div', { class: 'controls' }, check), H('div', { style: { marginTop: '10px' } }, res)));
+  build();
+};
+
+BANK.lab6 = [
+  { q: 'Which leukocyte dominates the first 6–24 hours of acute inflammation?', options: ['Neutrophil', 'Lymphocyte', 'Plasma cell', 'Eosinophil'], answer: 0, why: 'Neutrophils arrive first; macrophages follow over 24–48 hours.' },
+  { q: 'Which molecules mediate leukocyte rolling?', options: ['Selectins', 'Integrins', 'Immunoglobulins', 'Collagen'], answer: 0, why: 'Weak, transient selectin binding slows the cell; integrins then make adhesion firm.' },
+  { q: 'Yellow-tan, shaggy material that peels off the pericardium, leaving a rough red surface, is…', options: ['Fibrin', 'Fibrous tissue', 'Pus', 'Mucus'], answer: 0, why: 'Fibrin is an acute exudate that can be peeled off; fibrous tissue is chronic and firmly attached.' },
+  { q: 'What does an exudate have that a transudate lacks?', options: ['High protein and inflammatory cells', 'Low specific gravity', 'Clear, watery appearance', 'No fibrin'], answer: 0, why: 'Exudates form when permeability increases, letting protein and cells leave vessels.' },
+  { q: 'Inflammation of several serosal surfaces (pleura, pericardium, peritoneum) in a pig suggests…', options: ['Polyserositis, often from bacteria such as Glaesserella parasuis or Mycoplasma', 'A viral enteritis', 'A toxin affecting the liver', 'A congenital defect'], answer: 0, why: 'Fibrinous polyserositis is classically bacterial in pigs.' },
+  { q: 'A uterus distended with pus after a difficult calving is called…', options: ['Pyometra', 'Metritis only', 'Hydrometra', 'Mucometra'], answer: 0, why: 'Pyometra is a uterus filled with purulent exudate.' },
+  { q: 'Why are the sulci hard to see in a calf with purulent meningitis?', options: ['Exudate fills the subarachnoid space and the gyri are flattened by edema', 'The brain is atrophied', 'The meninges are absent', 'The skull is thickened'], answer: 0, why: 'Exudate covers the surface and cerebral edema swells and flattens the gyri.' },
+  { q: 'Large bacterial rods in tissue with no inflammatory response around them are most likely…', options: ['Postmortem overgrowth', 'The cause of death', 'A septic embolus', 'Evidence of chronic infection'], answer: 0, why: 'Dead animals cannot mount inflammation, so bacteria without a host response grew after death.' },
+  { q: 'In a morphologic diagnosis, "fibrinopurulent" describes the…', options: ['Exudate', 'Distribution', 'Duration', 'Degree'], answer: 0, why: 'DDDEMT: degree, duration, distribution, exudate, modifier, tissue.' },
+  { q: 'Uroliths at the sigmoid flexure of a wether can lead to all of the following EXCEPT…', options: ['Pulmonary edema from low albumin', 'Urethritis', 'Urethral rupture and subcutaneous urine', 'Hydronephrosis'], answer: 0, why: 'Obstruction damages the urethra, can rupture it, and back-pressure dilates the renal pelvis.' },
+  { q: 'Bacteria circulating in the blood with severe systemic illness is called…', options: ['Septicemia', 'Bacteremia without disease', 'Pyemia only', 'Toxemia only'], answer: 0, why: 'Bacteremia means bacteria are in blood; septicemia implies the animal is clinically ill from them.' },
+  { q: 'Fibrin thrombi in septal lymphatics of an inflamed lung cause…', options: ['More fluid to accumulate because drainage is blocked', 'Faster resolution', 'Fibrosis within hours', 'Hemorrhage only'], answer: 0, why: 'Blocked lymphatics cannot remove exudate, although they may limit bacterial spread.' },
+];
+BANK.lab6.forEach(q => q.lab = 'Lab 6');
+MOUNTS.l6Quiz = el => quiz(el, BANK.lab6);
+
+/* =================== LAB 7 · Chronic inflammation =================== */
+MOUNTS.l7Sort = el => sorter(el, [['a', 'Acute'], ['c', 'Chronic']], [
+  { t: 'Shaggy yellow strands that peel off the pleura', a: 'a', w: 'Fibrin is an early exudate.' },
+  { t: 'White, firm bands joining lung to chest wall that must be cut to separate', a: 'c', w: 'Fibrous adhesions are mature collagen.' },
+  { t: 'Sheets of epithelioid macrophages and multinucleated giant cells', a: 'c', w: 'Granulomatous inflammation takes time to develop.' },
+  { t: 'Neutrophils and edema with hyperemic vessels', a: 'a', w: 'The classic acute picture.' },
+  { t: 'Thick, corrugated ileal mucosa from diffuse macrophage infiltration (Johne’s disease)', a: 'c', w: 'Diffuse (lepromatous) granulomatous enteritis develops over weeks to months.' },
+  { t: 'Abscess with a thick fibrous capsule and layered, caseous contents (caseous lymphadenitis)', a: 'c', w: 'Encapsulation and concentric layers take weeks.' },
+  { t: 'Granulation tissue bulging from a wound on a horse’s limb', a: 'c', w: 'Proliferation of capillaries and fibroblasts: repair, at least days to weeks.' },
+  { t: 'Rotation of the third phalanx with a thickened, proliferative laminar zone', a: 'c', w: 'Remodeling and proliferation mean the laminitis has lasted months.' },
+  { t: 'Purulent exudate with plasma cells, lymphocytes and fibrosis at the edge', a: 'c', w: 'Plasma cells and fibrosis show the process has lasted.' },
+], 'Acute or chronic?');
+BANK.lab7 = [
+  { q: 'Which cell defines granulomatous inflammation?', options: ['Epithelioid macrophage', 'Neutrophil', 'Eosinophil', 'Mast cell'], answer: 0, why: 'Activated macrophages that look like epithelial cells, sometimes fusing into giant cells.' },
+  { q: 'Mycobacterium avium subsp. paratuberculosis in cattle causes…', options: ['Diffuse granulomatous enteritis (Johne’s disease)', 'Caseous lymphadenitis', 'Fibrinous pleuritis', 'Pyometra'], answer: 0, why: 'Sheets of macrophages full of acid-fast bacilli thicken the ileum.' },
+  { q: 'Caseous lymphadenitis in sheep and goats is caused by…', options: ['Corynebacterium pseudotuberculosis', 'Trueperella pyogenes', 'Mycoplasma bovis', 'Actinomyces bovis'], answer: 0, why: 'It forms layered, "onion-ring" abscesses in lymph nodes.' },
+  { q: 'How does fibrinous differ from fibrous?', options: ['Fibrin is an acute, removable exudate; fibrous tissue is chronic collagen that is firmly attached', 'They are the same', 'Fibrous is acute', 'Fibrin is made by fibroblasts'], answer: 0, why: 'Fibrin comes from plasma; fibrous tissue is laid down by fibroblasts during repair.' },
+  { q: 'Why do fungi such as Blastomyces cause granulomas?', options: ['Their thick walls resist neutrophil killing, so macrophages must wall them off', 'They release histamine', 'They are too small to see', 'They only infect neutrophils'], answer: 0, why: 'Persistent, hard-to-kill agents drive granulomatous inflammation.' },
+  { q: 'Reptiles have which cell in place of neutrophils?', options: ['Heterophils', 'Basophils', 'Monocytes', 'Thrombocytes'], answer: 0, why: 'Heterophils are the reptilian and avian equivalent.' },
+  { q: 'Gram-positive filamentous bacteria in a draining canine skin mass are often…', options: ['Actinomyces, introduced by grass awns or bites', 'Mycobacteria', 'Blastomyces', 'Streptococcus equi'], answer: 0, why: 'They usually need a barrier break, such as a migrating plant awn.' },
+  { q: 'Liver abscesses in feedlot cattle are usually linked to…', options: ['Rumenitis from grain overload, with Fusobacterium necrophorum spreading via the portal vein', 'Inhaled fungal spores', 'Hereditary copper storage', 'Umbilical infection'], answer: 0, why: 'Acidosis damages the rumen wall and bacteria travel to the liver.' },
+  { q: 'Excessive granulation tissue on a horse’s limb is called…', options: ['Proud flesh', 'A keloid', 'Fibrin', 'A granuloma'], answer: 0, why: 'Horses, especially on the distal limb, tend to over-produce granulation tissue.' },
+  { q: 'Plasma cells are recognized by…', options: ['An eccentric nucleus with clumped chromatin and a pale perinuclear Golgi zone', 'A multilobed nucleus', 'Red cytoplasmic granules', 'No nucleus'], answer: 0, why: 'The "clock-face" chromatin and perinuclear clear zone are typical.' },
+];
+BANK.lab7.forEach(q => q.lab = 'Lab 7');
+MOUNTS.l7Quiz = el => quiz(el, BANK.lab7);
+
+/* =================== LAB 8 · Neoplasia I =================== */
+MOUNTS.l8Name = (el) => {
+  const T = [
+    ['Glandular epithelium', 'Adenoma', 'Adenocarcinoma'], ['Squamous epithelium', 'Papilloma', 'Squamous cell carcinoma'],
+    ['Fibrous connective tissue', 'Fibroma', 'Fibrosarcoma'], ['Fat', 'Lipoma', 'Liposarcoma'], ['Bone', 'Osteoma', 'Osteosarcoma'],
+    ['Cartilage', 'Chondroma', 'Chondrosarcoma'], ['Smooth muscle', 'Leiomyoma', 'Leiomyosarcoma'], ['Blood vessels', 'Hemangioma', 'Hemangiosarcoma'],
+    ['Melanocytes', 'Melanocytoma', 'Malignant melanoma'], ['Lymphocytes', '— (no benign form)', 'Lymphoma'], ['Perianal glands (dog)', 'Perianal (hepatoid) gland adenoma', 'Perianal gland adenocarcinoma'],
+  ];
+  let tissue = 0, beh = 'b';
+  const out = H('div', { class: 'card panel' });
+  function show() {
+    const r = T[tissue]; const nm = beh === 'b' ? r[1] : r[2];
+    const epi = tissue < 2 || tissue === 10;
+    out.innerHTML = '';
+    out.append(H('span', { class: beh === 'b' ? 'pill green' : 'pill red', text: beh === 'b' ? 'Benign' : 'Malignant' }), H('h3', { text: nm }),
+      H('p', { text: beh === 'b' ? 'Benign: well demarcated, often encapsulated, expansile growth, well differentiated, few mitoses, does not metastasize.' : `Malignant: infiltrative, poorly demarcated, anaplastic and pleomorphic, more mitoses, can metastasize${tissue === 9 ? '' : epi ? ' — carcinomas usually by lymphatics first' : ' — sarcomas usually by blood first'}.` }),
+      H('p', { class: 'note', text: tissue === 9 ? 'Lymphoma and melanoma are malignant despite the "-oma" ending.' : epi ? 'Epithelial: benign "-oma", malignant "carcinoma".' : 'Mesenchymal: benign "-oma", malignant "-sarcoma".' }));
+  }
+  const tsel = seg(T.map((r, i) => ({ id: i, label: r[0] })), v => { tissue = v; show(); }, 0);
+  const bsel = seg([{ id: 'b', label: 'Benign' }, { id: 'm', label: 'Malignant' }], v => { beh = v; show(); }, 'b');
+  el.append(H('div', { class: 'split' }, H('div', { class: 'card panel' }, H('h4', { text: '1. Tissue of origin' }), tsel, H('h4', { text: '2. Behavior' }), bsel), out));
+  show();
+};
+BANK.lab8 = [
+  { q: 'A malignant tumor of bone-forming cells is a(n)…', options: ['Osteosarcoma', 'Osteoma', 'Osteocarcinoma', 'Chondroma'], answer: 0, why: 'Malignant mesenchymal tumors take the suffix -sarcoma.' },
+  { q: 'Which feature favors malignancy?', options: ['Invasion of surrounding tissue', 'A complete capsule', 'Slow, expansile growth', 'Cells identical to normal'], answer: 0, why: 'Infiltrative growth and metastasis define malignancy.' },
+  { q: 'In CHHANGS, which possibility is a non-neoplastic increase in normal cells?', options: ['Hyperplasia', 'Neoplasia', 'Granuloma', 'Seroma'], answer: 0, why: 'Hyperplasia stops when the stimulus is removed; neoplasia does not.' },
+  { q: 'Granulation tissue near the wound surface is immature because it has…', options: ['Loosely arranged fibroblasts, new capillaries and little collagen', 'Dense, parallel collagen bundles', 'Bone formation', 'Many plasma cells only'], answer: 0, why: 'Deeper, older tissue has more collagen and fewer vessels.' },
+  { q: 'A black, invasive skin mass in a snake most likely arises from…', options: ['Melanocytes (melanophores)', 'Keratinocytes', 'Adipocytes', 'Lymphocytes'], answer: 0, why: 'Pigment-producing cells give black tumors: melanoma (malignant) or melanocytoma (benign).' },
+  { q: 'Bone lysis with sunburst periosteal new bone in the proximal tibia of an old dog suggests…', options: ['A neoplasm such as osteosarcoma', 'A healing fracture callus', 'Normal aging', 'Gout'], answer: 0, why: 'Destruction plus disorganized proliferation in a metaphysis is classic for osteosarcoma.' },
+  { q: 'A cranial mediastinal mass of round cells in a young FeLV-positive cat is most likely…', options: ['Mediastinal (thymic) lymphoma', 'Thymoma', 'Osteosarcoma', 'Hemangioma'], answer: 0, why: 'FeLV-associated lymphoma often involves the thymus in young cats.' },
+  { q: 'Perianal gland adenomas in dogs are most common in…', options: ['Intact older males', 'Spayed young females', 'Cats', 'Puppies'], answer: 0, why: 'They are androgen-dependent.' },
+  { q: 'Which ending does NOT reliably mean benign?', options: ['"-oma" in lymphoma and melanoma', '"-sarcoma"', '"carcinoma"', '"adenocarcinoma"'], answer: 0, why: 'Lymphoma and melanoma are malignant despite the name.' },
+  { q: 'Anaplasia means…', options: ['Loss of differentiation', 'Increased cell size from workload', 'Change to another mature cell type', 'Programmed cell death'], answer: 0, why: 'Anaplastic cells no longer resemble their tissue of origin.' },
+];
+BANK.lab8.forEach(q => q.lab = 'Lab 8');
+MOUNTS.l8Quiz = el => quiz(el, BANK.lab8);
+
+/* =================== LAB 9 · Neoplasia II and congenital defects =================== */
+MOUNTS.l9Spread = el => sorter(el, [['l', 'Lymphatic'], ['h', 'Hematogenous'], ['t', 'Transcoelomic']], [
+  { t: 'Carcinoma cells in the regional lymph node draining the tumor', a: 'l', w: 'Carcinomas typically reach lymph nodes first.' },
+  { t: 'Osteosarcoma nodules scattered through both lungs', a: 'h', w: 'Sarcomas usually spread through blood; the lungs are the first capillary bed.' },
+  { t: 'Ovarian carcinoma implants on the peritoneum and omentum', a: 't', w: 'Cells shed into the abdominal cavity and seed serosal surfaces (carcinomatosis).' },
+  { t: 'Hemangiosarcoma nodules in the brain, lungs and heart', a: 'h', w: 'Tumor cells already line blood channels and enter the circulation easily.' },
+  { t: 'Mesothelioma spreading across the pleura', a: 't', w: 'Cells spread along the body cavity surface.' },
+  { t: 'Mammary carcinoma in the axillary lymph node', a: 'l', w: 'Lymphatic spread to the draining node.' },
+  { t: 'Many similar-sized, randomly scattered liver nodules from a splenic tumor', a: 'h', w: 'Random, multiple, similar nodules suggest blood-borne metastasis.' },
+], 'How did it spread?');
+BANK.lab9 = [
+  { q: 'Multiple nodules of similar size scattered randomly through an organ suggest…', options: ['Metastasis', 'A primary tumor', 'Hyperplasia', 'A congenital cyst'], answer: 0, why: 'Primary tumors are usually one dominant mass; metastases are multiple and similar.' },
+  { q: 'Carcinomas most often metastasize first by…', options: ['Lymphatics', 'Blood', 'Direct implantation only', 'Nerves'], answer: 0, why: 'Sarcomas favor blood; carcinomas favor lymphatics.' },
+  { q: 'Hypercalcemia caused by a tumor that does not involve bone is a…', options: ['Paraneoplastic syndrome', 'Direct effect of the mass', 'Congenital defect', 'Teratogenic effect'], answer: 0, why: 'Tumor products (e.g., PTH-related peptide) cause effects away from the tumor.' },
+  { q: 'A pedunculated lipoma in an old horse can cause colic by…', options: ['Wrapping around and strangulating the intestine', 'Metastasizing to the liver', 'Producing insulin', 'Causing hypercalcemia'], answer: 0, why: 'A benign tumor can still be fatal through its mechanical effects.' },
+  { q: 'Congenital means…', options: ['Present at birth, whatever the cause', 'Always inherited', 'Always caused by toxins', 'Acquired after birth'], answer: 0, why: 'Congenital defects may be genetic, teratogenic or of unknown cause.' },
+  { q: 'A teratogen is…', options: ['An agent that disrupts development of the embryo or fetus', 'A tumor of germ cells', 'An inherited mutation', 'A type of virus that causes cancer'], answer: 0, why: 'Examples include certain plants, viruses and drugs.' },
+  { q: 'Cyclopia in lambs whose dams ate Veratrum californicum early in pregnancy is an example of…', options: ['A teratogenic defect', 'A genetic defect', 'Neoplasia', 'Postnatal injury'], answer: 0, why: 'The plant alkaloid disrupts early embryonic development.' },
+  { q: 'An amorphous, hair-covered mass attached to the placenta of a cow is an…', options: ['Amorphus globosus (acardiac twin)', 'Osteosarcoma', 'Abscess', 'Hematoma'], answer: 0, why: 'It is a malformed twin, not a neoplasm or inherited trait in the dam.' },
+  { q: 'Gastrointestinal lymphoma in a dog with persistent hypereosinophilia illustrates…', options: ['A paraneoplastic syndrome', 'Metastasis', 'A congenital defect', 'Normal aging'], answer: 0, why: 'Tumor cytokines can drive eosinophil production.' },
+  { q: 'Hemangiosarcoma in dogs most often arises in the…', options: ['Spleen, right atrium and skin', 'Brain only', 'Kidney only', 'Thyroid'], answer: 0, why: 'It commonly metastasizes to the lungs, liver and brain.' },
+];
+BANK.lab9.forEach(q => q.lab = 'Lab 9');
+MOUNTS.l9Quiz = el => quiz(el, BANK.lab9);
+
+/* =================== LAB 10 · Neuropathology =================== */
+MOUNTS.l10Agent = el => sorter(el, [['b', 'Bacteria'], ['v', 'Virus'], ['f', 'Fungus'], ['o', 'Other']], [
+  { t: 'Neutrophils fill the meninges of a foal with failure of passive transfer', a: 'b', w: 'Suppurative inflammation points to bacteria; septicemia seeds the meninges.' },
+  { t: 'Perivascular cuffs of lymphocytes and glial nodules in the brainstem of a horse', a: 'v', w: 'Nonsuppurative (lymphocytic) encephalitis is typical of viruses such as West Nile virus.' },
+  { t: 'Microabscesses in the brainstem of a sheep fed spoiled silage', a: 'b', w: 'Listeria monocytogenes ascends cranial nerves.' },
+  { t: 'Gelatinous lesions with encapsulated yeast and little inflammation in a cat', a: 'f', w: 'Cryptococcus has a thick polysaccharide capsule.' },
+  { t: 'Spongiform change of neurons with no inflammation in a sheep', a: 'o', w: 'Prions (scrapie) cause vacuolation without inflammation.' },
+  { t: 'Eosinophilic meningoencephalitis in a pig after water deprivation', a: 'o', w: 'Salt toxicosis: a metabolic cause.' },
+  { t: 'Demyelination with inclusion bodies in astrocytes of a dog', a: 'v', w: 'Canine distemper virus.' },
+  { t: 'Pyogranulomatous inflammation in the brainstem after a skull puncture', a: 'b', w: 'Bacteria introduced by penetrating trauma.' },
+], 'Inflammation pattern → likely agent');
+BANK.lab10 = [
+  { q: 'Dilated lateral ventricles with thin cortex in a 10-week-old puppy most likely reflect…', options: ['Congenital hydrocephalus', 'Hydranencephaly', 'Polioencephalomalacia', 'Meningioma'], answer: 0, why: 'Ventricular dilation with intact but thinned cortex is hydrocephalus.' },
+  { q: 'A small cerebellum in a kitten with hypermetria is usually caused by…', options: ['In utero or neonatal feline panleukopenia virus', 'Thiamine deficiency', 'Salt toxicosis', 'Trauma'], answer: 0, why: 'The virus destroys the dividing external granular layer.' },
+  { q: 'Laminar cortical necrosis that fluoresces under UV light in a feedlot steer suggests…', options: ['Polioencephalomalacia', 'Listeriosis', 'Rabies', 'Meningioma'], answer: 0, why: 'Causes include high sulfur, thiamine deficiency, lead, and salt toxicity/water deprivation.' },
+  { q: 'Brain herniation through the foramen magnum can result from…', options: ['Cerebral edema with raised intracranial pressure', 'Cerebellar hypoplasia', 'Wallerian degeneration', 'Hydranencephaly'], answer: 0, why: 'Swelling in a closed skull pushes the cerebellum caudally.' },
+  { q: 'Hemorrhage and necrosis of the spinal cord over an extruded disc is…', options: ['Hemorrhagic myelomalacia', 'Meningioma', 'Polioencephalomalacia', 'Hydromyelia'], answer: 0, why: 'Acute compression and contusion damage the cord.' },
+  { q: 'A firm, well-demarcated mass attached to the dura and compressing the brain is most likely a…', options: ['Meningioma', 'Glioma', 'Lymphoma', 'Abscess'], answer: 0, why: 'Meningiomas arise from the meninges and are common in old dogs and cats.' },
+  { q: 'Why can a benign brain tumor cause severe signs?', options: ['The rigid skull leaves no room, so even slow growth compresses brain', 'Benign tumors always metastasize', 'They release toxins', 'They cause anemia'], answer: 0, why: 'Location matters as much as behavior in the CNS.' },
+  { q: 'Multiple dark red masses at the grey–white junction of a dog brain suggest…', options: ['Metastatic hemangiosarcoma', 'Primary meningioma', 'Hydrocephalus', 'Cerebellar hypoplasia'], answer: 0, why: 'Hematogenous metastases lodge at the grey–white junction.' },
+  { q: 'Gliomas are especially common in…', options: ['Brachycephalic dogs such as boxers and Boston terriers', 'Cats', 'Cattle', 'Horses'], answer: 0, why: 'Astrocytomas and oligodendrogliomas are over-represented in brachycephalic breeds.' },
+  { q: 'Lipid-laden macrophages in an area of malacia are…', options: ['Gitter cells', 'Giant cells', 'Plasma cells', 'Satellite cells'], answer: 0, why: 'They clear myelin debris.' },
+];
+BANK.lab10.forEach(q => q.lab = 'Lab 10');
+MOUNTS.l10Quiz = el => quiz(el, BANK.lab10);
+
+/* =================== LAB 11 · Hepatobiliary =================== */
+MOUNTS.l11Pattern = (el) => {
+  const W = 440, Hh = 450, R = 62;
+  const svg = S('svg', { viewBox: `0 0 ${W} ${Hh}`, role: 'img', 'aria-label': 'Field of liver lobules showing the selected pattern of necrosis' });
+  S('rect', { width: W, height: Hh, fill: 'var(--stage)' }, svg);
+  const g = S('g', null, svg);
+  const centers = []; for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) centers.push([80 + c * R * 1.5, 62 + r * R * 1.73 + (c % 2) * R * .866]);
+  const PAT = {
+    normal: { n: 'Normal', t: 'Hepatocyte plates run from the portal tracts (corners) to the central vein (center). Zone 1 is periportal, zone 3 centrilobular.' },
+    random: { n: 'Random (multifocal)', t: 'Foci with no relation to lobular zones. Usually an infectious agent arriving by blood: bacteria, viruses, protozoa (e.g., the reindeer in case 7).' },
+    centri: { n: 'Centrilobular (zone 3)', t: 'Hypoxia (anemia, heart failure, shock) and toxins activated by cytochrome P450 (e.g., acetaminophen in cats, pyrrolizidine alkaloids). Grossly an enhanced lobular (reticular) pattern.' },
+    mid: { n: 'Midzonal (zone 2)', t: 'Uncommon. Classic example: aflatoxin in pigs and horses.' },
+    peri: { n: 'Periportal (zone 1)', t: 'Direct-acting toxins that need no activation reach these cells first (e.g., white phosphorus, iron toxicity).' },
+    bridge: { n: 'Bridging', t: 'Necrosis linking central veins to each other or to portal tracts. Collapse and fibrosis follow, and this can lead to cirrhosis.' },
+    massive: { n: 'Massive', t: 'Whole lobules die. The framework collapses, and the liver heals by scarring with regenerative nodules.' },
+  };
+  const out = H('div', { class: 'card panel' });
+  function hex(cx, cy, r) { const p = []; for (let i = 0; i < 6; i++) { const a = Math.PI / 3 * i; p.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]); } return p; }
+  const pd = p => 'M' + p.map(q => q.map(v => v.toFixed(1)).join(',')).join('L') + 'Z';
+  const dead = '#E9D2B4', live = '#A4524B';
+  function draw(k) {
+    g.innerHTML = ''; const r1 = rng(9);
+    centers.forEach(([cx, cy], idx) => {
+      const lob = S('g', null, g);
+      S('path', { d: pd(hex(cx, cy, R)), fill: k === 'massive' && idx % 5 !== 0 ? dead : live, stroke: '#6E2A25', 'stroke-width': 1.2 }, lob);
+      if (k === 'peri') { S('path', { d: pd(hex(cx, cy, R)), fill: dead }, lob); S('path', { d: pd(hex(cx, cy, R * .62)), fill: live }, lob); }
+      if (k === 'mid') { S('path', { d: pd(hex(cx, cy, R * .72)), fill: dead }, lob); S('path', { d: pd(hex(cx, cy, R * .4)), fill: live }, lob); }
+      if (k === 'centri' || k === 'bridge') S('path', { d: pd(hex(cx, cy, R * .45)), fill: dead }, lob);
+      S('circle', { cx, cy, r: 7, fill: '#F7E7E2', stroke: '#6E2A25' }, lob);
+      hex(cx, cy, R).forEach(([x, y], j) => { if (j % 2 === 0) { S('circle', { cx: x, cy: y, r: 6, fill: '#F4F0E2', stroke: '#4F6E3B', 'stroke-width': 1.5 }, lob); } });
+      if (k === 'random') for (let j = 0; j < 2; j++) if (r1() < .45) S('circle', { cx: cx + (r1() - .5) * R * 1.2, cy: cy + (r1() - .5) * R * 1.2, r: 8 + r1() * 10, fill: dead, stroke: '#D8A657', 'stroke-width': 2 }, lob);
+    });
+    if (k === 'bridge') for (let j = 0; j < centers.length - 1; j++) { const [a, b] = [centers[j], centers[j + 1]]; if (Math.hypot(a[0] - b[0], a[1] - b[1]) < R * 1.9) S('line', { x1: a[0], y1: a[1], x2: b[0], y2: b[1], stroke: dead, 'stroke-width': 18, 'stroke-linecap': 'round' }, g); }
+    const lg = S('g', { transform: `translate(14,${Hh - 22})` }, g);
+    S('circle', { r: 6, fill: '#F7E7E2', stroke: '#6E2A25' }, lg); svgText(lg, 12, 4, 'central vein', 'svglbl t-ink');
+    S('circle', { cx: 120, r: 6, fill: '#F4F0E2', stroke: '#4F6E3B' }, lg); svgText(lg, 132, 4, 'portal tract', 'svglbl t-ink');
+    S('rect', { x: 236, y: -6, width: 12, height: 12, fill: dead }, lg); svgText(lg, 254, 4, 'necrosis', 'svglbl t-ink');
+    out.innerHTML = ''; out.append(H('h3', { text: PAT[k].n }), H('p', { text: PAT[k].t }));
+  }
+  const pick = seg(Object.entries(PAT).map(([id, p]) => ({ id, label: p.n.split(' (')[0] })), draw, 'normal');
+  el.append(H('div', { class: 'controls', style: { marginTop: 0, marginBottom: '12px' } }, pick), H('div', { class: 'split' }, H('div', { class: 'stage' }, svg), out));
+  draw('normal');
+};
+BANK.lab11 = [
+  { q: 'A pale, swollen, greasy liver with rounded edges that floats in formalin has…', options: ['Lipidosis', 'Cirrhosis', 'Amyloidosis', 'Chronic passive congestion'], answer: 0, why: 'Fat lowers the density of the tissue, so slices float.' },
+  { q: 'Why do obese cats develop hepatic lipidosis when they stop eating?', options: ['Fat is mobilized faster than the liver can export it as lipoprotein', 'They eat too much fat', 'A virus damages hepatocytes', 'Copper accumulates'], answer: 0, why: 'Excess fatty acid delivery overwhelms export.' },
+  { q: 'The classic triad of end-stage liver (cirrhosis) is…', options: ['Fibrosis, regenerative nodules and loss of normal architecture', 'Edema, hemorrhage and necrosis', 'Lipid, glycogen and amyloid', 'Abscesses, granulomas and cysts'], answer: 0, why: 'All three together define cirrhosis.' },
+  { q: 'Two mechanisms by which cirrhosis causes ascites are…', options: ['Portal hypertension and hypoalbuminemia', 'Lymphatic hypoplasia and anemia', 'Hypercalcemia and hypoglycemia', 'Vasculitis and thrombosis'], answer: 0, why: 'Raised hydrostatic pressure plus low colloid osmotic pressure.' },
+  { q: 'Firm, pale, umbilicated masses throughout a liver suggest…', options: ['Cholangiocarcinoma', 'Nodular hyperplasia', 'Lipidosis', 'Abscesses'], answer: 0, why: 'Central depression (umbilication) is typical, with intrahepatic spread.' },
+  { q: 'Which is more common in the liver?', options: ['Metastatic tumors', 'Primary hepatocellular carcinoma', 'Primary cholangiocarcinoma', 'Hepatoblastoma'], answer: 0, why: 'The liver filters blood from the gut and spleen, so metastases are frequent.' },
+  { q: 'White, fibrous "milk spots" on a pig liver are caused by…', options: ['Migrating Ascaris suum larvae', 'Fasciola hepatica', 'Salmonella', 'Aflatoxin'], answer: 0, why: 'Larval migration causes inflammation that heals as white scars.' },
+  { q: 'Liver abscesses in a neonatal calf with a swollen navel came by way of…', options: ['The umbilical vein (omphalophlebitis)', 'The bile duct', 'The hepatic artery from pneumonia', 'Direct trauma'], answer: 0, why: 'Bacteria ascend the umbilical vein into the liver.' },
+  { q: 'Which condition makes a horse liver fragile and prone to rupture?', options: ['Amyloidosis', 'Capsular fibrosis', 'Nodular hyperplasia', 'Tension lipidosis'], answer: 0, why: 'Amyloid deposits make the liver friable; rupture can be fatal.' },
+  { q: 'A gallbladder distended by green-black, jelly-like, immobile mucus in a dog is a…', options: ['Mucocele', 'Cholelithiasis', 'Cholangiocarcinoma', 'Normal finding'], answer: 0, why: 'Mucoceles can obstruct bile flow and rupture.' },
+];
+BANK.lab11.forEach(q => q.lab = 'Lab 11');
+MOUNTS.l11Quiz = el => quiz(el, BANK.lab11);
+
+/* =================== LAB 12 · Pancreas =================== */
+MOUNTS.l12Cascade = (el) => {
+  const STEPS = [
+    ['Trigger', 'Duct obstruction, high-fat meal, trauma, ischemia or toxins injure acinar cells.'],
+    ['Trypsinogen activates inside the gland', 'Trypsinogen is converted to trypsin within acinar cells instead of in the intestine.'],
+    ['Protective inhibitors fail', 'Pancreatic secretory trypsin inhibitor is overwhelmed, so trypsin activates more trypsin and other zymogens.'],
+    ['Autodigestion', 'Proteases digest the parenchyma (necrosis); elastase damages vessels (hemorrhage); lipase and phospholipase digest fat (chalky white fat necrosis, saponification with calcium).'],
+    ['Systemic effects', 'Enzymes and cytokines enter the blood: shock, DIC, hypocalcemia, peritonitis and inflammation spreading to nearby organs.'],
+    ['Outcome', 'Resolution, or repeated bouts leading to chronic pancreatitis: fibrosis, loss of acini, pseudolobules, then exocrine pancreatic insufficiency and diabetes mellitus.'],
+  ];
+  const list = H('ol', { class: 'opts', style: { listStyle: 'none', padding: 0, margin: 0 } });
+  const rows = STEPS.map(([t, d], i) => { const li = H('li', { class: 'opt', style: { cursor: 'default', flexDirection: 'column', gap: '4px', opacity: .35 } }, H('b', { text: `${i + 1}. ${t}` }), H('span', { text: d })); list.appendChild(li); return li; });
+  let k = 0;
+  const next = H('button', { class: 'btn', type: 'button', text: 'Next step →' }), reset = H('button', { class: 'btn ghost', type: 'button', text: 'Start over' });
+  function show() { rows.forEach((r, i) => { r.style.opacity = i <= k ? 1 : .35; r.classList.toggle('correct', i === k); }); next.disabled = k >= STEPS.length - 1; }
+  next.addEventListener('click', () => { k++; show(); }); reset.addEventListener('click', () => { k = 0; show(); });
+  el.append(H('div', { class: 'card' }, list, H('div', { class: 'controls' }, next, reset)));
+  show();
+};
+BANK.lab12 = [
+  { q: 'Acute pancreatitis begins with…', options: ['Premature activation of trypsinogen within the pancreas', 'Viral infection of islets', 'Amyloid deposition', 'Bile duct proliferation'], answer: 0, why: 'Active trypsin sets off the autodigestion cascade.' },
+  { q: 'Chalky white foci in the fat around an inflamed pancreas are…', options: ['Fat necrosis (saponification)', 'Metastatic carcinoma', 'Granulomas', 'Normal fat'], answer: 0, why: 'Lipase releases fatty acids that bind calcium to form soaps.' },
+  { q: 'Which dog is the classic signalment for acute pancreatitis?', options: ['An obese, middle-aged to old dog after a fatty meal', 'A young, thin working dog', 'A puppy with parvovirus', 'A dog with hypothyroidism only'], answer: 0, why: 'Obesity and high-fat meals are risk factors.' },
+  { q: 'Repeated pancreatitis with fibrosis and loss of acini can lead to…', options: ['Exocrine pancreatic insufficiency and diabetes mellitus', 'Hyperthyroidism', 'Hydrocephalus', 'Pyometra'], answer: 0, why: 'Both exocrine and endocrine tissue are lost.' },
+  { q: 'Which feature best suggests a pancreatic mass is malignant?', options: ['Seeding of the peritoneum (carcinomatosis) and local invasion', 'A smooth surface', 'Small size', 'Firm texture'], answer: 0, why: 'Gross appearance alone cannot separate fibrosis from tumor; invasion and spread are the clues.' },
+  { q: 'Pyogranulomatous serositis with fibrin in a young cat from a shelter suggests…', options: ['Feline infectious peritonitis (FIP)', 'Feline panleukopenia', 'Pancreatic adenocarcinoma', 'Toxoplasmosis only'], answer: 0, why: 'A mutated feline coronavirus causes pyogranulomatous vasculitis and serositis.' },
+  { q: 'Which clinical pathology finding supports FIP?', options: ['High-protein, yellow effusion with a low albumin:globulin ratio', 'Low-protein clear transudate', 'Hypoglobulinemia', 'High blood glucose only'], answer: 0, why: 'Hyperglobulinemia and a protein-rich exudate are typical.' },
+  { q: 'An insulinoma causes…', options: ['Hypoglycemia', 'Hyperglycemia', 'Hypercalcemia', 'Maldigestion'], answer: 0, why: 'The beta-cell tumor secretes insulin inappropriately.' },
+  { q: 'Pancreatic acinar atrophy in German shepherds causes…', options: ['Exocrine pancreatic insufficiency', 'Acute pancreatitis', 'Insulinoma', 'Fat necrosis'], answer: 0, why: 'Loss of acinar cells leads to maldigestion and weight loss with a good appetite.' },
+  { q: 'Hemorrhage in acute pancreatitis is mainly due to…', options: ['Elastase damaging vessel walls', 'Thrombocytosis', 'Vitamin K excess', 'Hypertension'], answer: 0, why: 'Elastase digests elastic fibers in vessels.' },
+];
+BANK.lab12.forEach(q => q.lab = 'Lab 12');
+MOUNTS.l12Quiz = el => quiz(el, BANK.lab12);
+
+/* exam practice */
+MOUNTS.exam2Quiz = el => quiz(el, [...BANK.lab1, ...BANK.lab2, ...BANK.lab3, ...BANK.lab4, ...BANK.lab5, ...BANK.lab6, ...BANK.lab7], { count: 20 });
+MOUNTS.exam3Quiz = el => quiz(el, [...BANK.lab1, ...BANK.lab2, ...BANK.lab3, ...BANK.lab4, ...BANK.lab5, ...BANK.lab6, ...BANK.lab7, ...BANK.lab8, ...BANK.lab9], { count: 20 });
+MOUNTS.exam4Quiz = el => quiz(el, Object.values(BANK).flat(), { count: 25 });
 
 route();
 </script>

@@ -146,10 +146,160 @@
    ],
    "slides": "https://iastate.box.com/s/3humgtq9uup4iaz3tti5xk4rlxwivrjk",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/ow81052k03ecni5akxelwgfn8y9v5svp",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Pathology",
+     "back": "The study of disease: its causes, mechanisms and the structural and functional changes it produces."
+    },
+    {
+     "front": "General vs. systemic pathology",
+     "back": "General pathology studies basic reactions of cells and tissues to injury; systemic pathology studies diseases of particular organs or systems."
+    },
+    {
+     "front": "Anatomic vs. clinical pathology",
+     "back": "Anatomic pathology examines tissues (gross and microscopic); clinical pathology analyzes blood, fluids and other lab samples."
+    },
+    {
+     "front": "Lesion",
+     "back": "A structural or functional abnormality in a cell, tissue or organ caused by disease or injury."
+    },
+    {
+     "front": "Etiology",
+     "back": "The cause of a disease."
+    },
+    {
+     "front": "Pathogenesis",
+     "back": "The sequence of events from the initial injury to the final lesion and its clinical expression."
+    },
+    {
+     "front": "Cytocavitary network",
+     "back": "The interconnected membrane-bound compartments of the cell (ER, Golgi, endosomes, lysosomes, plasma membrane) that move and process material."
+    },
+    {
+     "front": "Rough endoplasmic reticulum",
+     "back": "Membranes studded with ribosomes that make secreted and membrane proteins; abundant RER makes cytoplasm basophilic on H&E."
+    },
+    {
+     "front": "Smooth endoplasmic reticulum",
+     "back": "Site of lipid and steroid synthesis and of drug and toxin metabolism (cytochrome P450)."
+    },
+    {
+     "front": "Mitochondria",
+     "back": "Make ATP by oxidative phosphorylation; abundant mitochondria make cytoplasm eosinophilic on H&E."
+    },
+    {
+     "front": "Lysosome",
+     "back": "Membrane-bound organelle with hydrolytic enzymes that digests material from inside and outside the cell."
+    },
+    {
+     "front": "Why plasma cells look blue on H&E",
+     "back": "Their cytoplasm is packed with rough ER and ribosomes (RNA), which bind hematoxylin."
+    },
+    {
+     "front": "Four basic mechanisms of cell injury",
+     "back": "ATP depletion, permeabilization of cell membranes, disruption of biochemical pathways (especially protein synthesis) and DNA damage."
+    },
+    {
+     "front": "Morphologic diagnosis",
+     "back": "A name for a lesion built from the organ, distribution, duration, severity and process, e.g., 'Liver: hepatitis, necrotizing, multifocal, acute, severe'."
+    },
+    {
+     "front": "Homeostasis",
+     "back": "The steady state a cell keeps in its internal environment despite outside changes; injury is a disruption of it."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which kind of pathology deals mainly with blood, urine and other body fluids?",
+     "options": [
+      "Forensic pathology",
+      "Clinical pathology",
+      "Anatomic pathology",
+      "Systemic pathology"
+     ],
+     "answer": 1,
+     "why": "Clinical pathology analyzes laboratory samples; anatomic pathology examines tissues grossly and microscopically."
+    },
+    {
+     "q": "A pathologist studies how all cells respond to hypoxia, regardless of organ. This is…",
+     "options": [
+      "Clinical pathology",
+      "Systemic pathology",
+      "Toxicologic pathology",
+      "General pathology"
+     ],
+     "answer": 3,
+     "why": "General pathology covers the basic reactions shared by cells and tissues; systemic pathology covers organs and systems."
+    },
+    {
+     "q": "Which is NOT one of the four basic mechanisms of cell injury?",
+     "options": [
+      "Increased protein synthesis",
+      "ATP depletion",
+      "DNA damage",
+      "Permeabilization of cell membranes"
+     ],
+     "answer": 0,
+     "why": "The four are ATP depletion, membrane permeabilization, disruption of biochemical pathways and DNA damage."
+    },
+    {
+     "q": "A cell with abundant rough ER and free ribosomes will look how on H&E?",
+     "options": [
+      "Unstained cytoplasm",
+      "Basophilic (blue-purple) cytoplasm",
+      "Clear, vacuolated cytoplasm",
+      "Eosinophilic (pink) cytoplasm"
+     ],
+     "answer": 1,
+     "why": "RNA in ribosomes binds hematoxylin, so RER-rich cells such as plasma cells look blue."
+    },
+    {
+     "q": "Which organelle hosts cytochrome P450 and metabolizes many drugs and toxins?",
+     "options": [
+      "Golgi apparatus",
+      "Rough endoplasmic reticulum",
+      "Lysosome",
+      "Smooth endoplasmic reticulum"
+     ],
+     "answer": 3,
+     "why": "SER metabolizes drugs and toxins; this is why P450-rich hepatocytes are targets for toxins such as chloroform."
+    },
+    {
+     "q": "The sequence of events from initial injury to the final lesion is called…",
+     "options": [
+      "Etiology",
+      "Pathogenesis",
+      "Morphologic diagnosis",
+      "Prognosis"
+     ],
+     "answer": 1,
+     "why": "Etiology is the cause; pathogenesis is how the cause produces the lesion."
+    },
+    {
+     "q": "Which cell type would you expect to have eosinophilic cytoplasm because of many mitochondria?",
+     "options": [
+      "Fibroblast",
+      "Plasma cell",
+      "Lymphocyte",
+      "Renal tubular epithelial cell"
+     ],
+     "answer": 3,
+     "why": "Mitochondria-rich cells such as renal tubular epithelium and hepatocytes stain pink."
+    },
+    {
+     "q": "Which belongs in a morphologic diagnosis?",
+     "options": [
+      "Species and breed only",
+      "Owner name and case number",
+      "Organ, distribution, duration, severity and process",
+      "Treatment and prognosis"
+     ],
+     "answer": 2,
+     "why": "A morphologic diagnosis names the lesion by its organ, distribution, chronicity, severity and the process."
+    }
+   ]
   },
   {
    "id": 2,
@@ -167,10 +317,160 @@
    ],
    "slides": "https://iastate.box.com/s/4imi6v177mvjkd44kamfjiu6ltchj94m",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/9eppdf5t3opua7k6qx29cx3gth6pe62l",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Nine categories of causes of cell injury",
+     "back": "Hypoxia, physical agents, infectious agents, nutritional imbalances, genetic derangement, workload imbalance, chemicals/drugs/toxins, immunologic dysfunction and aging."
+    },
+    {
+     "front": "Hypoxia",
+     "back": "Reduced oxygen supply to cells; one of the most common causes of cell injury."
+    },
+    {
+     "front": "Ischemia",
+     "back": "Reduced blood flow to a tissue; causes hypoxia plus loss of nutrients and build-up of wastes."
+    },
+    {
+     "front": "Physical agents of injury",
+     "back": "Mechanical trauma, temperature extremes, radiation and electric shock."
+    },
+    {
+     "front": "The injury continuum",
+     "back": "Normal cell → adaptation → reversible injury → irreversible injury → cell death."
+    },
+    {
+     "front": "Reversible injury",
+     "back": "Injury that resolves if the stimulus is removed; the classic form is acute cell swelling."
+    },
+    {
+     "front": "Acute cell swelling",
+     "back": "The first visible response to injury: the cell takes on water because Na⁺/K⁺-ATPase pumps fail."
+    },
+    {
+     "front": "Na⁺/K⁺-ATPase",
+     "back": "Membrane pump that exports 3 Na⁺ and imports 2 K⁺ per ATP; when ATP falls, Na⁺ and water enter the cell."
+    },
+    {
+     "front": "Hydropic degeneration",
+     "back": "Severe acute cell swelling with clear vacuoles of water-distended organelles; used for hepatocytes and renal tubular cells."
+    },
+    {
+     "front": "Ballooning degeneration",
+     "back": "Acute cell swelling of keratinocytes; classic for pox virus infections."
+    },
+    {
+     "front": "Cytotoxic edema",
+     "back": "Acute cell swelling of CNS glial cells, especially astrocytes."
+    },
+    {
+     "front": "Gross appearance of acute cell swelling",
+     "back": "Organ is pale, swollen and heavier, with rounded edges; the cut surface bulges."
+    },
+    {
+     "front": "Microscopic appearance of acute cell swelling",
+     "back": "Enlarged pale cells with fine clear vacuoles; stains for fat and glycogen are negative."
+    },
+    {
+     "front": "Fate of acute cell swelling",
+     "back": "Reverses if the cause is removed; if injury continues, the cell progresses to irreversible injury and necrosis."
+    },
+    {
+     "front": "Membrane damage and swelling",
+     "back": "Damage to the plasma membrane (e.g., lipid peroxidation) lets Na⁺ and water leak in faster than pumps can remove them."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which is NOT one of the nine categories of causes of cell injury?",
+     "options": [
+      "Workload imbalance",
+      "Hyperplasia",
+      "Hypoxia",
+      "Immunologic dysfunction"
+     ],
+     "answer": 1,
+     "why": "Hyperplasia is an adaptation, not a cause of injury."
+    },
+    {
+     "q": "What starts acute cell swelling after hypoxia?",
+     "options": [
+      "Calcium leaves the cell",
+      "ATP falls, so the Na⁺/K⁺-ATPase fails and Na⁺ and water enter the cell",
+      "Lysosomes release glycogen",
+      "The nucleus swells first"
+     ],
+     "answer": 1,
+     "why": "Without ATP the sodium pump cannot keep Na⁺ out; water follows."
+    },
+    {
+     "q": "A liver with acute cell swelling is grossly…",
+     "options": [
+      "Yellow, greasy and floats in formalin",
+      "Dark red and shrunken",
+      "Firm with white gritty foci",
+      "Pale, swollen and heavy with rounded edges"
+     ],
+     "answer": 3,
+     "why": "Water uptake increases volume and weight and causes pallor."
+    },
+    {
+     "q": "Acute cell swelling in keratinocytes of a piglet with swinepox is called…",
+     "options": [
+      "Fatty change",
+      "Cytotoxic edema",
+      "Ballooning degeneration",
+      "Hydropic degeneration"
+     ],
+     "answer": 2,
+     "why": "The same change in keratinocytes is named ballooning degeneration."
+    },
+    {
+     "q": "Where on the injury continuum is acute cell swelling?",
+     "options": [
+      "Irreversible injury",
+      "Adaptation",
+      "Reversible injury",
+      "Cell death"
+     ],
+     "answer": 2,
+     "why": "Acute cell swelling is reversible if the stimulus is removed."
+    },
+    {
+     "q": "Clear vacuoles in hepatocytes with hydropic degeneration are…",
+     "options": [
+      "Water-distended organelles",
+      "Glycogen",
+      "Viral inclusions",
+      "Lipid droplets"
+     ],
+     "answer": 0,
+     "why": "Because they hold water, fat and glycogen stains are negative."
+    },
+    {
+     "q": "Which is an example of a physical agent of injury?",
+     "options": [
+      "Electric shock",
+      "Autoantibody",
+      "Mycotoxin",
+      "Vitamin E deficiency"
+     ],
+     "answer": 0,
+     "why": "Physical agents include trauma, temperature extremes, radiation and electric shock."
+    },
+    {
+     "q": "Ischemia differs from hypoxia because ischemia also…",
+     "options": [
+      "Never causes cell death",
+      "Cuts off nutrients and lets wastes build up",
+      "Increases oxygen delivery",
+      "Only affects the brain"
+     ],
+     "answer": 1,
+     "why": "Ischemia is loss of blood flow, so it causes hypoxia and removes nutrient supply and waste removal."
+    }
+   ]
   },
   {
    "id": 3,
@@ -188,10 +488,160 @@
    ],
    "slides": "https://iastate.box.com/s/kox2c13x3cg1o9rdkoo4mzet1jwzjfmk",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/tllufbul7qu7rm1oadjmom2msmmbi3mq",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Point of no return",
+     "back": "The stage when mitochondrial function and membrane integrity can no longer be restored; injury becomes irreversible."
+    },
+    {
+     "front": "Role of calcium in cell death",
+     "back": "Ca²⁺ floods the cytosol and activates phospholipases, proteases and endonucleases that destroy membranes, proteins and DNA."
+    },
+    {
+     "front": "Free radical",
+     "back": "A molecule with an unpaired electron that reacts with lipids, proteins and DNA; causes lipid peroxidation."
+    },
+    {
+     "front": "Lipid peroxidation",
+     "back": "Free-radical damage to the lipids of cell and organelle membranes."
+    },
+    {
+     "front": "Reperfusion injury",
+     "back": "Extra damage when blood flow returns to ischemic tissue, largely from oxygen free radicals and calcium influx."
+    },
+    {
+     "front": "Pyknosis",
+     "back": "Nuclear shrinkage and condensation; the nucleus is small, round and intensely basophilic."
+    },
+    {
+     "front": "Karyorrhexis",
+     "back": "Fragmentation of the nucleus into dark pieces."
+    },
+    {
+     "front": "Karyolysis",
+     "back": "Dissolution of the nucleus; it fades to a pale ghost."
+    },
+    {
+     "front": "Two reliable criteria of cell death",
+     "back": "Loss of cell integrity, and nuclear change (absent, pyknotic, karyorrhectic or karyolytic nucleus)."
+    },
+    {
+     "front": "Oncotic necrosis",
+     "back": "Accidental cell death in which the cell swells and ruptures, releasing contents and causing inflammation."
+    },
+    {
+     "front": "Apoptosis",
+     "back": "Regulated, energy-dependent cell death in which the cell shrinks and fragments into apoptotic bodies without inflammation."
+    },
+    {
+     "front": "Apoptotic bodies",
+     "back": "Membrane-bound fragments of an apoptotic cell containing cytoplasm and nuclear fragments; phagocytosed by neighbors."
+    },
+    {
+     "front": "Extrinsic pathway of apoptosis",
+     "back": "Started by death receptors (e.g., TNF receptor, Fas) binding ligands; activates caspase-8."
+    },
+    {
+     "front": "Intrinsic pathway of apoptosis",
+     "back": "Started by mitochondrial permeability and release of cytochrome c; activates caspase-9."
+    },
+    {
+     "front": "Caspases",
+     "back": "Proteases that carry out apoptosis; executioner caspases dismantle the cell."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which feature marks a cell as dead?",
+     "options": [
+      "Pale, swollen cytoplasm",
+      "Clumped chromatin",
+      "Loss of microvilli",
+      "A karyorrhectic nucleus"
+     ],
+     "answer": 3,
+     "why": "Nuclear changes (pyknosis, karyorrhexis, karyolysis) and loss of cell integrity indicate death."
+    },
+    {
+     "q": "Activation of phospholipases, proteases and endonucleases in a dying cell is triggered mainly by…",
+     "options": [
+      "Ribosome detachment",
+      "Increased glycogen",
+      "Influx of calcium into the cytosol",
+      "Loss of potassium"
+     ],
+     "answer": 2,
+     "why": "Uncontrolled Ca²⁺ activates enzymes that destroy membranes, proteins and DNA."
+    },
+    {
+     "q": "A nucleus that is small, round and very dark is…",
+     "options": [
+      "Karyorrhectic",
+      "Pyknotic",
+      "Karyolytic",
+      "Normal"
+     ],
+     "answer": 1,
+     "why": "Pyknosis is condensation and shrinkage."
+    },
+    {
+     "q": "Which is typical of apoptosis rather than necrosis?",
+     "options": [
+      "Cell swelling and rupture",
+      "Cell shrinkage with intact membranes and little inflammation",
+      "Groups of contiguous cells dying",
+      "Leakage of contents into tissue"
+     ],
+     "answer": 1,
+     "why": "Apoptotic cells shrink and form membrane-bound bodies; necrotic cells swell and burst."
+    },
+    {
+     "q": "Cytochrome c release from mitochondria starts which apoptotic pathway?",
+     "options": [
+      "Extrinsic pathway",
+      "Autophagy",
+      "Necroptosis",
+      "Intrinsic pathway"
+     ],
+     "answer": 3,
+     "why": "Mitochondrial outer membrane permeabilization releases cytochrome c and activates caspase-9."
+    },
+    {
+     "q": "Lipid peroxidation of membranes is caused mainly by…",
+     "options": [
+      "Free radicals",
+      "Caspases",
+      "Complement",
+      "Glycogen"
+     ],
+     "answer": 0,
+     "why": "Free radicals attack double bonds in membrane lipids."
+    },
+    {
+     "q": "Extra injury when blood flow returns to ischemic tissue is called…",
+     "options": [
+      "Reperfusion injury",
+      "Atrophy",
+      "Hypertrophy",
+      "Coagulation"
+     ],
+     "answer": 0,
+     "why": "Returning oxygen generates free radicals and calcium floods in."
+    },
+    {
+     "q": "Which process usually causes inflammation?",
+     "options": [
+      "Autophagy",
+      "Apoptosis",
+      "Oncotic necrosis",
+      "Physiologic involution"
+     ],
+     "answer": 2,
+     "why": "Necrotic cells release their contents, which draws inflammatory cells."
+    }
+   ]
   },
   {
    "id": 4,
@@ -209,10 +659,160 @@
    ],
    "slides": "https://iastate.box.com/s/p4sgirz976z5gqhz8q4orp97sb8c8npf",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/8l3gg93k9w7wftdo48l6apjsp56y803d",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Infarct",
+     "back": "An area of necrosis caused by loss of blood supply."
+    },
+    {
+     "front": "Coagulative necrosis",
+     "back": "Necrosis in which cell outlines and tissue architecture persist; cells are hypereosinophilic with nuclear loss. Typical of infarcts."
+    },
+    {
+     "front": "Caseous necrosis",
+     "back": "Crumbly, cheese-like necrosis with lost architecture, often in a fibrous capsule; typical of Mycobacterium bovis and C. pseudotuberculosis."
+    },
+    {
+     "front": "Liquefactive necrosis",
+     "back": "Dead tissue converted to fluid by enzymes; typical of the CNS (malacia) and abscess centers."
+    },
+    {
+     "front": "Malacia",
+     "back": "Gross term for necrosis of brain or spinal cord; soft, then yellow, then cavitated."
+    },
+    {
+     "front": "Gangrenous necrosis",
+     "back": "Necrosis of extremities or dependent organs; dry (ischemic, coagulative) or wet (with putrefactive bacteria)."
+    },
+    {
+     "front": "Dry gangrene",
+     "back": "Ischemic coagulative necrosis without bacterial putrefaction; e.g., fescue toxicosis, frostbite."
+    },
+    {
+     "front": "Wet gangrene",
+     "back": "Necrotic tissue invaded by putrefactive bacteria; moist, red-black and liquefied; e.g., gangrenous mastitis."
+    },
+    {
+     "front": "Fat necrosis (enzymatic)",
+     "back": "Lipases from damaged pancreas digest fat; fatty acids bind calcium (saponification) to form chalky white foci."
+    },
+    {
+     "front": "Saponification",
+     "back": "Formation of calcium soaps from fatty acids released in fat necrosis."
+    },
+    {
+     "front": "Why the CNS liquefies",
+     "back": "It lacks fibrous interstitium and is rich in lipids and lytic enzymes."
+    },
+    {
+     "front": "Erosion",
+     "back": "Partial-thickness loss of epithelium; the basement membrane stays intact."
+    },
+    {
+     "front": "Ulcer",
+     "back": "Full-thickness loss of epithelium extending through the basement membrane."
+    },
+    {
+     "front": "Postmortem autolysis",
+     "back": "Self-digestion after death without inflammation; must not be mistaken for an antemortem lesion."
+    },
+    {
+     "front": "Fates of necrotic tissue",
+     "back": "Removal and regeneration, fibrosis (scar), encapsulation, mineralization (dystrophic calcification) or sloughing."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Renal tubules are hypereosinophilic with no nuclei, but their outlines remain. Type of necrosis?",
+     "options": [
+      "Fat",
+      "Liquefactive",
+      "Caseous",
+      "Coagulative"
+     ],
+     "answer": 3,
+     "why": "Protein denaturation preserves the tissue outline in coagulative necrosis."
+    },
+    {
+     "q": "Necrosis in the brain is typically…",
+     "options": [
+      "Fat",
+      "Caseous",
+      "Liquefactive",
+      "Coagulative"
+     ],
+     "answer": 2,
+     "why": "The CNS lacks a fibrous framework and is rich in lytic enzymes."
+    },
+    {
+     "q": "Chalky white foci in peripancreatic fat result from…",
+     "options": [
+      "Caseation",
+      "Dystrophic calcification of tumors",
+      "Urate deposition",
+      "Saponification by released lipases"
+     ],
+     "answer": 3,
+     "why": "Fatty acids freed by lipases bind calcium to form soaps."
+    },
+    {
+     "q": "Which best distinguishes wet from dry gangrene?",
+     "options": [
+      "Age of the animal",
+      "Presence of a thrombus",
+      "Putrefactive bacteria in the dead tissue",
+      "Location on a limb"
+     ],
+     "answer": 2,
+     "why": "Wet gangrene is infected and liquefied; dry gangrene is ischemic coagulative necrosis."
+    },
+    {
+     "q": "A lesion in the stomach lining extends through the basement membrane. It is…",
+     "options": [
+      "Autolysis",
+      "Hyperplasia",
+      "An erosion",
+      "An ulcer"
+     ],
+     "answer": 3,
+     "why": "Erosions are partial-thickness; ulcers go through the basement membrane."
+    },
+    {
+     "q": "Caseous necrosis is classically caused by…",
+     "options": [
+      "Mycobacterium bovis",
+      "Acute pancreatitis",
+      "Fescue toxicosis",
+      "Frostbite"
+     ],
+     "answer": 0,
+     "why": "Organisms that resist killing by macrophages cause caseous necrosis."
+    },
+    {
+     "q": "How do you tell a lesion from postmortem autolysis?",
+     "options": [
+      "Autolysis is always darker",
+      "Autolysis is only seen in the liver",
+      "Lesions never involve the gut",
+      "Antemortem lesions show a host response such as inflammation or hemorrhage at the margin"
+     ],
+     "answer": 3,
+     "why": "A vital reaction at the edge of a lesion shows the tissue was alive when injured."
+    },
+    {
+     "q": "Which is a possible fate of necrotic tissue?",
+     "options": [
+      "Metastatic calcification",
+      "Dystrophic calcification",
+      "Metaplasia",
+      "Hypertrophy"
+     ],
+     "answer": 1,
+     "why": "Necrotic tissue can mineralize even with normal serum calcium."
+    }
+   ]
   },
   {
    "id": 5,
@@ -230,10 +830,160 @@
    ],
    "slides": "https://iastate.box.com/s/zxvgffit5vu0a8emwhv4la434djkr27j",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/9wr6lygnl84ye8ptwjx73xhp2jb2m8i4",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Cellular adaptation",
+     "back": "A reversible change in size, number or type of cells in response to sustained stress, allowing survival without injury."
+    },
+    {
+     "front": "Hyperplasia",
+     "back": "Increase in cell number; only in cells able to divide."
+    },
+    {
+     "front": "Hypertrophy",
+     "back": "Increase in cell size from more and larger organelles; no increase in number."
+    },
+    {
+     "front": "Atrophy",
+     "back": "Decrease in size and/or number of cells in a tissue that had reached normal size."
+    },
+    {
+     "front": "Metaplasia",
+     "back": "Replacement of one mature cell type by another of the same germ line, e.g., squamous metaplasia of respiratory epithelium."
+    },
+    {
+     "front": "Dysplasia",
+     "back": "Disorderly growth with cellular atypia; can precede neoplasia."
+    },
+    {
+     "front": "Labile cells",
+     "back": "Continuously dividing cells, e.g., epithelium of skin and gut, bone marrow."
+    },
+    {
+     "front": "Stable cells",
+     "back": "Quiescent cells that can divide when stimulated, e.g., hepatocytes, renal tubular cells."
+    },
+    {
+     "front": "Permanent cells",
+     "back": "Cells with little or no ability to divide, e.g., neurons, cardiac and skeletal muscle."
+    },
+    {
+     "front": "Causes of atrophy",
+     "back": "Decreased workload, loss of innervation, reduced blood supply, inadequate nutrition, loss of hormonal stimulation, pressure."
+    },
+    {
+     "front": "Involution",
+     "back": "Physiologic reduction in size of an organ, e.g., the thymus after puberty or the uterus after parturition."
+    },
+    {
+     "front": "Hypoplasia",
+     "back": "An organ that never reached normal size during development; not atrophy."
+    },
+    {
+     "front": "Autophagy",
+     "back": "The cell digests its own organelles in autophagic vacuoles to survive stress; residue can form lipofuscin."
+    },
+    {
+     "front": "Physiologic vs. compensatory hyperplasia",
+     "back": "Physiologic: hormonal (endometrium, mammary). Compensatory: restores function (liver after partial hepatectomy, goiter)."
+    },
+    {
+     "front": "Why the heart hypertrophies rather than undergoes hyperplasia",
+     "back": "Cardiac myocytes are permanent cells and cannot divide significantly."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A cat's left ventricular myocytes enlarge with hyperthyroidism. This is…",
+     "options": [
+      "Hyperplasia",
+      "Dysplasia",
+      "Metaplasia",
+      "Hypertrophy"
+     ],
+     "answer": 3,
+     "why": "Cardiac myocytes cannot divide, so they enlarge."
+    },
+    {
+     "q": "Bronchial epithelium becomes stratified squamous after chronic irritation. This is…",
+     "options": [
+      "Metaplasia",
+      "Dysplasia",
+      "Hyperplasia",
+      "Atrophy"
+     ],
+     "answer": 0,
+     "why": "One mature cell type is replaced by another of the same germ line."
+    },
+    {
+     "q": "Which cells are permanent?",
+     "options": [
+      "Bone marrow cells",
+      "Hepatocytes",
+      "Intestinal epithelium",
+      "Neurons"
+     ],
+     "answer": 3,
+     "why": "Neurons cannot divide; hepatocytes are stable, gut and marrow are labile."
+    },
+    {
+     "q": "A kidney that never developed to normal size is…",
+     "options": [
+      "Involuted",
+      "Atrophic",
+      "Hypertrophic",
+      "Hypoplastic"
+     ],
+     "answer": 3,
+     "why": "Hypoplasia is failure to reach normal size; atrophy follows normal development."
+    },
+    {
+     "q": "Which is NOT a cause of atrophy?",
+     "options": [
+      "Increased workload",
+      "Loss of hormonal stimulation",
+      "Denervation",
+      "Pressure"
+     ],
+     "answer": 0,
+     "why": "Increased workload causes hypertrophy or hyperplasia."
+    },
+    {
+     "q": "Disorderly growth with variation in cell size and nuclear atypia is…",
+     "options": [
+      "Autophagy",
+      "Dysplasia",
+      "Hypertrophy",
+      "Metaplasia"
+     ],
+     "answer": 1,
+     "why": "Dysplasia is disordered growth with atypia and can precede neoplasia."
+    },
+    {
+     "q": "Thymic shrinkage after puberty is an example of…",
+     "options": [
+      "Hypoplasia",
+      "Necrosis",
+      "Dysplasia",
+      "Involution"
+     ],
+     "answer": 3,
+     "why": "Involution is a physiologic, programmed reduction in size."
+    },
+    {
+     "q": "Autophagy helps a stressed cell by…",
+     "options": [
+      "Releasing enzymes into tissue",
+      "Increasing ATP use",
+      "Digesting its own organelles to recycle nutrients",
+      "Dividing faster"
+     ],
+     "answer": 2,
+     "why": "Self-digestion supplies building blocks and removes damaged organelles."
+    }
+   ]
   },
   {
    "id": 6,
@@ -251,10 +1001,160 @@
    ],
    "slides": "https://iastate.box.com/s/26ft4qrbdlpuvul5xdqai3sh4qojti3a",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/zqh651mti1edp0ikplits1xj7ip8dbul",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Lipidosis (steatosis)",
+     "back": "Accumulation of triglyceride within parenchymal cells, most often hepatocytes."
+    },
+    {
+     "front": "Gross hepatic lipidosis",
+     "back": "Swollen, yellow, greasy, friable liver with rounded edges; slices may float in formalin."
+    },
+    {
+     "front": "Microscopic hepatic lipidosis",
+     "back": "Sharply defined, round, empty vacuoles that push the nucleus to the edge of the hepatocyte."
+    },
+    {
+     "front": "Mechanisms of hepatic lipidosis",
+     "back": "Excess delivery of fatty acids, decreased fatty acid oxidation, impaired apoprotein synthesis, impaired lipoprotein assembly, impaired lipoprotein release."
+    },
+    {
+     "front": "Example: excess fatty acid delivery",
+     "back": "Mobilization of fat stores in starvation, anorexia (feline hepatic lipidosis) or high energy demand (ketosis, pregnancy toxemia)."
+    },
+    {
+     "front": "Glycogen accumulation",
+     "back": "Wispy, irregular, poorly defined clearing of hepatocytes; seen with diabetes mellitus and corticosteroid excess."
+    },
+    {
+     "front": "PAS with diastase",
+     "back": "PAS stains glycogen magenta; diastase digests glycogen, so a PAS-positive, diastase-sensitive material is glycogen."
+    },
+    {
+     "front": "Hydropic vs. lipid vs. glycogen vacuoles",
+     "back": "Hydropic: fine water vacuoles; lipid: crisp round vacuoles displacing the nucleus; glycogen: wispy, PAS-positive."
+    },
+    {
+     "front": "Amyloid",
+     "back": "Insoluble misfolded protein in beta-pleated sheets deposited extracellularly; Congo red with apple-green birefringence."
+    },
+    {
+     "front": "AL amyloid",
+     "back": "Derived from immunoglobulin light chains; associated with plasma cell tumors."
+    },
+    {
+     "front": "AA amyloid",
+     "back": "Derived from serum amyloid A, an acute phase protein; follows chronic inflammation."
+    },
+    {
+     "front": "How amyloid harms tissue",
+     "back": "It compresses cells and replaces normal tissue, e.g., renal glomeruli leak protein."
+    },
+    {
+     "front": "Fibrinoid change",
+     "back": "Bright eosinophilic deposits of plasma proteins and fibrin in damaged vessel walls."
+    },
+    {
+     "front": "Gout",
+     "back": "Deposition of urate crystals (tophi) in joints or viscera; common in birds and reptiles."
+    },
+    {
+     "front": "Cholesterol clefts",
+     "back": "Needle-shaped empty spaces left where cholesterol crystals dissolved during processing."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A cat's liver is yellow, greasy and floats in formalin. Diagnosis?",
+     "options": [
+      "Hepatic lipidosis",
+      "Acute cell swelling",
+      "Glycogen accumulation",
+      "Amyloidosis"
+     ],
+     "answer": 0,
+     "why": "Lipid lowers specific gravity and gives a greasy yellow liver."
+    },
+    {
+     "q": "PAS-positive material in hepatocytes disappears with diastase. It was…",
+     "options": [
+      "Glycogen",
+      "Amyloid",
+      "Hemosiderin",
+      "Lipid"
+     ],
+     "answer": 0,
+     "why": "Diastase digests glycogen."
+    },
+    {
+     "q": "AA amyloidosis typically follows…",
+     "options": [
+      "Plasma cell tumors",
+      "Starvation",
+      "Acute trauma",
+      "Chronic inflammation"
+     ],
+     "answer": 3,
+     "why": "AA is derived from serum amyloid A, an acute phase protein."
+    },
+    {
+     "q": "Which stain and finding identify amyloid?",
+     "options": [
+      "von Kossa black",
+      "Congo red with apple-green birefringence",
+      "Oil red O",
+      "Prussian blue"
+     ],
+     "answer": 1,
+     "why": "Congo red-stained amyloid shows apple-green birefringence in polarized light."
+    },
+    {
+     "q": "Which vacuole pattern is typical of lipid?",
+     "options": [
+      "Wispy, irregular clearing",
+      "Fine water vacuoles with a perinuclear halo",
+      "Crisp round vacuoles that push the nucleus aside",
+      "Granular pink cytoplasm"
+     ],
+     "answer": 2,
+     "why": "Lipid vacuoles are sharply defined and displace the nucleus."
+    },
+    {
+     "q": "Starvation causes hepatic lipidosis mainly by…",
+     "options": [
+      "Increasing apoprotein production",
+      "Blocking glycogen synthesis",
+      "Causing hypoxia",
+      "Increasing delivery of fatty acids to the liver"
+     ],
+     "answer": 3,
+     "why": "Fat stores are mobilized and flood the liver with fatty acids."
+    },
+    {
+     "q": "Urate tophi in joints of a reptile are called…",
+     "options": [
+      "Gout",
+      "Lipofuscinosis",
+      "Amyloidosis",
+      "Dystrophic calcification"
+     ],
+     "answer": 0,
+     "why": "Gout is urate crystal deposition."
+    },
+    {
+     "q": "Needle-shaped clear spaces in tissue sections are…",
+     "options": [
+      "Artifacts from freezing",
+      "Amyloid",
+      "Cholesterol clefts",
+      "Fat vacuoles"
+     ],
+     "answer": 2,
+     "why": "Cholesterol crystals dissolve in processing, leaving clefts."
+    }
+   ]
   },
   {
    "id": 7,
@@ -272,10 +1172,160 @@
    ],
    "slides": "https://iastate.box.com/s/glt23eesgmzm5lojenglooiirxhpqpvg",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/loq6wdgbzvx1a4jmw1p63bdci2g36z84",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Pneumoconiosis",
+     "back": "Lung disease from inhaled dust, e.g., anthracosis (carbon) and silicosis (silica)."
+    },
+    {
+     "front": "Anthracosis",
+     "back": "Inhaled carbon in alveolar macrophages and lymph nodes; black stippling; usually incidental."
+    },
+    {
+     "front": "Hemoglobin breakdown",
+     "back": "Heme → biliverdin → bilirubin; iron is stored as ferritin and hemosiderin."
+    },
+    {
+     "front": "Hemosiderin",
+     "back": "Golden-brown iron-containing pigment in macrophages; Prussian blue positive."
+    },
+    {
+     "front": "Prehepatic icterus",
+     "back": "Jaundice from increased red cell destruction (hemolysis) overwhelming liver capacity."
+    },
+    {
+     "front": "Hepatic icterus",
+     "back": "Jaundice from hepatocyte injury that impairs uptake, conjugation or secretion of bilirubin."
+    },
+    {
+     "front": "Posthepatic icterus",
+     "back": "Jaundice from obstructed bile flow, e.g., biliary obstruction."
+    },
+    {
+     "front": "Hematin",
+     "back": "Brown-black acid hematin pigment, e.g., formalin pigment artifact or in flukes."
+    },
+    {
+     "front": "Formalin pigment",
+     "back": "Artifact from acidic formalin acting on blood; brown-black crystals in vessels; not a lesion."
+    },
+    {
+     "front": "Melanin",
+     "back": "Brown-black endogenous pigment from melanocytes; congenital melanosis is incidental."
+    },
+    {
+     "front": "Lipofuscin",
+     "back": "'Wear and tear' yellow-brown pigment in long-lived cells; residue of autophagy."
+    },
+    {
+     "front": "Dystrophic calcification",
+     "back": "Mineralization of dead or dying tissue with normal serum calcium and phosphorus."
+    },
+    {
+     "front": "Metastatic calcification",
+     "back": "Mineralization of viable tissue from high serum calcium or phosphorus."
+    },
+    {
+     "front": "Causes of metastatic calcification",
+     "back": "Chronic kidney disease, vitamin D toxicosis (rodenticides, plants), primary hyperparathyroidism, PTH-related peptide from tumors."
+    },
+    {
+     "front": "Common sites of metastatic calcification",
+     "back": "Lungs, gastric mucosa, kidneys, and the intima and media of vessels and endocardium."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Golden-brown pigment in macrophages that turns blue with Prussian blue is…",
+     "options": [
+      "Melanin",
+      "Hemosiderin",
+      "Lipofuscin",
+      "Bilirubin"
+     ],
+     "answer": 1,
+     "why": "Prussian blue detects iron."
+    },
+    {
+     "q": "Icterus in a dog with immune-mediated hemolytic anemia is…",
+     "options": [
+      "Hepatic",
+      "Posthepatic",
+      "Not icterus",
+      "Prehepatic"
+     ],
+     "answer": 3,
+     "why": "Increased red cell destruction overwhelms the liver."
+    },
+    {
+     "q": "Icterus from a bile duct blocked by a tumor is…",
+     "options": [
+      "Prehepatic",
+      "Hepatic",
+      "Posthepatic",
+      "Congenital"
+     ],
+     "answer": 2,
+     "why": "Obstructed bile flow causes posthepatic icterus."
+    },
+    {
+     "q": "Brown-black crystals in vessels of tissue fixed in old, acidic formalin are…",
+     "options": [
+      "Melanin, a lesion",
+      "Hemosiderin, a lesion",
+      "Bacteria",
+      "Formalin pigment, an artifact"
+     ],
+     "answer": 3,
+     "why": "Acid formalin reacting with blood makes formalin pigment."
+    },
+    {
+     "q": "Mineralization of necrotic myocardium in white muscle disease is…",
+     "options": [
+      "Amyloidosis",
+      "Metastatic calcification",
+      "Dystrophic calcification",
+      "Gout"
+     ],
+     "answer": 2,
+     "why": "Dead tissue mineralizes with normal serum calcium."
+    },
+    {
+     "q": "Which is a cause of metastatic calcification?",
+     "options": [
+      "Fat necrosis",
+      "Vitamin D toxicosis",
+      "Caseous necrosis",
+      "A healing infarct"
+     ],
+     "answer": 1,
+     "why": "Vitamin D excess raises serum calcium and phosphorus."
+    },
+    {
+     "q": "Black stippling of the lungs in an old city dog is usually…",
+     "options": [
+      "Fungal pneumonia",
+      "Hemorrhage",
+      "Melanoma",
+      "Anthracosis, incidental"
+     ],
+     "answer": 3,
+     "why": "Inhaled carbon is phagocytosed and is usually harmless."
+    },
+    {
+     "q": "Which pigment is the residue of autophagy in aging cells?",
+     "options": [
+      "Bilirubin",
+      "Melanin",
+      "Lipofuscin",
+      "Hemosiderin"
+     ],
+     "answer": 2,
+     "why": "Lipofuscin is indigestible residue in secondary lysosomes."
+    }
+   ]
   },
   {
    "id": 8,
@@ -293,10 +1343,160 @@
    ],
    "slides": "https://iastate.box.com/s/aax38ih7ziy4zdrrhr7n64mbmvtqvkz0",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/phoeqzg9xngvrgi941iv2fy6b2lmcm04",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Continuous capillaries",
+     "back": "Uninterrupted endothelium; found in muscle, skin, lung and CNS."
+    },
+    {
+     "front": "Fenestrated capillaries",
+     "back": "Endothelium with pores; found in glomeruli, intestinal villi and endocrine glands."
+    },
+    {
+     "front": "Discontinuous (sinusoidal) capillaries",
+     "back": "Wide gaps and incomplete basement membrane; found in liver, spleen and bone marrow."
+    },
+    {
+     "front": "Interstitium",
+     "back": "Extracellular matrix and fluid between cells and vessels."
+    },
+    {
+     "front": "Role of lymphatics",
+     "back": "Return excess interstitial fluid and protein to the blood."
+    },
+    {
+     "front": "Hydrostatic pressure",
+     "back": "Pressure of fluid in vessels that pushes fluid out of capillaries."
+    },
+    {
+     "front": "Colloid osmotic (oncotic) pressure",
+     "back": "Pull from plasma proteins, mainly albumin, that holds fluid in vessels."
+    },
+    {
+     "front": "Edema",
+     "back": "Excess fluid in the interstitium or body cavities."
+    },
+    {
+     "front": "Four mechanisms of edema",
+     "back": "Increased hydrostatic pressure, decreased colloid osmotic pressure, increased vascular permeability and lymphatic obstruction."
+    },
+    {
+     "front": "Edema from increased hydrostatic pressure",
+     "back": "E.g., heart failure, venous obstruction; fluid is a protein-poor transudate."
+    },
+    {
+     "front": "Edema from low colloid osmotic pressure",
+     "back": "E.g., protein-losing enteropathy or nephropathy, liver failure, starvation."
+    },
+    {
+     "front": "Edema from increased permeability",
+     "back": "Inflammation; fluid is protein-rich (exudate)."
+    },
+    {
+     "front": "Transudate",
+     "back": "Low-protein, low-cell fluid from pressure changes."
+    },
+    {
+     "front": "Gross edema",
+     "back": "Wet, heavy, gelatinous or glistening tissue; fluid in body cavities (ascites, hydrothorax, hydropericardium)."
+    },
+    {
+     "front": "Working backward from a lesion",
+     "back": "Start at the lesion, then ask which mechanism and cause produced it, step by step back to the inciting event."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which capillaries are found in the liver?",
+     "options": [
+      "Discontinuous (sinusoidal)",
+      "Lymphatic",
+      "Continuous",
+      "Fenestrated"
+     ],
+     "answer": 0,
+     "why": "Liver sinusoids have wide gaps and incomplete basement membrane."
+    },
+    {
+     "q": "Edema from heart failure is mainly caused by…",
+     "options": [
+      "Increased vascular permeability",
+      "Increased hydrostatic pressure",
+      "Lymphatic obstruction",
+      "Decreased colloid osmotic pressure"
+     ],
+     "answer": 1,
+     "why": "Back pressure raises venous and capillary hydrostatic pressure."
+    },
+    {
+     "q": "Edema in a dog with protein-losing nephropathy is mainly caused by…",
+     "options": [
+      "Increased permeability",
+      "Decreased colloid osmotic pressure",
+      "Lymphatic obstruction",
+      "Increased hydrostatic pressure"
+     ],
+     "answer": 1,
+     "why": "Loss of albumin lowers the force holding fluid in vessels."
+    },
+    {
+     "q": "A bee sting causes local swelling mainly by…",
+     "options": [
+      "Low albumin",
+      "Lymphatic hypoplasia",
+      "Heart failure",
+      "Increased vascular permeability"
+     ],
+     "answer": 3,
+     "why": "Inflammatory mediators make vessels leaky."
+    },
+    {
+     "q": "Edema fluid from inflammation is typically…",
+     "options": [
+      "Chylous only",
+      "Protein-rich exudate",
+      "Pure blood",
+      "Protein-poor transudate"
+     ],
+     "answer": 1,
+     "why": "Leaky vessels let protein out."
+    },
+    {
+     "q": "Which protein mainly sets plasma colloid osmotic pressure?",
+     "options": [
+      "Albumin",
+      "Fibrinogen",
+      "Hemoglobin",
+      "Globulin"
+     ],
+     "answer": 0,
+     "why": "Albumin is the most abundant plasma protein."
+    },
+    {
+     "q": "Which is NOT one of the four mechanisms of edema?",
+     "options": [
+      "Increased vascular permeability",
+      "Decreased colloid osmotic pressure",
+      "Lymphatic obstruction",
+      "Increased red cell production"
+     ],
+     "answer": 3,
+     "why": "The four are increased hydrostatic pressure, decreased colloid osmotic pressure, increased permeability and lymphatic obstruction."
+    },
+    {
+     "q": "Fluid in the abdominal cavity is called…",
+     "options": [
+      "Ascites (hydroperitoneum)",
+      "Anasarca",
+      "Hydropericardium",
+      "Hydrothorax"
+     ],
+     "answer": 0,
+     "why": "Hydrothorax is in the chest; hydropericardium around the heart."
+    }
+   ]
   },
   {
    "id": 9,
@@ -314,10 +1514,160 @@
    ],
    "slides": "https://iastate.box.com/s/m9op3gda3cx2w7egqim93ewv0suik1fl",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/y2nf9gylie0y8ud9ikr22mvzapzjwrf8",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Hemostasis",
+     "back": "The arrest of bleeding: vessel wall, platelets and coagulation factors act together to seal an injured vessel."
+    },
+    {
+     "front": "Primary hemostasis",
+     "back": "Vasoconstriction plus formation of a platelet plug at the site of injury."
+    },
+    {
+     "front": "Secondary hemostasis",
+     "back": "Activation of the coagulation cascade to form fibrin that stabilizes the platelet plug."
+    },
+    {
+     "front": "Endothelin",
+     "back": "Potent vasoconstrictor released by injured endothelium."
+    },
+    {
+     "front": "von Willebrand factor (vWF)",
+     "back": "Links platelets to exposed subendothelial collagen; needed for platelet adhesion."
+    },
+    {
+     "front": "Platelet adhesion, activation, aggregation",
+     "back": "Platelets stick to collagen via vWF, release granule contents and change shape, then bind each other via fibrinogen."
+    },
+    {
+     "front": "Tissue factor",
+     "back": "Membrane protein exposed by injury that starts coagulation (with factor VII)."
+    },
+    {
+     "front": "Thrombin",
+     "back": "Key enzyme that converts fibrinogen to fibrin and activates platelets and other factors."
+    },
+    {
+     "front": "End result of the coagulation cascade",
+     "back": "Conversion of fibrinogen to insoluble cross-linked fibrin."
+    },
+    {
+     "front": "Antithrombin",
+     "back": "Natural anticoagulant that inactivates thrombin and other factors; enhanced by heparin."
+    },
+    {
+     "front": "Protein C",
+     "back": "Anticoagulant activated by thrombin-thrombomodulin; inactivates factors Va and VIIIa."
+    },
+    {
+     "front": "TFPI",
+     "back": "Tissue factor pathway inhibitor; blocks the tissue factor–factor VIIa complex."
+    },
+    {
+     "front": "Fibrinolysis",
+     "back": "Breakdown of fibrin by plasmin, which forms from plasminogen activated by tPA."
+    },
+    {
+     "front": "FDPs (fibrin degradation products)",
+     "back": "Fragments released when plasmin breaks down fibrin; raised in DIC."
+    },
+    {
+     "front": "Vasoconstriction in hemostasis",
+     "back": "Immediate, brief narrowing of the injured vessel that reduces blood flow."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which protein links platelets to exposed collagen?",
+     "options": [
+      "Plasmin",
+      "von Willebrand factor",
+      "Thrombin",
+      "Antithrombin"
+     ],
+     "answer": 1,
+     "why": "vWF bridges platelet receptors and subendothelial collagen."
+    },
+    {
+     "q": "The end product of the coagulation cascade is…",
+     "options": [
+      "Plasminogen",
+      "Thromboxane",
+      "Tissue factor",
+      "Cross-linked fibrin"
+     ],
+     "answer": 3,
+     "why": "Thrombin converts fibrinogen to fibrin, which is cross-linked."
+    },
+    {
+     "q": "Primary hemostasis forms…",
+     "options": [
+      "A platelet plug",
+      "A fibrin mesh",
+      "A scar",
+      "Plasmin"
+     ],
+     "answer": 0,
+     "why": "Secondary hemostasis adds fibrin to stabilize the plug."
+    },
+    {
+     "q": "Plasmin is formed from plasminogen by…",
+     "options": [
+      "Tissue plasminogen activator (tPA)",
+      "Thrombin",
+      "vWF",
+      "Protein C"
+     ],
+     "answer": 0,
+     "why": "tPA activates plasminogen to plasmin."
+    },
+    {
+     "q": "Which is a natural anticoagulant?",
+     "options": [
+      "Tissue factor",
+      "Fibrinogen",
+      "Endothelin",
+      "Antithrombin"
+     ],
+     "answer": 3,
+     "why": "Antithrombin inactivates thrombin and other factors."
+    },
+    {
+     "q": "Coagulation is started in vivo mainly by…",
+     "options": [
+      "Albumin",
+      "Tissue factor exposed by injury",
+      "Plasmin",
+      "Protein C"
+     ],
+     "answer": 1,
+     "why": "Tissue factor with factor VIIa starts the cascade."
+    },
+    {
+     "q": "Raised FDPs in blood indicate…",
+     "options": [
+      "Platelet deficiency only",
+      "Vitamin K excess",
+      "Normal resting state",
+      "Ongoing fibrin breakdown, as in DIC"
+     ],
+     "answer": 3,
+     "why": "FDPs come from plasmin acting on fibrin."
+    },
+    {
+     "q": "Endothelin acts as a…",
+     "options": [
+      "Anticoagulant",
+      "Fibrinolytic",
+      "Vasoconstrictor",
+      "Platelet inhibitor"
+     ],
+     "answer": 2,
+     "why": "Endothelin narrows the injured vessel."
+    }
+   ]
   },
   {
    "id": 10,
@@ -335,10 +1685,160 @@
    ],
    "slides": "https://iastate.box.com/s/y36ryvaa5w4xnx5occ9folh6v1hbxliy",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/e0kasodrp2h91iegq6xfe75gufhitpou",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Hemorrhage",
+     "back": "Escape of blood from vessels."
+    },
+    {
+     "front": "Petechiae",
+     "back": "Pinpoint (1–2 mm) hemorrhages; typical of platelet or vascular defects."
+    },
+    {
+     "front": "Ecchymoses",
+     "back": "Larger blotchy hemorrhages, up to about 2–3 cm."
+    },
+    {
+     "front": "Hematoma",
+     "back": "A localized mass of blood within tissue."
+    },
+    {
+     "front": "Thrombosis",
+     "back": "Formation of a solid mass (thrombus) from blood constituents within a vessel or heart in a living animal."
+    },
+    {
+     "front": "Virchow's triad",
+     "back": "Endothelial injury, abnormal blood flow (stasis or turbulence) and hypercoagulability."
+    },
+    {
+     "front": "Arterial thrombus",
+     "back": "Pale, firm, attached, layered (lines of Zahn); forms at sites of endothelial injury."
+    },
+    {
+     "front": "Venous thrombus",
+     "back": "Dark red, forms in slow flow; contains many red cells."
+    },
+    {
+     "front": "Postmortem clot",
+     "back": "Unattached, shiny, rubbery 'chicken fat' and 'currant jelly' layers that cast the vessel."
+    },
+    {
+     "front": "Lines of Zahn",
+     "back": "Alternating layers of platelets/fibrin and red cells in an antemortem thrombus."
+    },
+    {
+     "front": "Fates of a thrombus",
+     "back": "Lysis, propagation, embolization, organization and recanalization."
+    },
+    {
+     "front": "Embolus",
+     "back": "A mass carried in the blood to a distant site, e.g., thrombus, fat, air, bacteria or tumor cells."
+    },
+    {
+     "front": "Pale (anemic) infarct",
+     "back": "Arterial occlusion in solid organs with end-arteries, e.g., kidney, heart, spleen."
+    },
+    {
+     "front": "Hemorrhagic (red) infarct",
+     "back": "Venous occlusion or organs with dual or collateral supply, e.g., lung, intestine."
+    },
+    {
+     "front": "DIC",
+     "back": "Disseminated intravascular coagulation: widespread microthrombi consume platelets and factors, causing hemorrhage."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which is NOT part of Virchow's triad?",
+     "options": [
+      "Hypercoagulability",
+      "Endothelial injury",
+      "Abnormal blood flow",
+      "Anemia"
+     ],
+     "answer": 3,
+     "why": "The triad is endothelial injury, abnormal flow and hypercoagulability."
+    },
+    {
+     "q": "A shiny, rubbery, unattached clot that casts the vessel is…",
+     "options": [
+      "A septic embolus",
+      "A venous thrombus",
+      "A postmortem clot",
+      "An arterial thrombus"
+     ],
+     "answer": 2,
+     "why": "Postmortem clots do not attach to the wall and have 'chicken fat' and 'currant jelly' layers."
+    },
+    {
+     "q": "Pinpoint hemorrhages suggest a problem with…",
+     "options": [
+      "Platelets or small vessels",
+      "Large arteries",
+      "Coagulation factors only",
+      "Lymphatics"
+     ],
+     "answer": 0,
+     "why": "Petechiae typify platelet or vascular defects."
+    },
+    {
+     "q": "Infarcts in the kidney are typically…",
+     "options": [
+      "Liquefactive",
+      "Red, because of dual blood supply",
+      "Pale, because of end-artery occlusion",
+      "Always septic"
+     ],
+     "answer": 2,
+     "why": "End-artery organs develop pale infarcts."
+    },
+    {
+     "q": "Intestinal torsion typically produces…",
+     "options": [
+      "No change",
+      "A pale infarct",
+      "Dystrophic calcification only",
+      "A hemorrhagic (venous) infarct"
+     ],
+     "answer": 3,
+     "why": "Veins collapse first; blood keeps entering but cannot leave."
+    },
+    {
+     "q": "Alternating layers of platelets/fibrin and red cells in a thrombus are…",
+     "options": [
+      "Russell bodies",
+      "Lines of Zahn",
+      "Councilman bodies",
+      "Mallory bodies"
+     ],
+     "answer": 1,
+     "why": "Lines of Zahn indicate the thrombus formed in flowing blood."
+    },
+    {
+     "q": "In DIC, hemorrhage occurs because…",
+     "options": [
+      "There is too much vitamin K",
+      "Platelets and clotting factors are consumed by widespread microthrombi",
+      "Vessels are too strong",
+      "Fibrin cannot be formed at all from birth"
+     ],
+     "answer": 1,
+     "why": "DIC is a consumptive coagulopathy."
+    },
+    {
+     "q": "Which is a fate of a thrombus?",
+     "options": [
+      "Metaplasia",
+      "Hypertrophy",
+      "Organization and recanalization",
+      "Caseation"
+     ],
+     "answer": 2,
+     "why": "Thrombi can lyse, propagate, embolize, or organize and recanalize."
+    }
+   ]
   },
   {
    "id": 11,
@@ -356,10 +1856,160 @@
    ],
    "slides": "https://iastate.box.com/s/x0yk1bysplhw3h93zrluplxy5cf6wfrl",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/cacwrv3nqa21fhovfkmvxgc1li197gwc",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Active hyperemia",
+     "back": "Arteriolar dilation increases blood inflow; tissue is bright red and warm, e.g., inflammation, exercise."
+    },
+    {
+     "front": "Passive congestion",
+     "back": "Impaired venous outflow; tissue is dark red-blue and swollen."
+    },
+    {
+     "front": "Acute vs. chronic passive congestion",
+     "back": "Acute: dark, swollen, wet. Chronic: adds hemosiderin-laden macrophages and fibrosis, e.g., 'nutmeg' liver."
+    },
+    {
+     "front": "Nutmeg liver",
+     "back": "Chronic passive congestion: dark congested centrilobular areas alternating with pale surviving tissue."
+    },
+    {
+     "front": "Heart failure cells",
+     "back": "Hemosiderin-laden alveolar macrophages in chronic pulmonary congestion from left heart failure."
+    },
+    {
+     "front": "Shock",
+     "back": "Circulatory failure with inadequate perfusion of tissues, leading to hypoxia and cell injury."
+    },
+    {
+     "front": "Three main types of shock",
+     "back": "Cardiogenic, hypovolemic and blood maldistribution (distributive)."
+    },
+    {
+     "front": "Cardiogenic shock",
+     "back": "Failure of the heart to pump, e.g., myocardial disease or arrhythmia."
+    },
+    {
+     "front": "Hypovolemic shock",
+     "back": "Reduced circulating blood volume, e.g., hemorrhage, severe diarrhea or burns."
+    },
+    {
+     "front": "Blood maldistribution shock",
+     "back": "Widespread vasodilation pools blood; includes septic, anaphylactic and neurogenic shock."
+    },
+    {
+     "front": "Septic shock",
+     "back": "Maldistribution shock driven by bacterial products (e.g., endotoxin/LPS) and cytokines."
+    },
+    {
+     "front": "Stages of shock",
+     "back": "Nonprogressive (compensated), progressive (hypoxia, acidosis) and irreversible (organ failure)."
+    },
+    {
+     "front": "Shock and DIC",
+     "back": "Endothelial injury and tissue factor release in shock can trigger DIC, which worsens perfusion."
+    },
+    {
+     "front": "Shock organs",
+     "back": "Organs commonly damaged in shock, e.g., lungs, kidneys, gut and liver; vary by species."
+    },
+    {
+     "front": "Compensation in early shock",
+     "back": "Sympathetic activation and the renin–angiotensin system raise heart rate and vasoconstriction."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Bright red, warm tissue from arteriolar dilation is…",
+     "options": [
+      "Active hyperemia",
+      "Passive congestion",
+      "Infarction",
+      "Hemorrhage"
+     ],
+     "answer": 0,
+     "why": "Active hyperemia is increased arterial inflow."
+    },
+    {
+     "q": "A 'nutmeg' liver indicates…",
+     "options": [
+      "Chronic passive congestion",
+      "Hepatic lipidosis",
+      "Acute hepatitis",
+      "Amyloidosis"
+     ],
+     "answer": 0,
+     "why": "Congested centrilobular areas alternate with pale surviving tissue."
+    },
+    {
+     "q": "Shock after severe hemorrhage is…",
+     "options": [
+      "Cardiogenic",
+      "Septic",
+      "Hypovolemic",
+      "Neurogenic"
+     ],
+     "answer": 2,
+     "why": "Loss of blood volume reduces perfusion."
+    },
+    {
+     "q": "Anaphylactic shock is a type of…",
+     "options": [
+      "Obstructive edema",
+      "Hypovolemic shock",
+      "Blood maldistribution shock",
+      "Cardiogenic shock"
+     ],
+     "answer": 2,
+     "why": "Widespread vasodilation pools blood."
+    },
+    {
+     "q": "Hemosiderin-laden alveolar macrophages suggest…",
+     "options": [
+      "Chronic pulmonary congestion from left heart failure",
+      "Postmortem change",
+      "Acute pneumonia",
+      "Anthracosis"
+     ],
+     "answer": 0,
+     "why": "These are 'heart failure cells'."
+    },
+    {
+     "q": "Shock can lead to DIC because…",
+     "options": [
+      "Endothelial injury and tissue factor release activate coagulation",
+      "Albumin rises",
+      "Vessels constrict permanently",
+      "Platelets stop forming"
+     ],
+     "answer": 0,
+     "why": "Damaged endothelium and tissue factor trigger widespread clotting."
+    },
+    {
+     "q": "In which stage of shock is organ damage no longer reversible?",
+     "options": [
+      "Compensated stage",
+      "Nonprogressive stage",
+      "Irreversible stage",
+      "Prodromal stage"
+     ],
+     "answer": 2,
+     "why": "Severe cell injury and organ failure persist despite treatment."
+    },
+    {
+     "q": "Endotoxin from gram-negative bacteria is a key trigger of…",
+     "options": [
+      "Septic shock",
+      "Cardiogenic shock",
+      "Hypovolemic shock",
+      "Lymphedema"
+     ],
+     "answer": 0,
+     "why": "LPS triggers cytokines and vasodilation."
+    }
+   ]
   },
   {
    "id": 12,
@@ -377,10 +2027,160 @@
    ],
    "slides": "https://iastate.box.com/s/pjebibpykzoqpaic9dr55u2q3nozo4eu",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/1cb1266tejy542ojsdvki9w7gtwofis9",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Inflammation",
+     "back": "A protective response of vascularized tissue to injury that delivers fluid, proteins and leukocytes to remove the cause and start repair."
+    },
+    {
+     "front": "Cardinal signs of inflammation",
+     "back": "Heat (calor), redness (rubor), swelling (tumor), pain (dolor) and loss of function (functio laesa)."
+    },
+    {
+     "front": "Transudate",
+     "back": "Low-protein, low-cell fluid from pressure imbalance; clear and watery."
+    },
+    {
+     "front": "Exudate",
+     "back": "Protein- and cell-rich fluid from increased vascular permeability in inflammation."
+    },
+    {
+     "front": "Morphologic diagnosis components (DDDEMT)",
+     "back": "Distribution, duration, degree (severity), exudate, modifier and tissue (organ name + -itis)."
+    },
+    {
+     "front": "Serous exudate",
+     "back": "Thin, clear to slightly cloudy watery fluid; mild acute inflammation."
+    },
+    {
+     "front": "Fibrinous exudate",
+     "back": "Yellow-tan strands or sheets of fibrin on surfaces; can be peeled off."
+    },
+    {
+     "front": "Catarrhal (mucous) exudate",
+     "back": "Mucus-rich exudate on mucous membranes."
+    },
+    {
+     "front": "Suppurative (purulent) exudate",
+     "back": "Pus: neutrophils and debris."
+    },
+    {
+     "front": "Lymphocytic inflammation",
+     "back": "Dominated by lymphocytes and plasma cells; often viral or immune-mediated."
+    },
+    {
+     "front": "Granulomatous inflammation",
+     "back": "Dominated by macrophages (epithelioid cells, giant cells); persistent agents such as mycobacteria, fungi, foreign bodies."
+    },
+    {
+     "front": "Pyogranulomatous inflammation",
+     "back": "Mix of neutrophils and macrophages."
+    },
+    {
+     "front": "Fibrosis",
+     "back": "Deposition of collagen by fibroblasts; the end stage of chronic inflammation and repair."
+    },
+    {
+     "front": "Duration terms",
+     "back": "Peracute, acute, subacute, chronic, chronic-active."
+    },
+    {
+     "front": "Fibrinous vs. fibrous",
+     "back": "Fibrinous = fibrin, acute, peels off. Fibrous = collagen, chronic, tough and attached."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which is a cardinal sign of inflammation?",
+     "options": [
+      "Atrophy",
+      "Pallor",
+      "Rubor (redness)",
+      "Hypothermia"
+     ],
+     "answer": 2,
+     "why": "The signs are heat, redness, swelling, pain and loss of function."
+    },
+    {
+     "q": "An exudate differs from a transudate by having…",
+     "options": [
+      "No cells at all",
+      "Less protein",
+      "More protein and cells",
+      "A lower specific gravity always"
+     ],
+     "answer": 2,
+     "why": "Exudates form from leaky vessels in inflammation."
+    },
+    {
+     "q": "Yellow strands on the pericardium that peel away easily are…",
+     "options": [
+      "Suppurative exudate",
+      "Fibrous adhesions",
+      "Mucus",
+      "Fibrinous exudate"
+     ],
+     "answer": 3,
+     "why": "Fibrin is acute and can be peeled off; fibrous tissue cannot."
+    },
+    {
+     "q": "Pus is the hallmark of…",
+     "options": [
+      "Granulomatous inflammation",
+      "Suppurative inflammation",
+      "Serous inflammation",
+      "Lymphocytic inflammation"
+     ],
+     "answer": 1,
+     "why": "Pus is neutrophils and debris."
+    },
+    {
+     "q": "Inflammation dominated by epithelioid macrophages and giant cells is…",
+     "options": [
+      "Catarrhal",
+      "Suppurative",
+      "Serous",
+      "Granulomatous"
+     ],
+     "answer": 3,
+     "why": "Macrophages dominate granulomatous inflammation."
+    },
+    {
+     "q": "In DDDEMT, the 'E' stands for…",
+     "options": [
+      "Eosinophils",
+      "Etiology",
+      "Exudate",
+      "Edema"
+     ],
+     "answer": 2,
+     "why": "Distribution, duration, degree, exudate, modifier, tissue."
+    },
+    {
+     "q": "Which exudate is mucus-rich on mucous membranes?",
+     "options": [
+      "Catarrhal",
+      "Fibrinous",
+      "Hemorrhagic",
+      "Suppurative"
+     ],
+     "answer": 0,
+     "why": "Catarrhal exudate is mucoid."
+    },
+    {
+     "q": "Fibrosis is best described as…",
+     "options": [
+      "Edema fluid",
+      "Collagen deposited by fibroblasts in chronic disease",
+      "Fibrin on a serosa",
+      "Neutrophils in tissue"
+     ],
+     "answer": 1,
+     "why": "Fibrosis is chronic and permanent."
+    }
+   ]
   },
   {
    "id": 13,
@@ -398,10 +2198,160 @@
    ],
    "slides": "https://iastate.box.com/s/wuonw4ibalf213imieu45m7lu11f8ijb",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/bd3yrjmrfobwui1zx61dyx4plagwek91",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Three phases of acute inflammation",
+     "back": "Fluid phase, cellular phase and resolution/repair."
+    },
+    {
+     "front": "Fluid phase",
+     "back": "Active hyperemia and increased vascular permeability deliver plasma proteins and fluid to the site."
+    },
+    {
+     "front": "Increased vascular permeability",
+     "back": "Endothelial contraction (histamine) and endothelial injury let protein-rich fluid leak out."
+    },
+    {
+     "front": "Leukocyte adhesion cascade",
+     "back": "Margination, rolling (selectins), firm adhesion (integrins), transmigration (diapedesis) and chemotaxis."
+    },
+    {
+     "front": "Selectins",
+     "back": "Adhesion molecules that mediate leukocyte rolling on endothelium."
+    },
+    {
+     "front": "Integrins",
+     "back": "Leukocyte adhesion molecules that mediate firm adhesion to endothelial ICAMs."
+    },
+    {
+     "front": "Leukocyte adhesion deficiency",
+     "back": "Genetic defect in integrin CD18 (e.g., in Holstein cattle, Irish setters) that blocks neutrophil emigration."
+    },
+    {
+     "front": "Role of neutrophils",
+     "back": "First responders that phagocytose and kill microbes, then die and form pus."
+    },
+    {
+     "front": "Complement",
+     "back": "Plasma proteins that opsonize (C3b), attract leukocytes (C5a) and lyse cells (membrane attack complex)."
+    },
+    {
+     "front": "Arachidonic acid metabolites",
+     "back": "Prostaglandins and thromboxane (cyclooxygenase) and leukotrienes (lipoxygenase)."
+    },
+    {
+     "front": "Prostaglandins",
+     "back": "Cause vasodilation, pain and fever."
+    },
+    {
+     "front": "Leukotrienes",
+     "back": "Increase vascular permeability and attract neutrophils (LTB4)."
+    },
+    {
+     "front": "Cytokines in inflammation",
+     "back": "IL-1 and TNF-α activate endothelium and cause fever and acute phase responses."
+    },
+    {
+     "front": "Chemokines",
+     "back": "Small proteins that attract specific leukocytes, e.g., IL-8 for neutrophils."
+    },
+    {
+     "front": "How NSAIDs and steroids work",
+     "back": "NSAIDs block cyclooxygenase (prostaglandins); glucocorticoids block phospholipase A2 and many inflammatory genes."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Leukocyte rolling on endothelium is mediated by…",
+     "options": [
+      "Selectins",
+      "Immunoglobulins",
+      "Integrins",
+      "Collagen"
+     ],
+     "answer": 0,
+     "why": "Selectins mediate rolling; integrins mediate firm adhesion."
+    },
+    {
+     "q": "NSAIDs reduce inflammation mainly by inhibiting…",
+     "options": [
+      "Complement C3",
+      "Lipoxygenase",
+      "Phospholipase A2",
+      "Cyclooxygenase"
+     ],
+     "answer": 3,
+     "why": "Blocking COX reduces prostaglandins."
+    },
+    {
+     "q": "Glucocorticoids block arachidonic acid release by inhibiting…",
+     "options": [
+      "Cyclooxygenase only",
+      "Plasmin",
+      "Phospholipase A2",
+      "Selectins"
+     ],
+     "answer": 2,
+     "why": "They also suppress many inflammatory genes."
+    },
+    {
+     "q": "Which complement fragment is a strong neutrophil chemoattractant?",
+     "options": [
+      "C9",
+      "C5a",
+      "C1q",
+      "C3b"
+     ],
+     "answer": 1,
+     "why": "C3b opsonizes; C5a attracts leukocytes."
+    },
+    {
+     "q": "Holstein calves with recurrent infections and no neutrophils in tissue may have a defect in…",
+     "options": [
+      "Histamine",
+      "Integrin CD18",
+      "Selectin E",
+      "Complement C3"
+     ],
+     "answer": 1,
+     "why": "Leukocyte adhesion deficiency blocks firm adhesion."
+    },
+    {
+     "q": "The fluid phase of acute inflammation includes…",
+     "options": [
+      "Granuloma formation",
+      "Fibrosis and scar",
+      "Epithelial regeneration",
+      "Active hyperemia and increased vascular permeability"
+     ],
+     "answer": 3,
+     "why": "Vessels dilate and leak in the fluid phase."
+    },
+    {
+     "q": "Which mediator causes fever and pain?",
+     "options": [
+      "Selectins",
+      "Prostaglandins",
+      "Leukotriene B4",
+      "Integrins"
+     ],
+     "answer": 1,
+     "why": "Prostaglandins cause vasodilation, pain and fever."
+    },
+    {
+     "q": "IL-8 is an example of a…",
+     "options": [
+      "Growth factor for fibroblasts",
+      "Chemokine that attracts neutrophils",
+      "Complement protein",
+      "Anticoagulant"
+     ],
+     "answer": 1,
+     "why": "Chemokines direct leukocyte migration."
+    }
+   ]
   },
   {
    "id": 14,
@@ -419,10 +2369,160 @@
    ],
    "slides": "https://iastate.box.com/s/ui7l3cg0edbvsqxt0rgagt5wj49lhb6y",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/3h18381aqa9zs5kqvmvrx0vs7wynte0m",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "-itis",
+     "back": "Suffix meaning inflammation, e.g., hepatitis."
+    },
+    {
+     "front": "-osis",
+     "back": "Suffix meaning a condition or process, often degenerative or non-inflammatory, e.g., nephrosis."
+    },
+    {
+     "front": "-opathy",
+     "back": "Suffix meaning disease, non-specific, e.g., cardiomyopathy."
+    },
+    {
+     "front": "Inflammation of the lung",
+     "back": "Pneumonia."
+    },
+    {
+     "front": "Inflammation of the kidney",
+     "back": "Nephritis."
+    },
+    {
+     "front": "Inflammation of the mammary gland",
+     "back": "Mastitis."
+    },
+    {
+     "front": "Neutrophil granules and killing",
+     "back": "Lysosomal enzymes and reactive oxygen species (respiratory burst) kill phagocytosed microbes."
+    },
+    {
+     "front": "PAMPs",
+     "back": "Pathogen-associated molecular patterns (e.g., LPS) recognized by pattern recognition receptors such as Toll-like receptors."
+    },
+    {
+     "front": "Acute phase proteins",
+     "back": "Liver proteins whose plasma levels rise in inflammation, e.g., serum amyloid A, haptoglobin, fibrinogen, C-reactive protein."
+    },
+    {
+     "front": "Interferons",
+     "back": "Cytokines that inhibit viral replication and activate immune cells."
+    },
+    {
+     "front": "Outcomes of acute inflammation",
+     "back": "Resolution, abscess formation, healing by fibrosis or progression to chronic inflammation."
+    },
+    {
+     "front": "Conditions for resolution",
+     "back": "The cause is removed, little tissue is destroyed and the tissue can regenerate."
+    },
+    {
+     "front": "Abscess",
+     "back": "A localized collection of pus walled off by a fibrous capsule."
+    },
+    {
+     "front": "Why acute inflammation becomes chronic",
+     "back": "The cause persists (resistant agents, foreign material) or there is repeated injury."
+    },
+    {
+     "front": "Systemic effects of inflammation",
+     "back": "Fever, leukocytosis, acute phase response and, if severe, shock."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which suffix means inflammation?",
+     "options": [
+      "-opathy",
+      "-osis",
+      "-plasia",
+      "-itis"
+     ],
+     "answer": 3,
+     "why": "-osis is a non-inflammatory condition; -opathy is non-specific disease."
+    },
+    {
+     "q": "Inflammation of the mammary gland is…",
+     "options": [
+      "Mastitis",
+      "Metritis",
+      "Mastocytosis",
+      "Myositis"
+     ],
+     "answer": 0,
+     "why": "Mastitis is mammary inflammation; metritis is uterine."
+    },
+    {
+     "q": "Toll-like receptors recognize…",
+     "options": [
+      "Complement C3b",
+      "Antibodies",
+      "PAMPs such as LPS",
+      "Collagen"
+     ],
+     "answer": 2,
+     "why": "Pattern recognition receptors detect conserved microbial molecules."
+    },
+    {
+     "q": "Which is an acute phase protein?",
+     "options": [
+      "Insulin",
+      "Hemoglobin",
+      "Serum amyloid A",
+      "Albumin"
+     ],
+     "answer": 2,
+     "why": "Serum amyloid A rises in inflammation (and feeds AA amyloid)."
+    },
+    {
+     "q": "Resolution of acute inflammation is most likely when…",
+     "options": [
+      "The cause is removed and little tissue is destroyed",
+      "There is repeated injury",
+      "The agent persists",
+      "The tissue cannot regenerate"
+     ],
+     "answer": 0,
+     "why": "Removal of the cause and limited damage allow full restoration."
+    },
+    {
+     "q": "A localized pus collection walled off by fibrous tissue is…",
+     "options": [
+      "An abscess",
+      "A granuloma",
+      "A seroma",
+      "A hematoma"
+     ],
+     "answer": 0,
+     "why": "Abscesses are walled-off pus."
+    },
+    {
+     "q": "Neutrophils kill microbes using…",
+     "options": [
+      "Histamine release only",
+      "Reactive oxygen species and lysosomal enzymes",
+      "Collagen",
+      "Antibody production"
+     ],
+     "answer": 1,
+     "why": "The respiratory burst and granule enzymes kill ingested organisms."
+    },
+    {
+     "q": "Interferons mainly…",
+     "options": [
+      "Build scar tissue",
+      "Cause vasoconstriction",
+      "Form fibrin",
+      "Inhibit viral replication"
+     ],
+     "answer": 3,
+     "why": "Interferons are antiviral cytokines."
+    }
+   ]
   },
   {
    "id": 15,
@@ -440,10 +2540,160 @@
    ],
    "slides": "https://iastate.box.com/s/7j6uyy5v3zha7ivbfuvm6cr62l2rets3",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/t72q5ukq59ojqad7qvjhumymwc8gr0ek",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Chronic inflammation",
+     "back": "Inflammation of prolonged duration with lymphocytes, plasma cells and macrophages, tissue destruction and attempts at repair."
+    },
+    {
+     "front": "Causes of chronic inflammation",
+     "back": "Persistent infections, prolonged exposure to irritants or foreign material and immune-mediated disease."
+    },
+    {
+     "front": "Causes of granulomatous inflammation",
+     "back": "Mycobacteria, fungi, some parasites and foreign bodies."
+    },
+    {
+     "front": "Macrophage functions",
+     "back": "Phagocytosis, antigen presentation, cytokine production, tissue remodeling and repair."
+    },
+    {
+     "front": "Epithelioid macrophage",
+     "back": "Activated macrophage with abundant pink cytoplasm resembling epithelium; key cell of granulomas."
+    },
+    {
+     "front": "Multinucleate giant cells",
+     "back": "Fused macrophages, e.g., Langhans-type (peripheral nuclei) and foreign-body type (scattered nuclei)."
+    },
+    {
+     "front": "Granuloma",
+     "back": "A nodular collection of epithelioid macrophages, often with giant cells, lymphocytes and a fibrous rim."
+    },
+    {
+     "front": "Nodular (tuberculoid) granulomatous inflammation",
+     "back": "Discrete granulomas, often with central caseous necrosis; organisms are few."
+    },
+    {
+     "front": "Diffuse (lepromatous) granulomatous inflammation",
+     "back": "Sheets of macrophages without discrete granulomas; organisms often numerous, e.g., Johne's disease."
+    },
+    {
+     "front": "Pyogranulomatous inflammation",
+     "back": "Neutrophils mixed with macrophages; e.g., FIP, some fungi and bacteria."
+    },
+    {
+     "front": "Chronic-active inflammation",
+     "back": "Ongoing acute inflammation (neutrophils) superimposed on chronic changes (fibrosis, mononuclear cells)."
+    },
+    {
+     "front": "Fibrinous vs. fibrous adhesion",
+     "back": "Fibrinous: fresh, yellow, peels off. Fibrous: mature collagen, tough and permanent."
+    },
+    {
+     "front": "Lymphoplasmacytic inflammation",
+     "back": "Infiltrate of lymphocytes and plasma cells; common in chronic and immune-mediated disease."
+    },
+    {
+     "front": "Fibrosing inflammation",
+     "back": "Chronic inflammation dominated by collagen deposition and loss of normal tissue."
+    },
+    {
+     "front": "Th1 activation of macrophages",
+     "back": "IFN-γ from Th1 cells activates macrophages to kill intracellular organisms and form granulomas."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The key cell of granulomatous inflammation is the…",
+     "options": [
+      "Epithelioid macrophage",
+      "Eosinophil",
+      "Neutrophil",
+      "Mast cell"
+     ],
+     "answer": 0,
+     "why": "Activated macrophages dominate granulomas."
+    },
+    {
+     "q": "Johne's disease in cattle produces which pattern?",
+     "options": [
+      "Fibrinous enteritis only",
+      "Diffuse (lepromatous) granulomatous enteritis",
+      "Suppurative enteritis",
+      "Nodular granulomas with caseation"
+     ],
+     "answer": 1,
+     "why": "Sheets of macrophages with many organisms."
+    },
+    {
+     "q": "Which is a common cause of granulomatous inflammation?",
+     "options": [
+      "Mycobacteria",
+      "Vitamin K deficiency",
+      "Streptococcus pyogenic abscess only",
+      "Histamine"
+     ],
+     "answer": 0,
+     "why": "Persistent agents such as mycobacteria and fungi provoke granulomas."
+    },
+    {
+     "q": "Multinucleate giant cells form by…",
+     "options": [
+      "Endothelial budding",
+      "Fusion of lymphocytes",
+      "Fusion of macrophages",
+      "Division of neutrophils"
+     ],
+     "answer": 2,
+     "why": "Macrophages fuse to form giant cells."
+    },
+    {
+     "q": "Pyogranulomatous inflammation contains…",
+     "options": [
+      "Only fibroblasts",
+      "Only eosinophils",
+      "Only lymphocytes",
+      "Neutrophils and macrophages"
+     ],
+     "answer": 3,
+     "why": "Pyo- refers to neutrophils, granulomatous to macrophages."
+    },
+    {
+     "q": "Chronic-active inflammation means…",
+     "options": [
+      "Inflammation that has resolved",
+      "Only acute edema",
+      "Only fibrin",
+      "Ongoing neutrophilic inflammation on top of chronic changes"
+     ],
+     "answer": 3,
+     "why": "It combines acute and chronic features."
+    },
+    {
+     "q": "A tough, white, attached band between pleural surfaces is…",
+     "options": [
+      "A fibrous adhesion",
+      "Edema",
+      "A fibrinous adhesion",
+      "Pus"
+     ],
+     "answer": 0,
+     "why": "Fibrous adhesions are mature collagen."
+    },
+    {
+     "q": "Macrophages are activated to form granulomas mainly by…",
+     "options": [
+      "Complement C3b",
+      "Histamine",
+      "IgE",
+      "IFN-γ from Th1 lymphocytes"
+     ],
+     "answer": 3,
+     "why": "Th1 cytokines drive classical macrophage activation."
+    }
+   ]
   },
   {
    "id": 16,
@@ -462,10 +2712,160 @@
    ],
    "slides": "https://iastate.box.com/s/nplvi2l2b43l16k8n524qovm8he6flva",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/enxxu0p0th7ob53pzxprjsk7lckrnz2d",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Four phases of wound healing",
+     "back": "Hemostasis, inflammation, proliferation and remodeling (maturation)."
+    },
+    {
+     "front": "Regeneration",
+     "back": "Replacement of damaged tissue with the same type of cells, restoring normal structure and function."
+    },
+    {
+     "front": "Repair by scar",
+     "back": "Replacement of damaged tissue with fibrous connective tissue when regeneration is not possible."
+    },
+    {
+     "front": "Epithelialization",
+     "back": "Epithelial cells at the wound edge migrate and proliferate to cover the defect."
+    },
+    {
+     "front": "Fibroplasia",
+     "back": "Proliferation of fibroblasts and deposition of collagen."
+    },
+    {
+     "front": "Angiogenesis",
+     "back": "Formation of new capillaries from existing vessels."
+    },
+    {
+     "front": "PDGF",
+     "back": "Platelet-derived growth factor; attracts and stimulates fibroblasts and smooth muscle."
+    },
+    {
+     "front": "FGF-2",
+     "back": "Fibroblast growth factor 2; stimulates angiogenesis and fibroblast proliferation."
+    },
+    {
+     "front": "TGF-β",
+     "back": "Transforming growth factor beta; stimulates collagen synthesis and fibrosis."
+    },
+    {
+     "front": "Granulation tissue",
+     "back": "New repair tissue of capillaries, fibroblasts and inflammatory cells; red, granular and bleeds easily."
+    },
+    {
+     "front": "Exuberant granulation tissue ('proud flesh')",
+     "back": "Excessive granulation tissue that protrudes above the wound, common in horses' lower limbs."
+    },
+    {
+     "front": "First intention healing",
+     "back": "Healing of a clean wound with closely apposed edges, e.g., a sutured incision; minimal granulation tissue."
+    },
+    {
+     "front": "Second intention healing",
+     "back": "Healing of a wound with separated edges; more granulation tissue, wound contraction and scar."
+    },
+    {
+     "front": "Factors that impair healing",
+     "back": "Infection, poor blood supply, foreign material, movement, malnutrition and glucocorticoids."
+    },
+    {
+     "front": "Granulation tissue vs. granuloma",
+     "back": "Granulation tissue is repair tissue (capillaries, fibroblasts); a granuloma is a nodular macrophage-dominated inflammatory lesion."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which growth factor most strongly drives collagen synthesis and fibrosis?",
+     "options": [
+      "Histamine",
+      "TGF-β",
+      "Erythropoietin",
+      "Interferon-α"
+     ],
+     "answer": 1,
+     "why": "TGF-β promotes collagen deposition."
+    },
+    {
+     "q": "Red, granular, easily bleeding tissue filling a wound bed is…",
+     "options": [
+      "Granulation tissue",
+      "Scar",
+      "Fibrin",
+      "A granuloma"
+     ],
+     "answer": 0,
+     "why": "It is made of capillaries and fibroblasts."
+    },
+    {
+     "q": "'Proud flesh' is most common in…",
+     "options": [
+      "Horses' lower limbs",
+      "Cat ears",
+      "Cattle lungs",
+      "Dog liver"
+     ],
+     "answer": 0,
+     "why": "Exuberant granulation tissue is common in equine distal limbs."
+    },
+    {
+     "q": "A clean surgical incision closed with sutures heals by…",
+     "options": [
+      "First intention",
+      "Second intention",
+      "Third intention only",
+      "Regeneration of dermis"
+     ],
+     "answer": 0,
+     "why": "Apposed edges heal with little granulation tissue."
+    },
+    {
+     "q": "Which is NOT one of the four phases of wound healing?",
+     "options": [
+      "Proliferation",
+      "Atrophy",
+      "Remodeling",
+      "Hemostasis"
+     ],
+     "answer": 1,
+     "why": "The phases are hemostasis, inflammation, proliferation and remodeling."
+    },
+    {
+     "q": "Which impairs wound healing?",
+     "options": [
+      "Wound immobilization",
+      "Glucocorticoids",
+      "Good blood supply",
+      "Adequate protein"
+     ],
+     "answer": 1,
+     "why": "Steroids suppress inflammation and fibroblast activity."
+    },
+    {
+     "q": "Formation of new capillaries in a wound is…",
+     "options": [
+      "Epithelialization",
+      "Fibroplasia",
+      "Metaplasia",
+      "Angiogenesis"
+     ],
+     "answer": 3,
+     "why": "New vessels sprout from existing ones."
+    },
+    {
+     "q": "Regeneration differs from repair because it…",
+     "options": [
+      "Only happens in neurons",
+      "Requires a granuloma",
+      "Always forms a scar",
+      "Restores the original tissue type"
+     ],
+     "answer": 3,
+     "why": "Repair replaces tissue with fibrous scar."
+    }
+   ]
   },
   {
    "id": 17,
@@ -484,10 +2884,160 @@
    ],
    "slides": "https://iastate.box.com/s/9cfy8ao5s9lyqpx803gsf0yerl626ig5",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/p0mi8afy0vugf61s5bjjfzfolexo76gg",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Neoplasia",
+     "back": "'New growth': cells with irreversible genetic changes that proliferate without normal control and persist after the stimulus is removed."
+    },
+    {
+     "front": "Neoplasm vs. tumor",
+     "back": "A neoplasm is an abnormal new growth; 'tumor' literally means swelling but is used for neoplasms."
+    },
+    {
+     "front": "Benign tumor",
+     "back": "Well differentiated, slow-growing, expansile, often encapsulated; does not metastasize."
+    },
+    {
+     "front": "Malignant tumor (cancer)",
+     "back": "Invades surrounding tissue and can metastasize."
+    },
+    {
+     "front": "Carcinoma",
+     "back": "Malignant tumor of epithelial origin, e.g., squamous cell carcinoma."
+    },
+    {
+     "front": "Sarcoma",
+     "back": "Malignant tumor of mesenchymal origin, e.g., osteosarcoma, fibrosarcoma."
+    },
+    {
+     "front": "Benign naming",
+     "back": "Usually the cell of origin + -oma, e.g., lipoma, adenoma, papilloma."
+    },
+    {
+     "front": "Adenoma vs. adenocarcinoma",
+     "back": "Benign vs. malignant tumor of glandular epithelium."
+    },
+    {
+     "front": "Round cell tumors",
+     "back": "Discrete cells in sheets: lymphoma, mast cell tumor, histiocytoma, plasmacytoma, transmissible venereal tumor."
+    },
+    {
+     "front": "Metastasis",
+     "back": "Spread of tumor cells to distant sites where they form new tumors; defines malignancy."
+    },
+    {
+     "front": "Preneoplastic change",
+     "back": "Hyperplasia or dysplasia that may precede neoplasia."
+    },
+    {
+     "front": "Carcinoma in situ",
+     "back": "A preinvasive epithelial neoplasm that has not yet breached the basement membrane."
+    },
+    {
+     "front": "Misleading names",
+     "back": "Some malignant tumors end in -oma, e.g., lymphoma and melanoma."
+    },
+    {
+     "front": "How behavior is assessed",
+     "back": "Differentiation, growth rate (mitoses), invasion, encapsulation and evidence of metastasis."
+    },
+    {
+     "front": "Gross appearance of tumors",
+     "back": "Shaped by location, tissue of origin, blood supply (hemorrhage, necrosis), color (melanin, fat) and consistency (stroma)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A malignant tumor of bone-forming mesenchymal cells is…",
+     "options": [
+      "Osteosarcoma",
+      "Osteocarcinoma",
+      "Chondroma",
+      "Osteoma"
+     ],
+     "answer": 0,
+     "why": "Malignant mesenchymal tumors are sarcomas."
+    },
+    {
+     "q": "A benign tumor of glandular epithelium is…",
+     "options": [
+      "Fibroma",
+      "Papilloma",
+      "Adenocarcinoma",
+      "Adenoma"
+     ],
+     "answer": 3,
+     "why": "Benign glandular tumors are adenomas."
+    },
+    {
+     "q": "Which feature defines malignancy?",
+     "options": [
+      "Large size",
+      "Metastasis",
+      "Ulceration",
+      "Encapsulation"
+     ],
+     "answer": 1,
+     "why": "Only malignant tumors metastasize."
+    },
+    {
+     "q": "Which is a round cell tumor?",
+     "options": [
+      "Squamous cell carcinoma",
+      "Adenoma",
+      "Mast cell tumor",
+      "Fibrosarcoma"
+     ],
+     "answer": 2,
+     "why": "Round cell tumors include lymphoma, mast cell tumor, histiocytoma, plasmacytoma and TVT."
+    },
+    {
+     "q": "Lymphoma is…",
+     "options": [
+      "A hyperplasia",
+      "Malignant despite ending in -oma",
+      "A carcinoma",
+      "Always benign"
+     ],
+     "answer": 1,
+     "why": "Lymphoma and melanoma are exceptions to the -oma rule."
+    },
+    {
+     "q": "An epithelial neoplasm that has not breached the basement membrane is…",
+     "options": [
+      "Carcinoma in situ",
+      "Metastatic carcinoma",
+      "Papilloma",
+      "Sarcoma"
+     ],
+     "answer": 0,
+     "why": "In situ means preinvasive."
+    },
+    {
+     "q": "Benign tumors typically…",
+     "options": [
+      "Are poorly differentiated",
+      "Invade vessels",
+      "Grow slowly by expansion and are often encapsulated",
+      "Metastasize to lungs"
+     ],
+     "answer": 2,
+     "why": "Benign tumors are well differentiated and expansile."
+    },
+    {
+     "q": "A tumor is dark black on cut surface. The pigment most likely is…",
+     "options": [
+      "Melanin",
+      "Hemosiderin only",
+      "Bile",
+      "Lipofuscin"
+     ],
+     "answer": 0,
+     "why": "Melanocytic tumors are often pigmented."
+    }
+   ]
   },
   {
    "id": 18,
@@ -506,10 +3056,160 @@
    ],
    "slides": "https://iastate.box.com/s/zi55p4o637fs4ibmvbseo09uthmj9zd4",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/5nlspbypo574e44mlu8rvk2avxyh74o2",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "CHHANGS",
+     "back": "Differentials for a mass: Cyst, Hematoma, Hyperplasia, Abscess, Neoplasia, Granuloma, Seroma."
+    },
+    {
+     "front": "Differentiation",
+     "back": "How closely tumor cells resemble their normal counterparts."
+    },
+    {
+     "front": "Anaplasia",
+     "back": "Lack of differentiation; a hallmark of malignancy."
+    },
+    {
+     "front": "Pleomorphism",
+     "back": "Variation in size and shape of cells and nuclei."
+    },
+    {
+     "front": "Expansile vs. infiltrative growth",
+     "back": "Benign tumors push tissue aside (expansile); malignant tumors invade between normal structures (infiltrative)."
+    },
+    {
+     "front": "Mitotic figures in tumors",
+     "back": "Many or abnormal (atypical) mitoses suggest rapid, malignant growth."
+    },
+    {
+     "front": "Why tumor cells are 'immortal'",
+     "back": "They maintain telomeres (e.g., telomerase) and escape senescence."
+    },
+    {
+     "front": "Cell cycle checkpoints",
+     "back": "Control points (G1/S, G2/M) that stop division when DNA is damaged; tumors evade them."
+    },
+    {
+     "front": "p53",
+     "back": "'Guardian of the genome': halts the cell cycle or triggers apoptosis after DNA damage; often mutated in tumors."
+    },
+    {
+     "front": "Evading apoptosis",
+     "back": "Tumor cells overexpress anti-apoptotic proteins (e.g., BCL-2) or lose p53, so damaged cells survive."
+    },
+    {
+     "front": "Tumor stroma",
+     "back": "Supporting tissue: extracellular matrix, blood vessels, fibroblasts and inflammatory cells."
+    },
+    {
+     "front": "Scirrhous (desmoplastic) response",
+     "back": "Abundant fibrous stroma induced by a tumor; makes it firm."
+    },
+    {
+     "front": "Tumor angiogenesis",
+     "back": "Growth of new vessels driven by factors such as VEGF; needed for tumors larger than a few mm."
+    },
+    {
+     "front": "Why tumor vessels leak",
+     "back": "They are disorganized and immature with gaps in endothelium, causing edema and hemorrhage."
+    },
+    {
+     "front": "Necrosis in tumors",
+     "back": "Rapidly growing tumors outgrow their blood supply, causing central necrosis."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "In CHHANGS, the 'G' stands for…",
+     "options": [
+      "Goiter",
+      "Granuloma",
+      "Gangrene",
+      "Gout"
+     ],
+     "answer": 1,
+     "why": "Cyst, Hematoma, Hyperplasia, Abscess, Neoplasia, Granuloma, Seroma."
+    },
+    {
+     "q": "Lack of differentiation in tumor cells is called…",
+     "options": [
+      "Hypertrophy",
+      "Anaplasia",
+      "Metaplasia",
+      "Hyperplasia"
+     ],
+     "answer": 1,
+     "why": "Anaplasia is a hallmark of malignancy."
+    },
+    {
+     "q": "Which protein halts the cell cycle or triggers apoptosis after DNA damage?",
+     "options": [
+      "p53",
+      "VEGF",
+      "Telomerase",
+      "PDGF"
+     ],
+     "answer": 0,
+     "why": "p53 is the guardian of the genome."
+    },
+    {
+     "q": "Tumor cells avoid senescence by keeping their telomeres long using…",
+     "options": [
+      "Telomerase",
+      "Plasmin",
+      "Caspase",
+      "Collagenase"
+     ],
+     "answer": 0,
+     "why": "Telomere maintenance allows unlimited division."
+    },
+    {
+     "q": "A firm, white tumor with abundant collagen has a…",
+     "options": [
+      "Scirrhous (desmoplastic) stroma",
+      "Cystic lining",
+      "Lipid-rich stroma",
+      "Hemorrhagic center"
+     ],
+     "answer": 0,
+     "why": "Fibrous stroma makes tumors firm."
+    },
+    {
+     "q": "Which factor drives tumor angiogenesis?",
+     "options": [
+      "Albumin",
+      "Histamine",
+      "p53",
+      "VEGF"
+     ],
+     "answer": 3,
+     "why": "VEGF stimulates new vessels."
+    },
+    {
+     "q": "Tumor vessels are leaky because they are…",
+     "options": [
+      "Absent",
+      "Unusually mature",
+      "Lined by smooth muscle",
+      "Disorganized and immature"
+     ],
+     "answer": 3,
+     "why": "Immature vessels leak, causing edema and hemorrhage."
+    },
+    {
+     "q": "Which growth pattern suggests a benign tumor?",
+     "options": [
+      "Expansile growth with a capsule",
+      "Infiltration between normal structures",
+      "Vascular invasion",
+      "Many atypical mitoses"
+     ],
+     "answer": 0,
+     "why": "Benign tumors push tissue aside."
+    }
+   ]
   },
   {
    "id": 19,
@@ -528,10 +3228,160 @@
    ],
    "slides": "https://iastate.box.com/s/y9jtm01rogxdddm085cygttffua2k0mm",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/vyia3iokwwdl7xsmj3w6zji1sd04p9g9",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Neoplastic transformation",
+     "back": "The stepwise, multistage process by which a normal cell becomes a tumor cell through accumulated genetic changes."
+    },
+    {
+     "front": "Latent period",
+     "back": "The often long time between exposure to a carcinogen and a clinically detectable tumor."
+    },
+    {
+     "front": "Why tumors seem to appear suddenly",
+     "back": "Many doublings happen before a tumor is large enough to see; the last few doublings add most of the mass."
+    },
+    {
+     "front": "Initiation",
+     "back": "A permanent, irreversible genetic change (mutation) in a cell caused by a carcinogen."
+    },
+    {
+     "front": "Promotion",
+     "back": "Stimulation of proliferation of initiated cells; reversible if the promoter is removed."
+    },
+    {
+     "front": "Progression",
+     "back": "Acquisition of further changes that make the tumor more aggressive, invasive and metastatic."
+    },
+    {
+     "front": "Clonal selection",
+     "back": "Subclones with advantages (faster growth, drug resistance, invasiveness) outgrow others."
+    },
+    {
+     "front": "Tumor heterogeneity",
+     "back": "A single tumor contains genetically and behaviorally different subpopulations."
+    },
+    {
+     "front": "Immunosurveillance",
+     "back": "The immune system recognizes and destroys emerging tumor cells."
+    },
+    {
+     "front": "Tumor antigens",
+     "back": "Molecules on tumor cells recognized by the immune system, e.g., mutated proteins or viral antigens."
+    },
+    {
+     "front": "Innate antitumor effectors",
+     "back": "NK cells and macrophages kill tumor cells without prior sensitization."
+    },
+    {
+     "front": "Adaptive antitumor effectors",
+     "back": "Cytotoxic CD8+ T lymphocytes recognize tumor antigens on MHC class I."
+    },
+    {
+     "front": "Tumor immune evasion",
+     "back": "Loss of MHC class I or antigens, immunosuppressive cytokines (e.g., TGF-β), checkpoint ligands (PD-L1) and regulatory T cells."
+    },
+    {
+     "front": "Reversible step in carcinogenesis",
+     "back": "Promotion; initiation is irreversible."
+    },
+    {
+     "front": "Stem cells and cancer",
+     "back": "Tumors may arise from or contain long-lived stem-like cells that sustain growth."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which step of carcinogenesis is irreversible?",
+     "options": [
+      "Removal of the promoter",
+      "Latency",
+      "Promotion",
+      "Initiation"
+     ],
+     "answer": 3,
+     "why": "Initiation is a permanent mutation; promotion is reversible."
+    },
+    {
+     "q": "Proliferation of initiated cells driven by a promoter is…",
+     "options": [
+      "Promotion",
+      "Initiation",
+      "Progression",
+      "Metastasis"
+     ],
+     "answer": 0,
+     "why": "Promoters stimulate initiated cells to divide."
+    },
+    {
+     "q": "Acquisition of more aggressive traits over time is…",
+     "options": [
+      "Promotion",
+      "Progression",
+      "Initiation",
+      "Regression"
+     ],
+     "answer": 1,
+     "why": "Progression produces invasive, metastatic subclones."
+    },
+    {
+     "q": "Why do tumors often seem to appear suddenly?",
+     "options": [
+      "Many doublings occur before a tumor is detectable",
+      "They grow only in old age",
+      "They are always viral",
+      "They form in a single day"
+     ],
+     "answer": 0,
+     "why": "The final doublings add most of the visible mass."
+    },
+    {
+     "q": "Which cell kills tumor cells without prior sensitization?",
+     "options": [
+      "Eosinophil",
+      "Fibroblast",
+      "Natural killer (NK) cell",
+      "Plasma cell"
+     ],
+     "answer": 2,
+     "why": "NK cells are innate effectors."
+    },
+    {
+     "q": "Cytotoxic T cells recognize tumor antigens presented on…",
+     "options": [
+      "Immunoglobulin E",
+      "MHC class II",
+      "Complement C3",
+      "MHC class I"
+     ],
+     "answer": 3,
+     "why": "CD8+ T cells see antigen on MHC I."
+    },
+    {
+     "q": "Which helps tumors evade immunity?",
+     "options": [
+      "Recruitment of more NK cells",
+      "Loss of MHC class I expression",
+      "Higher interferon-γ",
+      "Increased antigen presentation"
+     ],
+     "answer": 1,
+     "why": "Without MHC I, CD8+ T cells cannot recognize tumor cells."
+    },
+    {
+     "q": "Different subpopulations within one tumor illustrate…",
+     "options": [
+      "Apoptosis",
+      "Tumor heterogeneity",
+      "Monoclonal stability",
+      "Hypertrophy"
+     ],
+     "answer": 1,
+     "why": "Clonal selection creates heterogeneous subclones."
+    }
+   ]
   },
   {
    "id": 20,
@@ -550,10 +3400,160 @@
    ],
    "slides": "https://iastate.box.com/s/3hozuwg6de3ri1fheuywnn2t9yws4qzf",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/t4vspt627866o52l9f5ay0vspe2spbde",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Why metastasis matters",
+     "back": "It is the main cause of death from cancer and limits surgical cure."
+    },
+    {
+     "front": "Steps of metastasis",
+     "back": "Detachment, invasion of matrix, intravasation, survival in circulation, extravasation and growth at a new site."
+    },
+    {
+     "front": "Lymphatic spread",
+     "back": "Common for carcinomas; tumor reaches regional lymph nodes first."
+    },
+    {
+     "front": "Hematogenous spread",
+     "back": "Common for sarcomas; tumor cells enter veins and often lodge in the lungs or liver."
+    },
+    {
+     "front": "Transcoelomic spread",
+     "back": "Seeding across body cavities, e.g., carcinomatosis of the peritoneum."
+    },
+    {
+     "front": "Transmissible spread",
+     "back": "Live tumor cells passed between animals, e.g., canine transmissible venereal tumor, Tasmanian devil facial tumor."
+    },
+    {
+     "front": "Direct effects of tumors",
+     "back": "Compression, tissue destruction, obstruction, hemorrhage, ulceration and infection."
+    },
+    {
+     "front": "Paraneoplastic syndrome",
+     "back": "Effects distant from the tumor caused by its secretions, e.g., hypercalcemia, hypoglycemia, cachexia."
+    },
+    {
+     "front": "Hypercalcemia of malignancy",
+     "back": "PTH-related peptide from tumors such as lymphoma or apocrine gland adenocarcinoma of the anal sac."
+    },
+    {
+     "front": "Germline vs. somatic mutation",
+     "back": "Germline mutations are inherited and in every cell; somatic mutations arise in one cell during life."
+    },
+    {
+     "front": "Two-hit model",
+     "back": "Both alleles of a tumor suppressor gene must be inactivated for loss of function."
+    },
+    {
+     "front": "Oncogene",
+     "back": "A mutated or overexpressed gene that promotes growth (gain of function), e.g., RAS, MYC."
+    },
+    {
+     "front": "Tumor suppressor gene",
+     "back": "A gene that restrains growth; loss of function promotes cancer, e.g., p53, RB."
+    },
+    {
+     "front": "Extrinsic carcinogens",
+     "back": "Chemicals, radiation (e.g., UV light) and oncogenic viruses."
+    },
+    {
+     "front": "Oncogenic virus examples",
+     "back": "Feline leukemia virus, bovine leukemia virus, papillomaviruses, Marek's disease virus."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Carcinomas usually spread first by…",
+     "options": [
+      "Transcoelomic seeding only",
+      "Arterial blood only",
+      "Lymphatics to regional lymph nodes",
+      "Direct transplantation only"
+     ],
+     "answer": 2,
+     "why": "Lymphatic spread is typical of carcinomas."
+    },
+    {
+     "q": "Sarcomas usually spread by…",
+     "options": [
+      "Transmission between animals",
+      "Transcoelomic seeding",
+      "Blood (hematogenous spread)",
+      "Lymphatics first"
+     ],
+     "answer": 2,
+     "why": "Sarcomas commonly enter veins."
+    },
+    {
+     "q": "Hypercalcemia in a dog with apocrine gland adenocarcinoma of the anal sac is…",
+     "options": [
+      "Metastasis to bone always",
+      "A paraneoplastic syndrome",
+      "A direct effect of compression",
+      "An artifact"
+     ],
+     "answer": 1,
+     "why": "PTH-related peptide from the tumor raises calcium."
+    },
+    {
+     "q": "A gain-of-function growth-promoting gene is…",
+     "options": [
+      "An oncogene",
+      "A housekeeping gene",
+      "A tumor suppressor gene",
+      "A modifier gene only"
+     ],
+     "answer": 0,
+     "why": "Oncogenes promote growth when activated."
+    },
+    {
+     "q": "The two-hit model applies to…",
+     "options": [
+      "Viral antigens",
+      "Oncogenes",
+      "Telomeres",
+      "Tumor suppressor genes"
+     ],
+     "answer": 3,
+     "why": "Both alleles must be lost for a tumor suppressor to fail."
+    },
+    {
+     "q": "Canine transmissible venereal tumor spreads by…",
+     "options": [
+      "Inheritance",
+      "Viral infection of new cells",
+      "Transfer of live tumor cells between dogs",
+      "Lymphatics only"
+     ],
+     "answer": 2,
+     "why": "It is a transmissible tumor."
+    },
+    {
+     "q": "Which is an oncogenic virus?",
+     "options": [
+      "Canine parvovirus",
+      "Equine influenza",
+      "Feline leukemia virus",
+      "Rabies virus"
+     ],
+     "answer": 2,
+     "why": "FeLV causes lymphoma and leukemia."
+    },
+    {
+     "q": "Peritoneal carcinomatosis is an example of…",
+     "options": [
+      "Transcoelomic spread",
+      "Paraneoplastic syndrome",
+      "Lymphatic spread",
+      "Hematogenous spread"
+     ],
+     "answer": 0,
+     "why": "Cells seed across the body cavity."
+    }
+   ]
   },
   {
    "id": 21,
@@ -572,10 +3572,160 @@
    ],
    "slides": "https://iastate.box.com/s/yb7cmj0b3cwdxrrf72ww4b1ay16mxnua",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/yvzclo5srsrnmkyjio0aj7jugggd2ti5",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Congenital defect",
+     "back": "An abnormality of structure or function present at birth, whatever the cause."
+    },
+    {
+     "front": "Genetic disease",
+     "back": "Disease caused by an abnormal gene or chromosome; may or may not be present at birth."
+    },
+    {
+     "front": "Congenital vs. genetic",
+     "back": "Congenital = present at birth; genetic = caused by genes. A defect can be either, both or neither."
+    },
+    {
+     "front": "Agenesis",
+     "back": "Complete failure of an organ to develop, with no primordium."
+    },
+    {
+     "front": "Aplasia",
+     "back": "Failure of an organ to develop, though a rudiment may be present."
+    },
+    {
+     "front": "Hypoplasia",
+     "back": "Incomplete development; the organ is smaller than normal."
+    },
+    {
+     "front": "Dysplasia (developmental)",
+     "back": "Abnormal organization of cells in a developing tissue, e.g., renal dysplasia."
+    },
+    {
+     "front": "Atresia",
+     "back": "Failure of a lumen to form, e.g., atresia ani, atresia coli."
+    },
+    {
+     "front": "Teratogen",
+     "back": "An agent that causes congenital defects by disturbing development, e.g., viruses, plants, drugs."
+    },
+    {
+     "front": "What teratogenicity depends on",
+     "back": "Species and genetic susceptibility, the stage of development at exposure, and the dose."
+    },
+    {
+     "front": "Teratogen examples",
+     "back": "BVDV (cerebellar hypoplasia), Veratrum californicum (craniofacial defects such as cyclopia in lambs), poison hemlock and tree tobacco (contracture defects, cleft palate)."
+    },
+    {
+     "front": "Monogenic disorder",
+     "back": "Caused by a mutation in a single gene, e.g., an autosomal recessive defect."
+    },
+    {
+     "front": "Multifactorial disorder",
+     "back": "Caused by several genes plus environmental factors, e.g., hip dysplasia."
+    },
+    {
+     "front": "Chromosomal disorder",
+     "back": "Caused by abnormal chromosome number or structure."
+    },
+    {
+     "front": "Three categories of developmental anomalies",
+     "back": "Incomplete division of a single embryo (e.g., conjoined twins), teratogens, and sporadic or genetic (non-teratogenic) causes."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A calf born without kidneys and no renal primordium has…",
+     "options": [
+      "Renal agenesis",
+      "Renal hypoplasia",
+      "Renal atrophy",
+      "Renal dysplasia"
+     ],
+     "answer": 0,
+     "why": "Agenesis is complete failure to develop."
+    },
+    {
+     "q": "A piglet with no anal opening has…",
+     "options": [
+      "Atresia ani",
+      "Anal hyperplasia",
+      "Hypoplasia of the anus",
+      "Agenesis of the colon"
+     ],
+     "answer": 0,
+     "why": "Atresia is failure of a lumen to form."
+    },
+    {
+     "q": "A defect present at birth is always…",
+     "options": [
+      "Inherited",
+      "Caused by a virus",
+      "Genetic",
+      "Congenital, but not necessarily genetic"
+     ],
+     "answer": 3,
+     "why": "Congenital only means present at birth."
+    },
+    {
+     "q": "Cerebellar hypoplasia in calves after in utero infection is a classic effect of…",
+     "options": [
+      "Rabies virus",
+      "Clostridium perfringens",
+      "Bovine viral diarrhea virus",
+      "Vitamin A excess"
+     ],
+     "answer": 2,
+     "why": "BVDV is a teratogenic virus."
+    },
+    {
+     "q": "A bicephalic lamb with no teratogen exposure most likely resulted from…",
+     "options": [
+      "An inherited single-gene defect",
+      "Maternal vitamin D toxicosis",
+      "A teratogenic plant",
+      "Incomplete division of a single embryo"
+     ],
+     "answer": 3,
+     "why": "Polycephaly is a monozygotic twinning accident: congenital but not genetic (Lab 9, case 7)."
+    },
+    {
+     "q": "Hip dysplasia in dogs is best described as…",
+     "options": [
+      "Monogenic",
+      "Multifactorial",
+      "Chromosomal",
+      "Teratogenic"
+     ],
+     "answer": 1,
+     "why": "Several genes plus environment contribute."
+    },
+    {
+     "q": "Teratogenicity depends on which set of factors?",
+     "options": [
+      "Only the season",
+      "Species susceptibility, stage of development and dose",
+      "Only the sex of the fetus",
+      "Only the dose"
+     ],
+     "answer": 1,
+     "why": "All three determine whether a teratogen causes a defect."
+    },
+    {
+     "q": "An organ smaller than normal because it never fully developed is…",
+     "options": [
+      "Hypoplastic",
+      "Dysplastic",
+      "Atrophic",
+      "Aplastic"
+     ],
+     "answer": 0,
+     "why": "Hypoplasia is incomplete development."
+    }
+   ]
   },
   {
    "id": 22,
@@ -592,10 +3742,160 @@
    ],
    "slides": "https://iastate.box.com/s/cfxjbvmlghjbxh8wmxcvb5912ad1cmzx",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/ypdpwkkinvff0uw8upj9w0doini8vztv",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Benign vs. malignant: differentiation",
+     "back": "Benign: well differentiated. Malignant: variable to poor differentiation (anaplasia)."
+    },
+    {
+     "front": "Benign vs. malignant: growth",
+     "back": "Benign: slow, expansile, often encapsulated. Malignant: rapid, infiltrative."
+    },
+    {
+     "front": "Benign vs. malignant: metastasis",
+     "back": "Benign tumors do not metastasize; malignant tumors can."
+    },
+    {
+     "front": "Carcinoma vs. sarcoma",
+     "back": "Carcinoma: epithelial, often lymphatic spread. Sarcoma: mesenchymal, often hematogenous spread."
+    },
+    {
+     "front": "Initiation, promotion, progression",
+     "back": "Irreversible mutation → reversible proliferation → acquisition of aggressive traits."
+    },
+    {
+     "front": "Immunosurveillance",
+     "back": "Immune destruction of emerging tumor cells by NK cells, macrophages and cytotoxic T cells."
+    },
+    {
+     "front": "Immune evasion",
+     "back": "Tumors lose MHC I or antigens, secrete immunosuppressive factors and recruit regulatory cells."
+    },
+    {
+     "front": "Steps of metastasis",
+     "back": "Invasion, intravasation, survival in circulation, extravasation and colonization."
+    },
+    {
+     "front": "Paraneoplastic syndromes",
+     "back": "Distant effects of tumor secretions, e.g., hypercalcemia, hypoglycemia, cachexia."
+    },
+    {
+     "front": "Oncogene vs. tumor suppressor gene",
+     "back": "Oncogene: gain of function promotes growth. Tumor suppressor: loss of function removes a brake (two hits)."
+    },
+    {
+     "front": "Congenital vs. genetic",
+     "back": "Congenital = present at birth; genetic = caused by genes."
+    },
+    {
+     "front": "Agenesis, aplasia, hypoplasia",
+     "back": "No organ and no primordium; no organ but a rudiment; small, incompletely developed organ."
+    },
+    {
+     "front": "Atresia",
+     "back": "Failure of a lumen to form."
+    },
+    {
+     "front": "Teratogen",
+     "back": "An agent that disturbs development during a critical period."
+    },
+    {
+     "front": "CHHANGS",
+     "back": "Cyst, Hematoma, Hyperplasia, Abscess, Neoplasia, Granuloma, Seroma."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A slow-growing, encapsulated, well-differentiated mass that does not metastasize is…",
+     "options": [
+      "Metastatic",
+      "Anaplastic",
+      "Malignant",
+      "Benign"
+     ],
+     "answer": 3,
+     "why": "These are benign features."
+    },
+    {
+     "q": "A mesenchymal tumor that spreads through the blood is most likely a…",
+     "options": [
+      "Adenoma",
+      "Carcinoma",
+      "Papilloma",
+      "Sarcoma"
+     ],
+     "answer": 3,
+     "why": "Sarcomas commonly spread hematogenously."
+    },
+    {
+     "q": "Which step of carcinogenesis is reversible?",
+     "options": [
+      "Progression",
+      "Promotion",
+      "Metastasis",
+      "Initiation"
+     ],
+     "answer": 1,
+     "why": "Promotion stops if the promoter is removed."
+    },
+    {
+     "q": "Loss of both alleles of a growth-restraining gene describes…",
+     "options": [
+      "Tumor suppressor gene inactivation",
+      "Angiogenesis",
+      "Telomere loss",
+      "Oncogene activation"
+     ],
+     "answer": 0,
+     "why": "The two-hit model applies to tumor suppressors."
+    },
+    {
+     "q": "Hypoglycemia caused by a distant tumor is an example of…",
+     "options": [
+      "A paraneoplastic syndrome",
+      "Congenital defect",
+      "Metastasis",
+      "Direct compression"
+     ],
+     "answer": 0,
+     "why": "Tumor secretions cause distant effects."
+    },
+    {
+     "q": "An organ that never formed but left a small rudiment shows…",
+     "options": [
+      "Atrophy",
+      "Agenesis",
+      "Aplasia",
+      "Hypoplasia"
+     ],
+     "answer": 2,
+     "why": "Aplasia leaves a rudiment; agenesis leaves nothing."
+    },
+    {
+     "q": "Which mass is NOT on the CHHANGS list?",
+     "options": [
+      "Hematoma",
+      "Seroma",
+      "Infarct",
+      "Granuloma"
+     ],
+     "answer": 2,
+     "why": "CHHANGS: cyst, hematoma, hyperplasia, abscess, neoplasia, granuloma, seroma."
+    },
+    {
+     "q": "Which is one of the three categories of developmental anomalies used in this course?",
+     "options": [
+      "Hyperemia",
+      "Neoplasia",
+      "Infarction",
+      "Teratogens"
+     ],
+     "answer": 3,
+     "why": "The three are incomplete division of an embryo, teratogens, and sporadic or genetic causes."
+    }
+   ]
   },
   {
    "id": 23,
@@ -614,10 +3914,160 @@
    ],
    "slides": "https://iastate.box.com/s/0xk4brqg3j6ts1wsesj63brtkpb8s8sz",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/owpscl31esvxxvszcy66dh2t2boeqspz",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Cells of the CNS",
+     "back": "Neurons, astrocytes, oligodendrocytes, microglia and ependymal cells, plus endothelium and meninges."
+    },
+    {
+     "front": "Astrocytes",
+     "back": "Support neurons, form part of the blood–brain barrier and respond to injury by gliosis (astrocytosis)."
+    },
+    {
+     "front": "Oligodendrocytes",
+     "back": "Make and maintain myelin in the CNS."
+    },
+    {
+     "front": "Microglia",
+     "back": "Resident macrophages of the CNS; form glial nodules and perform neuronophagia."
+    },
+    {
+     "front": "Susceptibility of CNS cells to hypoxia",
+     "back": "Neurons are most susceptible, then oligodendrocytes, astrocytes and microglia; endothelium is most resistant."
+    },
+    {
+     "front": "Why the CNS responds uniquely",
+     "back": "Neurons cannot divide, there is no fibrous stroma (so necrosis liquefies), the skull limits swelling and barriers restrict entry."
+    },
+    {
+     "front": "Neuronal necrosis",
+     "back": "Shrunken neuron with hypereosinophilic cytoplasm and a pyknotic nucleus ('red dead neuron')."
+    },
+    {
+     "front": "Central chromatolysis",
+     "back": "Swelling of the neuron cell body and loss of central Nissl substance after injury to its axon."
+    },
+    {
+     "front": "Satellitosis",
+     "back": "Oligodendrocytes clustering around a damaged neuron."
+    },
+    {
+     "front": "Neuronophagia",
+     "back": "Microglia removing a dead neuron."
+    },
+    {
+     "front": "Glial nodule",
+     "back": "A cluster of microglia, often marking viral infection."
+    },
+    {
+     "front": "Gitter cells",
+     "back": "Lipid-laden macrophages that remove myelin debris in malacia."
+    },
+    {
+     "front": "Types of cerebral edema",
+     "back": "Vasogenic (leaky blood–brain barrier), cytotoxic (swelling of cells) and interstitial (hydrocephalic)."
+    },
+    {
+     "front": "Portals of entry into the CNS",
+     "back": "Hematogenous spread, direct extension or trauma, and retrograde axonal transport along nerves (e.g., rabies, Listeria)."
+    },
+    {
+     "front": "Inflammation type and cause",
+     "back": "Suppurative suggests bacteria; lymphocytic (nonsuppurative) suggests viruses; granulomatous suggests fungi or mycobacteria; eosinophilic suggests salt toxicosis in pigs or parasites."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which CNS cell is most susceptible to hypoxia?",
+     "options": [
+      "Neuron",
+      "Microglia",
+      "Astrocyte",
+      "Endothelial cell"
+     ],
+     "answer": 0,
+     "why": "Neurons have high metabolic demand and little reserve."
+    },
+    {
+     "q": "A shrunken neuron with bright pink cytoplasm and a pyknotic nucleus shows…",
+     "options": [
+      "Gliosis",
+      "Satellitosis",
+      "Central chromatolysis",
+      "Neuronal necrosis"
+     ],
+     "answer": 3,
+     "why": "This is the 'red dead neuron'."
+    },
+    {
+     "q": "Lipid-laden macrophages in an area of malacia are…",
+     "options": [
+      "Plasma cells",
+      "Gitter cells",
+      "Satellite cells",
+      "Epithelioid cells"
+     ],
+     "answer": 1,
+     "why": "Gitter cells clear myelin debris."
+    },
+    {
+     "q": "Cerebral edema from a leaky blood–brain barrier is…",
+     "options": [
+      "Vasogenic edema",
+      "Cytotoxic edema",
+      "Lymphedema",
+      "Interstitial edema"
+     ],
+     "answer": 0,
+     "why": "Vasogenic edema comes from increased vascular permeability."
+    },
+    {
+     "q": "Listeria and rabies virus reach the brain mainly by…",
+     "options": [
+      "Retrograde axonal transport along nerves",
+      "Direct trauma",
+      "Lymphatics",
+      "Blood only"
+     ],
+     "answer": 0,
+     "why": "Both travel up peripheral nerves."
+    },
+    {
+     "q": "Lymphocytic (nonsuppurative) encephalitis most suggests…",
+     "options": [
+      "A bacterial abscess",
+      "A fungal granuloma",
+      "A viral infection",
+      "Salt toxicosis"
+     ],
+     "answer": 2,
+     "why": "Viruses typically cause nonsuppurative inflammation."
+    },
+    {
+     "q": "Oligodendrocytes clustering around a neuron is…",
+     "options": [
+      "Satellitosis",
+      "Neuronophagia",
+      "Spongiosis",
+      "Chromatolysis"
+     ],
+     "answer": 0,
+     "why": "Microglia removing a neuron is neuronophagia."
+    },
+    {
+     "q": "Necrosis in the CNS liquefies because…",
+     "options": [
+      "The CNS lacks blood vessels",
+      "The skull is rigid",
+      "Neurons divide rapidly",
+      "The CNS lacks fibrous stroma and is rich in lipids and enzymes"
+     ],
+     "answer": 3,
+     "why": "There is no collagen framework to hold dead tissue."
+    }
+   ]
   },
   {
    "id": 24,
@@ -635,10 +4085,160 @@
    ],
    "slides": "https://iastate.box.com/s/tinb1lgwhhq0qfkfniy9yqfbnfm2em2t",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/i9polqlbt83jp4xn1x55qk05f7r8n2qs",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Hydrocephalus",
+     "back": "Dilation of the ventricles with excess CSF, congenital or acquired; causes pressure atrophy of brain tissue."
+    },
+    {
+     "front": "Hydranencephaly",
+     "back": "Cerebral hemispheres largely replaced by thin CSF-filled sacs, usually from in utero viral infection (e.g., BVDV, Akabane, bluetongue)."
+    },
+    {
+     "front": "Cerebellar hypoplasia",
+     "back": "Small cerebellum from destruction of the developing external granular layer, e.g., feline parvovirus, BVDV."
+    },
+    {
+     "front": "Inflammation pattern and agent",
+     "back": "Bacteria: suppurative; viruses: lymphocytic; fungi: granulomatous; protozoa: mixed with necrosis; parasites: eosinophilic with tracts."
+    },
+    {
+     "front": "Equine protozoal myeloencephalitis (EPM)",
+     "back": "Sarcocystis neurona from opossum feces; multifocal hemorrhage, necrosis and inflammation in spinal cord and brainstem."
+    },
+    {
+     "front": "West Nile virus in horses",
+     "back": "Mosquito-borne flavivirus; lymphocytic polioencephalomyelitis, worst in brainstem and spinal cord."
+    },
+    {
+     "front": "Nigropallidal encephalomalacia",
+     "back": "Horses eating yellow star thistle or Russian knapweed; bilateral symmetric malacia of globus pallidus and substantia nigra ('chewing disease')."
+    },
+    {
+     "front": "Polioencephalomalacia (ruminants)",
+     "back": "Laminar necrosis of cerebral cortical grey matter; causes include high sulfur, thiamine deficiency, sodium toxicosis/water deprivation and lead."
+    },
+    {
+     "front": "Laminar cortical necrosis",
+     "back": "Pale, soft, yellow cortical grey matter separated from white matter by a cleft; fluoresces under UV light."
+    },
+    {
+     "front": "Listeriosis (ruminants)",
+     "back": "Listeria monocytogenes, often from poor silage; ascends the trigeminal nerve and forms brainstem microabscesses; circling."
+    },
+    {
+     "front": "Histophilosis (TME)",
+     "back": "Histophilus somni causes vasculitis and thrombosis with hemorrhagic infarcts in the brain of cattle."
+    },
+    {
+     "front": "Scrapie",
+     "back": "Prion disease of sheep and goats; spongiform vacuolation of neurons and neuropil without inflammation."
+    },
+    {
+     "front": "Enterotoxemia (sheep)",
+     "back": "Clostridium perfringens type D epsilon toxin; focal symmetric encephalomalacia and edema."
+    },
+    {
+     "front": "Edema disease (pigs)",
+     "back": "Shiga toxin–producing E. coli damages vessels; eyelid and gastric edema, neurologic signs, malacia."
+    },
+    {
+     "front": "Salt toxicosis (pigs)",
+     "back": "Water deprivation with sodium excess; eosinophilic meningoencephalitis and cortical necrosis."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A calf's cerebral hemispheres are replaced by thin, fluid-filled sacs after in utero BVDV infection. Diagnosis?",
+     "options": [
+      "Hydranencephaly",
+      "Polioencephalomalacia",
+      "Hydrocephalus",
+      "Cerebellar hypoplasia"
+     ],
+     "answer": 0,
+     "why": "Hydranencephaly is loss of the hemispheres, not ventricular dilation with intact cortex."
+    },
+    {
+     "q": "A steer on a high-sulfur diet has pale, soft cerebral cortex with a cleft at the grey–white junction. Diagnosis?",
+     "options": [
+      "Polioencephalomalacia",
+      "Histophilosis",
+      "Listeriosis",
+      "Scrapie"
+     ],
+     "answer": 0,
+     "why": "Sulfur and thiamine deficiency are classic causes (Lab 10, case 4)."
+    },
+    {
+     "q": "Microabscesses in the brainstem of a sheep fed silage suggest…",
+     "options": [
+      "Scrapie",
+      "Enterotoxemia",
+      "West Nile virus",
+      "Listeriosis"
+     ],
+     "answer": 3,
+     "why": "Listeria ascends the trigeminal nerve to the brainstem."
+    },
+    {
+     "q": "The opossum is the definitive host of the cause of…",
+     "options": [
+      "Nigropallidal encephalomalacia",
+      "Equine protozoal myeloencephalitis",
+      "West Nile virus",
+      "Rabies"
+     ],
+     "answer": 1,
+     "why": "Sarcocystis neurona is shed in opossum feces."
+    },
+    {
+     "q": "Bilateral malacia of the globus pallidus and substantia nigra in a horse is caused by…",
+     "options": [
+      "West Nile virus",
+      "Yellow star thistle or Russian knapweed",
+      "Sarcocystis neurona",
+      "Lead"
+     ],
+     "answer": 1,
+     "why": "This is nigropallidal encephalomalacia."
+    },
+    {
+     "q": "Spongiform change of neurons without inflammation in a sheep suggests…",
+     "options": [
+      "Scrapie",
+      "Listeriosis",
+      "Rabies",
+      "Edema disease"
+     ],
+     "answer": 0,
+     "why": "Prion diseases cause vacuolation without inflammation."
+    },
+    {
+     "q": "Eosinophilic meningoencephalitis in a pig after water deprivation is…",
+     "options": [
+      "Edema disease",
+      "Streptococcal meningitis",
+      "Salt toxicosis",
+      "Teschovirus infection"
+     ],
+     "answer": 2,
+     "why": "Sodium excess with water deprivation causes eosinophilic lesions."
+    },
+    {
+     "q": "Thrombotic meningoencephalitis of cattle is caused by…",
+     "options": [
+      "E. coli",
+      "Histophilus somni",
+      "Listeria monocytogenes",
+      "Clostridium perfringens type D"
+     ],
+     "answer": 1,
+     "why": "H. somni causes vasculitis, thrombosis and infarcts."
+    }
+   ]
   },
   {
    "id": 25,
@@ -656,10 +4256,160 @@
    ],
    "slides": "https://iastate.box.com/s/j9z1lkosywuee0s5b6vp2nsclyndkw7f",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/ca2qq9rsgi60xtbrut1b2yee3afahtc4",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Canine distemper (CNS)",
+     "back": "Morbillivirus; demyelinating leukoencephalomyelitis, often in cerebellar white matter, with inclusion bodies in astrocytes."
+    },
+    {
+     "front": "Rabies",
+     "back": "Lyssavirus spread by bites; travels by retrograde axonal transport to the brain; nonsuppurative encephalitis with Negri bodies in neurons."
+    },
+    {
+     "front": "Negri bodies",
+     "back": "Eosinophilic intracytoplasmic inclusions in neurons, typical of rabies."
+    },
+    {
+     "front": "Hansen type 1 disc disease",
+     "back": "Chondroid degeneration in chondrodystrophic breeds; acute extrusion of nucleus pulposus causes cord compression and hemorrhagic myelomalacia."
+    },
+    {
+     "front": "Hansen type 2 disc disease",
+     "back": "Fibroid degeneration in older, large breeds; slow protrusion of the annulus fibrosus causes chronic compression."
+    },
+    {
+     "front": "Hemorrhagic myelomalacia",
+     "back": "Hemorrhage and necrosis of the spinal cord, e.g., after acute disc extrusion or trauma."
+    },
+    {
+     "front": "FIP in the CNS",
+     "back": "Pyogranulomatous meningitis, ependymitis and choroiditis with vasculitis; may cause obstructive hydrocephalus."
+    },
+    {
+     "front": "Cryptococcosis",
+     "back": "Cryptococcus neoformans/gattii; yeast with a thick capsule; gelatinous 'soap bubble' lesions with little inflammation; often enters via the nasal cavity."
+    },
+    {
+     "front": "Parvoviral cerebellar hypoplasia",
+     "back": "Feline panleukopenia virus in utero or neonatally destroys the external granular layer; kitten has hypermetria and a wide-based stance."
+    },
+    {
+     "front": "Meningioma",
+     "back": "Most common primary brain tumor of dogs and cats; arises from meninges, firm and well demarcated."
+    },
+    {
+     "front": "Gliomas",
+     "back": "Tumors of glial cells: astrocytoma and oligodendroglioma; common in brachycephalic breeds such as Boston terriers and boxers."
+    },
+    {
+     "front": "Choroid plexus tumor and ependymoma",
+     "back": "Tumors arising in or near the ventricles; can obstruct CSF flow."
+    },
+    {
+     "front": "Metastatic CNS tumors in dogs",
+     "back": "Hemangiosarcoma, carcinomas and lymphoma reach the brain by the blood."
+    },
+    {
+     "front": "Wallerian degeneration",
+     "back": "Degeneration of the axon and its myelin distal to an injury; macrophages fill digestion chambers."
+    },
+    {
+     "front": "Peripheral nerve regeneration",
+     "back": "Schwann cells form guiding bands and the axon regrows slowly from the proximal stump; CNS axons regenerate poorly."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Eosinophilic inclusions in neurons with nonsuppurative encephalitis suggest…",
+     "options": [
+      "Rabies",
+      "Cryptococcosis",
+      "FIP",
+      "Canine distemper"
+     ],
+     "answer": 0,
+     "why": "Negri bodies are typical of rabies."
+    },
+    {
+     "q": "Demyelination in cerebellar white matter with astrocyte inclusions in a dog suggests…",
+     "options": [
+      "Meningioma",
+      "Hansen type 2 disc disease",
+      "Rabies",
+      "Canine distemper"
+     ],
+     "answer": 3,
+     "why": "Distemper causes demyelinating leukoencephalomyelitis."
+    },
+    {
+     "q": "A dachshund with sudden paralysis has acute extrusion of nucleus pulposus. This is…",
+     "options": [
+      "Hansen type 1 disc disease",
+      "Wallerian degeneration",
+      "Meningioma",
+      "Hansen type 2 disc disease"
+     ],
+     "answer": 0,
+     "why": "Chondrodystrophic breeds have chondroid degeneration and acute extrusion."
+    },
+    {
+     "q": "Gelatinous 'soap bubble' lesions with encapsulated yeast in a cat's brain indicate…",
+     "options": [
+      "Toxoplasmosis",
+      "Lymphoma",
+      "FIP",
+      "Cryptococcosis"
+     ],
+     "answer": 3,
+     "why": "The thick capsule gives the bubbly look."
+    },
+    {
+     "q": "Pyogranulomatous ependymitis and vasculitis in a young cat suggest…",
+     "options": [
+      "Feline panleukopenia",
+      "FIP",
+      "Rabies",
+      "Cryptococcosis"
+     ],
+     "answer": 1,
+     "why": "FIP causes pyogranulomatous vasculitis in the CNS."
+    },
+    {
+     "q": "The most common primary brain tumor of dogs and cats is…",
+     "options": [
+      "Hemangiosarcoma",
+      "Lymphoma",
+      "Oligodendroglioma",
+      "Meningioma"
+     ],
+     "answer": 3,
+     "why": "Meningiomas arise from the meninges."
+    },
+    {
+     "q": "Degeneration of the axon and myelin distal to a nerve cut is…",
+     "options": [
+      "Chromatolysis",
+      "Demyelination by distemper",
+      "Wallerian degeneration",
+      "Neuronophagia"
+     ],
+     "answer": 2,
+     "why": "The distal segment degenerates and is cleared by macrophages."
+    },
+    {
+     "q": "A 10-year-old Boston terrier with a soft, gray mass in the olfactory bulb most likely has…",
+     "options": [
+      "A glioma (e.g., oligodendroglioma)",
+      "Cryptococcosis",
+      "Metastatic hemangiosarcoma",
+      "A meningioma"
+     ],
+     "answer": 0,
+     "why": "Brachycephalic breeds are predisposed to gliomas (Lab 10, case 7A)."
+    }
+   ]
   },
   {
    "id": 26,
@@ -677,10 +4427,160 @@
    ],
    "slides": "https://iastate.box.com/s/cfe9i893jz8k8b6vsiq1zmxdkmhvwo22",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/c3mj3654h2jotf86ar3gvhki0xxqi48x",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Hepatic blood supply",
+     "back": "About two-thirds from the portal vein and one-third from the hepatic artery."
+    },
+    {
+     "front": "Portal tract (triad)",
+     "back": "Bile duct, hepatic artery branch and portal vein branch, with lymphatics, in connective tissue."
+    },
+    {
+     "front": "Hepatic lobule",
+     "back": "Plates of hepatocytes radiating from a central vein, with portal tracts at the periphery."
+    },
+    {
+     "front": "Zone 1 (periportal)",
+     "back": "Hepatocytes near portal tracts; receive the most oxygen; injured first by direct-acting toxins."
+    },
+    {
+     "front": "Zone 3 (centrilobular)",
+     "back": "Hepatocytes around the central vein; least oxygen and most P450; injured first by hypoxia and toxins activated by P450."
+    },
+    {
+     "front": "Glycogen accumulation in the liver",
+     "back": "Swollen, pale hepatocytes with wispy clearing; e.g., steroid hepatopathy in dogs."
+    },
+    {
+     "front": "Random hepatic necrosis",
+     "back": "Scattered foci with no zonal pattern; usually infectious agents arriving by blood."
+    },
+    {
+     "front": "Zonal hepatic necrosis",
+     "back": "Necrosis confined to one zone (centrilobular, midzonal or periportal); usually toxic or hypoxic."
+    },
+    {
+     "front": "Bridging necrosis",
+     "back": "Necrosis linking central veins to each other or to portal tracts."
+    },
+    {
+     "front": "Massive necrosis",
+     "back": "Necrosis of entire lobules; severe toxins; collapse and scarring follow."
+    },
+    {
+     "front": "Ductular reaction",
+     "back": "Proliferation of small bile ductules at the edge of portal tracts after chronic injury."
+    },
+    {
+     "front": "Cirrhosis (end-stage liver)",
+     "back": "Diffuse fibrosis with regenerative nodules and loss of normal architecture."
+    },
+    {
+     "front": "Hepatic encephalopathy",
+     "back": "Neurologic signs from toxins such as ammonia that the failing liver does not clear."
+    },
+    {
+     "front": "Photosensitization from liver failure",
+     "back": "Phylloerythrin from chlorophyll is not excreted and reacts with sunlight in unpigmented skin of herbivores."
+    },
+    {
+     "front": "Ascites in liver failure",
+     "back": "Portal hypertension raises hydrostatic pressure and hypoalbuminemia lowers colloid osmotic pressure."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which zone is injured first by hypoxia?",
+     "options": [
+      "Zone 1 (periportal)",
+      "Zone 2 (midzonal)",
+      "Zone 3 (centrilobular)",
+      "Portal tracts"
+     ],
+     "answer": 2,
+     "why": "Centrilobular hepatocytes receive blood last, with the least oxygen."
+    },
+    {
+     "q": "Scattered foci of necrosis with no zonal pattern usually indicate…",
+     "options": [
+      "A P450-activated toxin",
+      "Right heart failure",
+      "An infectious agent arriving by blood",
+      "Normal aging"
+     ],
+     "answer": 2,
+     "why": "Random necrosis is typical of blood-borne infection."
+    },
+    {
+     "q": "The end-stage liver shows…",
+     "options": [
+      "Diffuse fibrosis, regenerative nodules and distorted architecture",
+      "A single tumor",
+      "Uniform lipidosis",
+      "Only acute cell swelling"
+     ],
+     "answer": 0,
+     "why": "This triad defines cirrhosis."
+    },
+    {
+     "q": "Photosensitization in a cow with liver disease is caused by…",
+     "options": [
+      "Hemosiderin",
+      "Phylloerythrin that the liver fails to excrete",
+      "Melanin loss",
+      "Bilirubin in skin"
+     ],
+     "answer": 1,
+     "why": "Phylloerythrin reacts with sunlight in unpigmented skin."
+    },
+    {
+     "q": "Ascites in liver failure results from…",
+     "options": [
+      "Increased vascular permeability only",
+      "Portal hypertension and low albumin",
+      "Lymphatic hypoplasia",
+      "Heart failure only"
+     ],
+     "answer": 1,
+     "why": "Both pressure and protein changes favor fluid leakage."
+    },
+    {
+     "q": "About how much of the liver's blood comes from the portal vein?",
+     "options": [
+      "None",
+      "About one-tenth",
+      "About two-thirds",
+      "All of it"
+     ],
+     "answer": 2,
+     "why": "The portal vein supplies most of the flow; the hepatic artery supplies the rest."
+    },
+    {
+     "q": "Proliferation of small bile ductules at the edge of portal tracts is…",
+     "options": [
+      "Cholangiocarcinoma",
+      "A ductular reaction",
+      "Bridging necrosis",
+      "Lipidosis"
+     ],
+     "answer": 1,
+     "why": "It is a response to chronic injury."
+    },
+    {
+     "q": "Neurologic signs in hepatic failure are caused largely by…",
+     "options": [
+      "Bilirubin in neurons",
+      "Hypercalcemia",
+      "Viral infection of the brain",
+      "Ammonia and other toxins not cleared by the liver"
+     ],
+     "answer": 3,
+     "why": "This is hepatic encephalopathy."
+    }
+   ]
   },
   {
    "id": 27,
@@ -698,10 +4598,160 @@
    ],
    "slides": "https://iastate.box.com/s/pacpdfix8xplr4ydi7ssgldgudo7crj9",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/0c58lfgs9lkdtna6t3l6sw48pd6wtme0",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Tension lipidosis",
+     "back": "Pale subcapsular foci where ligaments attach to the liver, from local ischemia; incidental, mainly in cattle and horses."
+    },
+    {
+     "front": "Capsular fibrosis",
+     "back": "White fibrous thickening of the liver capsule, e.g., from old parasite migration; usually incidental."
+    },
+    {
+     "front": "Acute passive congestion",
+     "back": "Enlarged, dark red liver that oozes blood; e.g., acute right heart failure."
+    },
+    {
+     "front": "Chronic passive congestion",
+     "back": "Nutmeg pattern from centrilobular congestion and atrophy with surviving periportal tissue; may progress to fibrosis."
+    },
+    {
+     "front": "Nutmeg liver",
+     "back": "Alternating dark red centrilobular and pale periportal areas on cut surface."
+    },
+    {
+     "front": "Portosystemic shunt",
+     "back": "An abnormal vessel that lets portal blood bypass the liver."
+    },
+    {
+     "front": "Extrahepatic shunt",
+     "back": "Congenital shunt outside the liver, typical of small-breed dogs such as Yorkshire terriers."
+    },
+    {
+     "front": "Intrahepatic shunt",
+     "back": "Congenital shunt inside the liver (e.g., patent ductus venosus), typical of large-breed dogs."
+    },
+    {
+     "front": "Portal vein hypoplasia",
+     "back": "Small or absent intrahepatic portal veins without a single large shunt (formerly microvascular dysplasia)."
+    },
+    {
+     "front": "Effects of shunting",
+     "back": "Small liver, hepatocyte atrophy, hepatic encephalopathy and urate (ammonium biurate) uroliths."
+    },
+    {
+     "front": "Hepatic amyloidosis",
+     "back": "Pale, enlarged, friable liver from AA amyloid; can rupture and bleed, e.g., in horses."
+    },
+    {
+     "front": "Copper accumulation",
+     "back": "Inherited in some dog breeds (e.g., Bedlington terrier) causing hepatitis; copper toxicosis in sheep causes hemolytic crisis."
+    },
+    {
+     "front": "Gross pattern and route of infection",
+     "back": "Random multifocal: blood; periportal/biliary: ascending bile duct infection; neonate: umbilical vein (omphalophlebitis)."
+    },
+    {
+     "front": "Omphalophlebitis",
+     "back": "Infection of the umbilical vein in neonates that can spread to the liver and cause abscesses."
+    },
+    {
+     "front": "Liver fracture",
+     "back": "Traumatic rupture, more likely when the liver is fragile, e.g., amyloidosis or lipidosis."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pale subcapsular foci where ligaments attach to a cow's liver are…",
+     "options": [
+      "Metastatic tumor",
+      "Abscesses",
+      "Tension lipidosis, incidental",
+      "Infarcts from emboli"
+     ],
+     "answer": 2,
+     "why": "Ligament tension causes local ischemia and lipidosis."
+    },
+    {
+     "q": "A 'nutmeg' liver indicates…",
+     "options": [
+      "Amyloidosis",
+      "Hepatic lipidosis",
+      "Chronic passive congestion",
+      "Acute hepatitis"
+     ],
+     "answer": 2,
+     "why": "Centrilobular congestion alternates with pale periportal tissue."
+    },
+    {
+     "q": "A congenital extrahepatic portosystemic shunt is most typical of…",
+     "options": [
+      "Cattle",
+      "Horses",
+      "Large-breed dogs",
+      "Small-breed dogs such as Yorkshire terriers"
+     ],
+     "answer": 3,
+     "why": "Large breeds more often have intrahepatic shunts."
+    },
+    {
+     "q": "Which is a common consequence of a portosystemic shunt?",
+     "options": [
+      "Hepatic lipidosis from starvation",
+      "Nutmeg liver",
+      "Ammonium biurate uroliths",
+      "Hemangiosarcoma"
+     ],
+     "answer": 2,
+     "why": "Poor ammonia clearance leads to urate stones."
+    },
+    {
+     "q": "Copper toxicosis in sheep typically causes…",
+     "options": [
+      "Pulmonary edema only",
+      "Hydrocephalus",
+      "A hemolytic crisis",
+      "Fat necrosis"
+     ],
+     "answer": 2,
+     "why": "Stored copper is released suddenly and lyses red cells."
+    },
+    {
+     "q": "Multiple liver abscesses in a calf a week old suggest spread via…",
+     "options": [
+      "The bile duct",
+      "The umbilical vein (omphalophlebitis)",
+      "Lymphatics",
+      "Direct trauma"
+     ],
+     "answer": 1,
+     "why": "Neonatal umbilical infection reaches the liver."
+    },
+    {
+     "q": "Which liver condition in horses can lead to fatal rupture and bleeding?",
+     "options": [
+      "Nodular hyperplasia",
+      "Amyloidosis",
+      "Capsular fibrosis",
+      "Tension lipidosis"
+     ],
+     "answer": 1,
+     "why": "Amyloid makes the liver friable."
+    },
+    {
+     "q": "Random multifocal hepatic lesions suggest an agent arrived by…",
+     "options": [
+      "Direct extension from the gallbladder",
+      "The bile duct",
+      "Ligament tension",
+      "The blood"
+     ],
+     "answer": 3,
+     "why": "Hematogenous spread produces a random pattern."
+    }
+   ]
   },
   {
    "id": 28,
@@ -719,10 +4769,160 @@
    ],
    "slides": "https://iastate.box.com/s/coy82k0cbr9sek12ays0t9zr3dz2pt9k",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/y9b2mrcfavs2hqbo77ry5yn9evpzme1a",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Toxins activated by P450",
+     "back": "Injure centrilobular (zone 3) hepatocytes, where P450 is most abundant."
+    },
+    {
+     "front": "Direct-acting hepatotoxins",
+     "back": "Injure periportal (zone 1) hepatocytes first, because they meet the toxin first."
+    },
+    {
+     "front": "Hepatocyte regeneration",
+     "back": "Hepatocytes are stable cells and regenerate well if the reticulin framework survives."
+    },
+    {
+     "front": "Collapse and scarring",
+     "back": "When whole lobules die and the framework collapses, healing is by fibrosis."
+    },
+    {
+     "front": "Nodular hyperplasia",
+     "back": "Common, incidental nodules in old dogs with near-normal architecture; not a neoplasm."
+    },
+    {
+     "front": "Regenerative nodules",
+     "back": "Nodules of regenerating hepatocytes surrounded by fibrosis in chronic liver disease."
+    },
+    {
+     "front": "Hepatocellular carcinoma",
+     "back": "Malignant tumor of hepatocytes, often a large solitary mass replacing a lobe."
+    },
+    {
+     "front": "Cholangiocarcinoma",
+     "back": "Malignant bile duct tumor; firm, pale, umbilicated masses that often metastasize within the liver and beyond."
+    },
+    {
+     "front": "Metastatic tumors in the liver",
+     "back": "Multiple random nodules of varying size, e.g., hemangiosarcoma, carcinoma, lymphoma."
+    },
+    {
+     "front": "Gallbladder mucocele",
+     "back": "Distension of the gallbladder with thick, immobile mucus, common in dogs; can rupture."
+    },
+    {
+     "front": "Exocrine pancreatic insufficiency",
+     "back": "Loss of acinar tissue (e.g., pancreatic acinar atrophy in German shepherds, chronic pancreatitis) causing maldigestion."
+    },
+    {
+     "front": "Acute pancreatitis",
+     "back": "Activation of trypsin within the pancreas causes autodigestion: necrosis, hemorrhage and peripancreatic fat necrosis."
+    },
+    {
+     "front": "Chronic pancreatitis",
+     "back": "Repeated inflammation causes fibrosis, loss of acini and pseudolobules; can lead to EPI and diabetes mellitus."
+    },
+    {
+     "front": "Pancreatic adenocarcinoma",
+     "back": "Malignant exocrine tumor; firm, infiltrative, often seeds the abdomen (carcinomatosis)."
+    },
+    {
+     "front": "Insulinoma",
+     "back": "Islet beta-cell tumor that secretes insulin, causing hypoglycemia; usually malignant in dogs."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A toxin that needs P450 activation will injure which zone first?",
+     "options": [
+      "Midzonal only",
+      "Portal tracts",
+      "Periportal (zone 1)",
+      "Centrilobular (zone 3)"
+     ],
+     "answer": 3,
+     "why": "P450 is concentrated around the central vein."
+    },
+    {
+     "q": "Common incidental liver nodules with near-normal architecture in old dogs are…",
+     "options": [
+      "Hepatocellular carcinoma",
+      "Nodular hyperplasia",
+      "Metastases",
+      "Abscesses"
+     ],
+     "answer": 1,
+     "why": "Nodular hyperplasia is benign and incidental."
+    },
+    {
+     "q": "Firm, pale, umbilicated liver masses suggest…",
+     "options": [
+      "Cholangiocarcinoma",
+      "Amyloidosis",
+      "Lipidosis",
+      "Nodular hyperplasia"
+     ],
+     "answer": 0,
+     "why": "Umbilication is typical of cholangiocarcinoma."
+    },
+    {
+     "q": "Many random nodules of different sizes in the liver most suggest…",
+     "options": [
+      "Chronic passive congestion",
+      "A primary hepatocellular carcinoma",
+      "Tension lipidosis",
+      "Metastatic neoplasia"
+     ],
+     "answer": 3,
+     "why": "Random variably sized nodules suggest hematogenous metastasis."
+    },
+    {
+     "q": "A German shepherd with weight loss and voluminous feces may have…",
+     "options": [
+      "Acute pancreatitis",
+      "Insulinoma",
+      "Exocrine pancreatic insufficiency",
+      "Gallbladder mucocele"
+     ],
+     "answer": 2,
+     "why": "Pancreatic acinar atrophy causes maldigestion."
+    },
+    {
+     "q": "Autodigestion in acute pancreatitis begins with…",
+     "options": [
+      "Amyloid deposition",
+      "Bile duct proliferation",
+      "Insulin release",
+      "Activation of trypsin inside the pancreas"
+     ],
+     "answer": 3,
+     "why": "Trypsin activates other enzymes that digest the gland."
+    },
+    {
+     "q": "Chronic pancreatitis can lead to…",
+     "options": [
+      "Hydrocephalus",
+      "Hypercalcemia",
+      "Exocrine pancreatic insufficiency and diabetes mellitus",
+      "Hepatic lipidosis only"
+     ],
+     "answer": 2,
+     "why": "Loss of acini and islets impairs both functions."
+    },
+    {
+     "q": "A dog with recurrent hypoglycemia may have…",
+     "options": [
+      "A mucocele",
+      "Exocrine pancreatic insufficiency",
+      "An insulinoma",
+      "A pancreatic adenocarcinoma"
+     ],
+     "answer": 2,
+     "why": "Islet beta-cell tumors secrete insulin."
+    }
+   ]
   },
   {
    "id": 29,
@@ -740,10 +4940,160 @@
    ],
    "slides": "https://iastate.box.com/s/wb5s8ehv895o0br0d9rh88yofs87glom",
    "recording": "",
-   "podcast": "",
+   "podcast": "https://iastate.box.com/s/ukivczsrf8l5h6ziymskyej23hvykmda",
    "transcript": "",
-   "flashcards": [],
-   "quiz": []
+   "flashcards": [
+    {
+     "front": "Necrosis vs. apoptosis",
+     "back": "Necrosis: swelling, rupture, inflammation, groups of cells. Apoptosis: shrinkage, apoptotic bodies, no inflammation, single cells."
+    },
+    {
+     "front": "Five types of necrosis",
+     "back": "Coagulative, caseous, liquefactive, gangrenous and fat necrosis."
+    },
+    {
+     "front": "Four mechanisms of edema",
+     "back": "Increased hydrostatic pressure, decreased colloid osmotic pressure, increased vascular permeability and lymphatic obstruction."
+    },
+    {
+     "front": "Virchow's triad",
+     "back": "Endothelial injury, abnormal blood flow and hypercoagulability."
+    },
+    {
+     "front": "Pale vs. hemorrhagic infarct",
+     "back": "Pale: arterial occlusion in end-artery organs. Hemorrhagic: venous occlusion or dual blood supply."
+    },
+    {
+     "front": "Hyperemia vs. congestion",
+     "back": "Hyperemia: active arterial inflow, bright red. Congestion: passive impaired outflow, dark red."
+    },
+    {
+     "front": "Three types of shock",
+     "back": "Cardiogenic, hypovolemic and blood maldistribution."
+    },
+    {
+     "front": "Morphologic diagnosis (DDDEMT)",
+     "back": "Distribution, duration, degree, exudate, modifier, tissue."
+    },
+    {
+     "front": "Outcomes of acute inflammation",
+     "back": "Resolution, abscess, healing by fibrosis or progression to chronic inflammation."
+    },
+    {
+     "front": "Carcinoma vs. sarcoma",
+     "back": "Epithelial vs. mesenchymal malignant tumors; carcinomas often spread by lymphatics, sarcomas by blood."
+    },
+    {
+     "front": "Benign vs. malignant",
+     "back": "Malignant tumors are less differentiated, grow faster, invade and can metastasize."
+    },
+    {
+     "front": "CNS inflammation and cause",
+     "back": "Suppurative: bacteria. Lymphocytic: viruses. Granulomatous: fungi. Eosinophilic: salt toxicosis or parasites."
+    },
+    {
+     "front": "Liver lesion pattern and cause",
+     "back": "Random: blood-borne infection. Centrilobular: hypoxia or P450-activated toxins. Periportal: direct toxins."
+    },
+    {
+     "front": "Dystrophic vs. metastatic calcification",
+     "back": "Dystrophic: dead tissue, normal serum Ca. Metastatic: viable tissue, high serum Ca or P."
+    },
+    {
+     "front": "Fibrinous vs. fibrous",
+     "back": "Fibrinous: acute, fibrin, peels off. Fibrous: chronic, collagen, attached."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which feature is typical of necrosis, not apoptosis?",
+     "options": [
+      "Inflammation in surrounding tissue",
+      "Apoptotic bodies",
+      "Single scattered cells",
+      "Cell shrinkage"
+     ],
+     "answer": 0,
+     "why": "Necrotic cells release contents that provoke inflammation."
+    },
+    {
+     "q": "Edema in hypoalbuminemia results from…",
+     "options": [
+      "Increased permeability",
+      "Increased hydrostatic pressure",
+      "Lymphatic obstruction",
+      "Decreased colloid osmotic pressure"
+     ],
+     "answer": 3,
+     "why": "Albumin holds fluid in vessels."
+    },
+    {
+     "q": "Kidney infarcts are usually…",
+     "options": [
+      "Hemorrhagic",
+      "Pale",
+      "Liquefactive",
+      "Septic"
+     ],
+     "answer": 1,
+     "why": "The kidney is an end-artery organ."
+    },
+    {
+     "q": "'Lung: bronchopneumonia, suppurative, cranioventral, acute, severe' is an example of…",
+     "options": [
+      "A morphologic diagnosis",
+      "An etiologic diagnosis",
+      "A differential list",
+      "A clinical sign"
+     ],
+     "answer": 0,
+     "why": "It names the organ, process, exudate, distribution, duration and severity."
+    },
+    {
+     "q": "A malignant tumor of epithelium that spread to regional lymph nodes is most likely a…",
+     "options": [
+      "Carcinoma",
+      "Meningioma",
+      "Lipoma",
+      "Sarcoma"
+     ],
+     "answer": 0,
+     "why": "Carcinomas typically spread by lymphatics."
+    },
+    {
+     "q": "Lymphocytic encephalitis most suggests…",
+     "options": [
+      "A bacterium",
+      "A fungus",
+      "Salt toxicosis",
+      "A virus"
+     ],
+     "answer": 3,
+     "why": "Viral infections cause nonsuppurative inflammation."
+    },
+    {
+     "q": "Centrilobular hepatic necrosis suggests…",
+     "options": [
+      "Tension lipidosis",
+      "Hypoxia or a P450-activated toxin",
+      "A blood-borne bacterium",
+      "Ascending biliary infection"
+     ],
+     "answer": 1,
+     "why": "Zone 3 has the least oxygen and the most P450."
+    },
+    {
+     "q": "Mineral in the stomach and lungs of a dog with kidney failure is…",
+     "options": [
+      "Anthracosis",
+      "Gout",
+      "Metastatic calcification",
+      "Dystrophic calcification"
+     ],
+     "answer": 2,
+     "why": "High serum phosphorus mineralizes viable tissue."
+    }
+   ]
   }
  ],
  "labs": [
@@ -757,7 +5107,7 @@
     "Hone your skills of observation and description.",
     "Apply these descriptive skills to lesions."
    ],
-   "handout": "",
+   "handout": "handouts/lab-01-introduction-to-pathology.docx",
    "practice": [
     {
      "label": "Distribution explorer",
@@ -788,7 +5138,8 @@
      "url": "practice.html#l1-quiz"
     }
    ],
-   "turnIn": "Turn in your completed handout as your instructor directs."
+   "turnIn": "Turn in your completed handout as your instructor directs.",
+   "handoutPage": "handouts/lab-01-introduction-to-pathology.json"
   },
   {
    "id": 2,
@@ -800,7 +5151,7 @@
     "Recognize gross and histologic lesions caused by cell swelling.",
     "Use the terminology for the gross and histologic changes of acute cell swelling."
    ],
-   "handout": "",
+   "handout": "handouts/lab-02-acute-cell-injury.docx",
    "practice": [
     {
      "label": "Cell injury timelapse",
@@ -823,7 +5174,8 @@
      "url": "practice.html#l2-quiz"
     }
    ],
-   "turnIn": "Turn in your completed handout as your instructor directs."
+   "turnIn": "Turn in your completed handout as your instructor directs.",
+   "handoutPage": "handouts/lab-02-acute-cell-injury.json"
   },
   {
    "id": 3,
@@ -867,7 +5219,8 @@
      "url": "practice.html#l3-quiz"
     }
    ],
-   "turnIn": "Turn in your completed handout as your instructor directs."
+   "turnIn": "Turn in your completed handout as your instructor directs.",
+   "handoutPage": "handouts/lab-03-necrosis.json"
   },
   {
    "id": 4,
@@ -884,7 +5237,7 @@
     "Differentiate dystrophic from metastatic calcification.",
     "Identify exogenous and endogenous pigments."
    ],
-   "handout": "",
+   "handout": "handouts/lab-04-cell-adaptations-accumulations.docx",
    "practice": [
     {
      "label": "Adaptation simulator",
@@ -919,7 +5272,8 @@
      "url": "practice.html#l4-quiz"
     }
    ],
-   "turnIn": "Turn in your completed handout as your instructor directs."
+   "turnIn": "Turn in your completed handout as your instructor directs.",
+   "handoutPage": "handouts/lab-04-cell-adaptations-accumulations.json"
   },
   {
    "id": 5,
@@ -938,9 +5292,27 @@
     "Relate venous obstruction (torsion, intussusception, strangulation) to venous infarction.",
     "Define embolism and explain septic vs. bland emboli."
    ],
-   "handout": "",
-   "practice": [],
-   "turnIn": "Turn in your completed handout as your instructor directs."
+   "handout": "handouts/lab-05-circulatory-disturbances.docx",
+   "practice": [
+    {
+     "label": "Edema: four ways fluid escapes",
+     "url": "practice.html#l5-edema"
+    },
+    {
+     "label": "Thrombosis: Virchow’s triad",
+     "url": "practice.html#l5-virchow"
+    },
+    {
+     "label": "Infarcts: pale or red?",
+     "url": "practice.html#l5-infarct"
+    },
+    {
+     "label": "Lab 5 quiz",
+     "url": "practice.html#l5-quiz"
+    }
+   ],
+   "turnIn": "Turn in your completed handout as your instructor directs.",
+   "handoutPage": "handouts/lab-05-circulatory-disturbances.json"
   },
   {
    "id": 6,
@@ -953,9 +5325,27 @@
     "Classify inflammatory lesions on the basis of gross and microscopic features.",
     "Practice formulating a morphologic diagnosis."
    ],
-   "handout": "handouts/lab-06-acute-inflammation.pdf",
-   "practice": [],
-   "turnIn": "Turn in your completed handout as your instructor directs."
+   "handout": "handouts/lab-06-acute-inflammation.docx",
+   "practice": [
+    {
+     "label": "Leukocyte emigration",
+     "url": "practice.html#l6-emig"
+    },
+    {
+     "label": "Name the exudate and the -itis",
+     "url": "practice.html#l6-exudate"
+    },
+    {
+     "label": "Build a morphologic diagnosis",
+     "url": "practice.html#l6-mdx"
+    },
+    {
+     "label": "Lab 6 quiz",
+     "url": "practice.html#l6-quiz"
+    }
+   ],
+   "turnIn": "Turn in your completed handout as your instructor directs.",
+   "handoutPage": "handouts/lab-06-acute-inflammation.json"
   },
   {
    "id": 7,
@@ -969,8 +5359,18 @@
     "Explain the difference between fibrinous and fibrous, especially for adhesions, and the fate of each."
    ],
    "handout": "handouts/lab-07-chronic-inflammation.docx",
-   "practice": [],
-   "turnIn": "Turn in your completed handout as your instructor directs."
+   "practice": [
+    {
+     "label": "Acute or chronic?",
+     "url": "practice.html#l7-sort"
+    },
+    {
+     "label": "Lab 7 quiz",
+     "url": "practice.html#l7-quiz"
+    }
+   ],
+   "turnIn": "Turn in your completed handout as your instructor directs.",
+   "handoutPage": "handouts/lab-07-chronic-inflammation.json"
   },
   {
    "id": 8,
@@ -983,9 +5383,19 @@
     "Use CHHANGS to tell neoplasia from other masses.",
     "List the features that suggest benign versus malignant behavior."
    ],
-   "handout": "",
-   "practice": [],
-   "turnIn": "Turn in your completed handout as your instructor directs."
+   "handout": "handouts/lab-08-neoplasia-i.docx",
+   "practice": [
+    {
+     "label": "Name the neoplasm",
+     "url": "practice.html#l8-name"
+    },
+    {
+     "label": "Lab 8 quiz",
+     "url": "practice.html#l8-quiz"
+    }
+   ],
+   "turnIn": "Turn in your completed handout as your instructor directs.",
+   "handoutPage": "handouts/lab-08-neoplasia-i.json"
   },
   {
    "id": 9,
@@ -1003,9 +5413,19 @@
     "Define a teratogen and its role in developmental pathology.",
     "List the three main categories of developmental anomalies."
    ],
-   "handout": "",
-   "practice": [],
-   "turnIn": "Turn in your completed handout as your instructor directs."
+   "handout": "handouts/lab-09-neoplasia-ii-and-congenital.docx",
+   "practice": [
+    {
+     "label": "How did it spread?",
+     "url": "practice.html#l9-spread"
+    },
+    {
+     "label": "Lab 9 quiz",
+     "url": "practice.html#l9-quiz"
+    }
+   ],
+   "turnIn": "Turn in your completed handout as your instructor directs.",
+   "handoutPage": "handouts/lab-09-neoplasia-ii-and-congenital.json"
   },
   {
    "id": 10,
@@ -1018,8 +5438,18 @@
     "Produce morphologic diagnoses for lesions in the nervous system."
    ],
    "handout": "handouts/lab-10-neuropathology.docx",
-   "practice": [],
-   "turnIn": "Turn in your completed handout as your instructor directs."
+   "practice": [
+    {
+     "label": "Inflammation pattern → likely agent",
+     "url": "practice.html#l10-agent"
+    },
+    {
+     "label": "Lab 10 quiz",
+     "url": "practice.html#l10-quiz"
+    }
+   ],
+   "turnIn": "Turn in your completed handout as your instructor directs.",
+   "handoutPage": "handouts/lab-10-neuropathology.json"
   },
   {
    "id": 11,
@@ -1035,9 +5465,19 @@
     "Characterize cholangiocarcinoma, hepatocellular carcinoma and metastatic disease.",
     "Recognize hepatic histoplasmosis, omphalophlebitis and necrosuppurative hepatitis."
    ],
-   "handout": "",
-   "practice": [],
-   "turnIn": "Turn in your completed handout as your instructor directs."
+   "handout": "handouts/lab-11-hepatobiliary-pathology.docx",
+   "practice": [
+    {
+     "label": "Liver: patterns of necrosis",
+     "url": "practice.html#l11-pattern"
+    },
+    {
+     "label": "Lab 11 quiz",
+     "url": "practice.html#l11-quiz"
+    }
+   ],
+   "turnIn": "Turn in your completed handout as your instructor directs.",
+   "handoutPage": "handouts/lab-11-hepatobiliary-pathology.json"
   },
   {
    "id": 12,
@@ -1054,9 +5494,19 @@
     "Predict the outcomes of end-stage pancreatic disease: exocrine pancreatic insufficiency and diabetes mellitus.",
     "Tell neoplasia from inflammation grossly and recognize signs of malignancy."
    ],
-   "handout": "",
-   "practice": [],
-   "turnIn": "Turn in your completed handout as your instructor directs."
+   "handout": "handouts/lab-12-pancreatic-pathology.docx",
+   "practice": [
+    {
+     "label": "Acute pancreatitis step by step",
+     "url": "practice.html#l12-cascade"
+    },
+    {
+     "label": "Lab 12 quiz",
+     "url": "practice.html#l12-quiz"
+    }
+   ],
+   "turnIn": "Turn in your completed handout as your instructor directs.",
+   "handoutPage": "handouts/lab-12-pancreatic-pathology.json"
   }
  ],
  "exams": [
@@ -1123,7 +5573,12 @@
     15,
     16
    ],
-   "practice": [],
+   "practice": [
+    {
+     "label": "Exam 2 practice questions",
+     "url": "practice.html#exam2"
+    }
+   ],
    "notes": ""
   },
   {
@@ -1167,6 +5622,10 @@
     21
    ],
    "practice": [
+    {
+     "label": "Exam 3 practice questions",
+     "url": "practice.html#exam3"
+    },
     {
      "label": "Lecture 22: Exam 3 Review slides",
      "url": "#lecture-22"
@@ -1226,6 +5685,10 @@
     29
    ],
    "practice": [
+    {
+     "label": "Final exam practice questions",
+     "url": "practice.html#exam4"
+    },
     {
      "label": "Lecture 29: Final Exam Review slides",
      "url": "#lecture-29"

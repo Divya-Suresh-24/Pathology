@@ -1,0 +1,208 @@
+{
+ "lab": 9,
+ "title": "Neoplasia II and Congenital Defects",
+ "instructor": "Dr. Eric Cassmann",
+ "date": "2027-04-07",
+ "course": "VPTH 7342 Anatomic Pathology I",
+ "term": "Spring 2027",
+ "objectives": [
+  "Distinguish primary from metastatic neoplasms by gross (number, size, distribution of nodules) and microscopic (invasion) criteria.",
+  "Describe the routes of tumor spread: lymphatic, hematogenous and transcoelomic.",
+  "Contrast direct effects of a mass (compression, replacement, obstruction) with paraneoplastic effects (hypercalcemia, cachexia, endocrinopathies).",
+  "Characterize malignancy: infiltrative growth, anaplasia, pleomorphism and high or abnormal mitoses.",
+  "Name neoplasms by tissue of origin and behavior (-oma, -sarcoma, -carcinoma).",
+  "Differentiate genetic (hereditary) from congenital (present at birth) defects.",
+  "Define teratogen and explain its role in developmental pathology.",
+  "List the three main categories used to classify developmental anomalies."
+ ],
+ "blocks": [
+  {
+   "kind": "section",
+   "title": "Gross specimens",
+   "text": [
+    "Describe each lesion with CLASS-C (color, location, appearance, shape, size, consistency) and give its distribution (focal, multifocal, multifocal to coalescing, locally extensive, diffuse). Always start with the organ or tissue: [Organ/location] + [distribution] + [CLASS-C attributes]."
+   ]
+  },
+  {
+   "kind": "case",
+   "title": "Case 1: Canine",
+   "id": "15H80",
+   "history": "14-year-old female Bichon Frise.",
+   "figs": [],
+   "text": [
+    "The masses are histologically most consistent with cholangiocarcinoma, a primary hepatic tumor of bile duct epithelium (usually intrahepatic ducts). These tumors can be solitary or multiple, white and often umbilicated. Neoplastic cells in the spleen look like those in the liver."
+   ],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give morphologic diagnoses.",
+    "Is this tumor benign or malignant? Will it metastasize, or has it already metastasized?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 2: Goat kid",
+   "id": "Goat specimen",
+   "history": null,
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "What are potential sequelae of this lesion?",
+    "What is the difference between genetic and congenital disorders?",
+    "What is a teratogen?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 3: Equine",
+   "id": "14H7863",
+   "history": "24-year-old Arabian mare with an acute episode of colic.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give morphologic diagnoses, including all lesions and everything you have learned so far.",
+    "Looking at the histology of the mass, what is the main cell type? What is its biologic behavior? What happened to the small intestine?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 4: Canine",
+   "id": "19H9360",
+   "history": "10-year-old intact female pit bull with abdominal swelling and lethargy.",
+   "figs": [],
+   "text": [
+    "The ovarian mass and all other masses look alike histologically: neoplastic epithelial cells in papillary and gland-like structures with moderate anisocytosis, anisokaryosis and mitoses. Similar cystic masses were in the lungs and throughout the peritoneum and are considered metastases."
+   ],
+   "qs": [
+    "Describe the lesion(s).",
+    "If this neoplasm arose in the ovary, what is the main differential? Give morphologic diagnoses.",
+    "What is the cell of origin, and why is the neoplasm in both ovaries?",
+    "How did the ovarian neoplasm spread through the peritoneum?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 5: Canine",
+   "id": "04H7330",
+   "history": "13-year-old male mixed-breed dog with 3 weeks of intermittent vomiting and diarrhea and persistent hypereosinophilia.",
+   "figs": [],
+   "text": [
+    "Histology shows sheets of neoplastic round cells like lymphoblasts, with marked anisocytosis, anisokaryosis and a high mitotic index."
+   ],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "Hypereosinophilia is a recognized paraneoplastic syndrome in canine gastrointestinal lymphoma. What is a paraneoplastic syndrome?",
+    "What other paraneoplastic syndromes are common?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 6: Canine",
+   "id": "23H14011",
+   "history": "9-year-old male blue merle Australian shepherd with acute depression and lethargy. Ultrasound showed multiple abdominal masses.",
+   "figs": [],
+   "text": [
+    "All masses had poorly demarcated proliferations of endothelial cells forming disorganized vascular channels filled with blood and fibrin thrombi. Extra photos of the same condition are shown at the station."
+   ],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "Where does this neoplasm commonly arise?",
+    "Where does it commonly metastasize?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 7: Lamb",
+   "id": "28",
+   "history": "A first-time ewe in a pasture flock delivered a strikingly abnormal stillborn lamb. The limbs and trunk looked normal, and the flock has no known exposure to teratogenic plants.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Give a morphologic diagnosis.",
+    "Is this lesion congenital? Is it genetic?",
+    "What is the cause?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 8: Bovine placenta",
+   "id": "5",
+   "history": "A 5-year-old Holstein cow delivered a healthy bull calf. On the cotyledonary placenta the producer found a spherical, hair-covered mass about 15 cm across, not independently alive, attached to the membranes by a vascular stalk.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Give a morphologic diagnosis.",
+    "Is this lesion congenital? Is it genetic?",
+    "What is the cause?",
+    "Should the cow be culled?"
+   ],
+   "after": [],
+   "table": null
+  }
+ ],
+ "quickref": [
+  {
+   "title": "CLASS-C",
+   "items": [
+    "Color",
+    "Location (and distribution)",
+    "Appearance of surface and cut surface",
+    "Shape",
+    "Size (metric)",
+    "Consistency and texture"
+   ]
+  },
+  {
+   "title": "Distribution",
+   "items": [
+    "Focal",
+    "Multifocal",
+    "Multifocal to coalescing",
+    "Locally extensive",
+    "Diffuse"
+   ]
+  },
+  {
+   "title": "Morphologic diagnosis (DDDEMT)",
+   "items": [
+    "Organ, then: degree (severity)",
+    "Duration",
+    "Distribution",
+    "Exudate",
+    "Modifier",
+    "Tissue (the -itis word)"
+   ]
+  },
+  {
+   "title": "CHHANGS: differentials for a lump or bump",
+   "items": [
+    "Cyst: fluid-filled pocket lined by epithelium",
+    "Hematoma: localized collection of blood in a tissue",
+    "Hyperplasia: non-neoplastic increase in normal cells",
+    "Abscess: localized collection of pus",
+    "Neoplasia: uncontrolled cell growth",
+    "Granuloma: chronic inflammation dominated by macrophages",
+    "Seroma: sterile fluid in a pocket or tissue plane"
+   ]
+  }
+ ],
+ "docx": "handouts/lab-09-neoplasia-ii-and-congenital.docx"
+}

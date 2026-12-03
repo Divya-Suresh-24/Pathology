@@ -1,0 +1,271 @@
+{
+ "lab": 11,
+ "title": "Hepatobiliary Pathology",
+ "instructor": "Dr. Eric Cassmann",
+ "date": "2027-04-28",
+ "course": "VPTH 7342 Anatomic Pathology I",
+ "term": "Spring 2027",
+ "objectives": [
+  "Identify hepatic lipidosis: pallor, swelling, rounded margins and greasy texture.",
+  "Explain how triglyceride accumulates: excess fatty acid entry, abnormal hepatocyte function or impaired lipoprotein secretion.",
+  "Build a differential list for diffuse hepatomegaly (storage versus infiltration).",
+  "Identify liver fracture and the 'fragile liver' conditions that predispose to it.",
+  "Interpret an enhanced reticular (lobular) pattern and list its differentials.",
+  "Diagnose end-stage liver (cirrhosis) and explain how it leads to ascites.",
+  "Characterize cholangiocarcinoma, hepatocellular carcinoma and metastatic disease.",
+  "Recognize histoplasmosis, omphalophlebitis, necrosuppurative hepatitis and necrobacillosis.",
+  "Recognize milk spot liver, fluke tracts and gallbladder mucocele."
+ ],
+ "blocks": [
+  {
+   "kind": "section",
+   "title": "Gross specimens",
+   "text": [
+    "Describe each lesion with CLASS-C (color, location, appearance, shape, size, consistency) and give its distribution (focal, multifocal, multifocal to coalescing, locally extensive, diffuse). Always start with the organ or tissue: [Organ/location] + [distribution] + [CLASS-C attributes]."
+   ]
+  },
+  {
+   "kind": "case",
+   "title": "Case 1: Feline",
+   "id": "261-17H8443",
+   "history": "Rotund 9-year-old cat with chronic kidney disease, vomiting, weight loss and anorexia.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "What is the most likely morphologic diagnosis?",
+    "Based on the history and gross changes, propose a pathogenesis.",
+    "What might you notice when you put a piece of this liver in formalin?",
+    "This condition also occurs in ruminants around parturition (pregnancy toxemia). List factors in periparturient ruminants that could contribute."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 2: Canine",
+   "id": "24H4138",
+   "history": "10-month-old spayed female Husky with chronic cough, failure to grow and an abnormal coat, now with acute GI signs, severe thrombocytopenia and severe anemia.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "What are the differentials for hepatomegaly?",
+    "Histology shows many yeasts within macrophages, consistent with Histoplasma spp. What is the likely pathogenesis, and what type of inflammation would you expect?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 3: Canine",
+   "id": "16H5203",
+   "history": "8-year-old castrated male Bichon Frise with 2 days of anorexia, abdominal pain and vomiting, presented with hemoabdomen.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give morphologic diagnoses.",
+    "A ruptured liver can cause severe blood loss and hypovolemic shock. Which hepatic conditions are prone to rupture?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 4: Canine",
+   "id": "485-14H1475; 4 Klatz",
+   "history": "Livers from older mixed-breed dogs with icterus and an abdomen distended with clear fluid.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "What is the medical term for a liver with these gross lesions?",
+    "What histologic changes do you expect?",
+    "What are two separate mechanisms by which these liver lesions could cause the abdominal fluid?"
+   ],
+   "after": [],
+   "table": {
+    "head": [
+     "Test",
+     "Result",
+     "Low",
+     "High",
+     "Units"
+    ],
+    "rows": [
+     [
+      "Albumin",
+      "1.6",
+      "2.7",
+      "4.0",
+      "g/dL"
+     ],
+     [
+      "Alkaline phosphatase",
+      "479",
+      "20",
+      "150",
+      "IU/L"
+     ],
+     [
+      "ALT",
+      "234",
+      "19",
+      "80",
+      "IU/L"
+     ],
+     [
+      "Total bilirubin",
+      "3.91",
+      "<0.1",
+      "0.60",
+      "mg/dL"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "case",
+   "title": "Case 5: Canine",
+   "id": "22G9253",
+   "history": "Liver from an 11-year-old female Rottweiler with respiratory distress.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Do these lesions represent inflammation, a primary liver tumor or metastasis? Hint: are there fibrous capsules? Exudate? Are the foci similar in size?",
+    "Which is more common, primary liver tumors or metastases to the liver?",
+    "If these lesions are secondary, where would you look for the primary process?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 6: Feline",
+   "id": "16H9118",
+   "history": "14-year-old spayed female cat with weight loss and icterus.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "List 2–3 differentials for the liver lesions (CHHANGS).",
+    "If this were a primary tumor of cholangiocytes, what biologic behavior would you expect?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 7: Reindeer",
+   "id": "20H9325",
+   "history": "1-year-old male reindeer that damaged the velvet on his antlers a few days ago and was treated with large doses of corticosteroids. He was found down this morning.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Histologically, each lesion is a small central area of necrosis surrounded by neutrophils. Give a morphologic diagnosis and suggest what type of agent (virus, bacterium, parasite, fungus) is involved.",
+    "Similar lesions were in the lung, spleen and kidney. What is the most likely explanation for how they developed?"
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 8: Bovine",
+   "id": "20H6583",
+   "history": "5-year-old mini Hereford recently moved from pasture onto a field with a lot of corn knocked down by the derecho.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give a morphologic diagnosis.",
+    "No lesions were found in lung, kidney or spleen. Speculate on the pathogenesis of the liver lesions.",
+    "Give the etiologic diagnosis and the likely cause."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 9: Bovine",
+   "id": "435VDL 2020",
+   "history": "Liver from a 1-month-old bull calf with a chronically swollen umbilicus.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "Describe the lesion(s).",
+    "Give morphologic diagnoses.",
+    "Are these lesions acute or chronic? Why?",
+    "Outline the pathogenesis."
+   ],
+   "after": [],
+   "table": null
+  },
+  {
+   "kind": "case",
+   "title": "Case 10: Speed path",
+   "id": "Bovine 2017 VDL; 28-18H7425",
+   "history": "A: liver from a slaughtered pig (picture only). B: liver from a slaughtered bovine. Both were condemned at slaughter. C: gallbladder from a 10-year-old mountain cur with elevated liver enzymes.",
+   "figs": [],
+   "text": [],
+   "qs": [
+    "What is the common name for the lesion in liver A, and what causes it?",
+    "What is the likely cause of the lesions in bovine liver B?",
+    "What is the diagnosis for gallbladder C?"
+   ],
+   "after": [],
+   "table": null
+  }
+ ],
+ "quickref": [
+  {
+   "title": "CLASS-C",
+   "items": [
+    "Color",
+    "Location (and distribution)",
+    "Appearance of surface and cut surface",
+    "Shape",
+    "Size (metric)",
+    "Consistency and texture"
+   ]
+  },
+  {
+   "title": "Distribution",
+   "items": [
+    "Focal",
+    "Multifocal",
+    "Multifocal to coalescing",
+    "Locally extensive",
+    "Diffuse"
+   ]
+  },
+  {
+   "title": "Morphologic diagnosis (DDDEMT)",
+   "items": [
+    "Organ, then: degree (severity)",
+    "Duration",
+    "Distribution",
+    "Exudate",
+    "Modifier",
+    "Tissue (the -itis word)"
+   ]
+  },
+  {
+   "title": "CHHANGS: differentials for a lump or bump",
+   "items": [
+    "Cyst: fluid-filled pocket lined by epithelium",
+    "Hematoma: localized collection of blood in a tissue",
+    "Hyperplasia: non-neoplastic increase in normal cells",
+    "Abscess: localized collection of pus",
+    "Neoplasia: uncontrolled cell growth",
+    "Granuloma: chronic inflammation dominated by macrophages",
+    "Seroma: sterile fluid in a pocket or tissue plane"
+   ]
+  }
+ ],
+ "docx": "handouts/lab-11-hepatobiliary-pathology.docx"
+}
