@@ -93,7 +93,7 @@ function jump(ids) { return `<nav class="jump" aria-label="Sections on this page
 function podcastKind(u) {
   if (!u) return '';
   if (/\.(mp3|m4a|aac|ogg|oga|wav)(\?|$)/i.test(u) || /\/shared\/static\//.test(u)) return 'audio';
-  if (/echo360\.(org|com)/i.test(u)) return 'echo';
+  if (/echo360\.(org|com|net\.au|ca)/i.test(u)) return 'echo';
   if (/\.box\.com\/s\//i.test(u)) return 'box';
   return 'link';
 }
@@ -110,8 +110,10 @@ function podcastBlock(l) {
       <div class="pod-row"><span class="pod-lbl" id="spd-lbl">Speed</span><div class="spd" role="group" aria-labelledby="spd-lbl">${[0.75, 1, 1.25, 1.5, 2].map(r => `<button type="button" class="spd-b" data-rate="${r}" aria-pressed="${r === 1}">${r}×</button>`).join('')}</div>
       <a class="btn alt" href="${esc(u)}" download>Download the audio</a></div></div>`;
   } else if (kind === 'echo' || kind === 'box') {
-    h += `<div class="pod-frame"><iframe src="${esc(embedSrc(u, kind))}" title="Lecture ${l.id} podcast player" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
-      <p class="note">If the player does not load, <a href="${esc(u)}" target="_blank" rel="noopener">open the podcast on ${kind === 'echo' ? 'Echo360' : 'Box'} (opens in a new tab)</a>. You may need to sign in with your ISU account.</p>`;
+    const site = kind === 'echo' ? 'Echo360' : 'Box', open = kind === 'echo' ? u.replace(/\?.*$/, '') : u;
+    h += `<div class="pod-frame${kind === 'echo' ? ' echo' : ''}"><iframe src="${esc(embedSrc(u, kind))}" title="Lecture ${l.id} podcast: ${esc(l.title)} (${site} player)" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+      <p class="note">${kind === 'echo' ? 'Use the control bar at the bottom of the player to play or pause, skip back or forward, change the speed, and turn on captions. With a keyboard, press Tab to move into the player and Space to play or pause.' : 'Use the play button in the player above.'}</p>
+      <div class="pod-tools" role="group" aria-label="Podcast options"><a class="btn alt" href="${esc(open)}" target="_blank" rel="noopener">Open in ${site}<span class="sr"> (opens in a new tab)</span> ↗</a>${l.transcript ? `<button type="button" class="btn alt" id="pod-tr-btn" aria-controls="pod-tr">Read the transcript</button>` : ''}</div>`;
   } else {
     h += `<p><a href="${esc(u)}"${linkAttrs(u)}>Listen to the Lecture ${l.id} podcast${newTab(u)}</a></p>`;
   }
@@ -122,7 +124,7 @@ function transcriptBlock(l) {
   const t = l.transcript;
   if (!t) return `<p class="note" style="margin-top:12px">A transcript will be posted here.</p>`;
   const text = /\.(txt|vtt|md)(\?|$)/i.test(t) && !isExternal(t);
-  return `<details class="tr" ${text ? 'data-src="' + esc(t) + '"' : ''}><summary>Read the transcript</summary><div class="tr-body" tabindex="0" role="region" aria-label="Transcript">${text ? '<p class="empty">Loading…</p>' : `<p><a href="${esc(t)}"${linkAttrs(t)}>Open the transcript${newTab(t)}</a></p>`}</div></details>
+  return `<details class="tr" id="pod-tr" ${text ? 'data-src="' + esc(t) + '"' : ''}><summary>Read the transcript</summary><div class="tr-body" tabindex="0" role="region" aria-label="Transcript">${text ? '<p class="empty">Loading…</p>' : `<p><a href="${esc(t)}"${linkAttrs(t)}>Open the transcript${newTab(t)}</a></p>`}</div></details>
     <p style="margin-top:8px"><a href="${esc(t)}" download${linkAttrs(t)}>Download the transcript</a></p>`;
 }
 function vttToParas(raw) {
@@ -135,6 +137,8 @@ function vttToParas(raw) {
   return out;
 }
 function wirePodcast() {
+  const tb = $('#pod-tr-btn'), tr = $('#pod-tr');
+  if (tb && tr) tb.addEventListener('click', () => { tr.open = true; tr.querySelector('summary').focus(); });
   const a = $('#pod-audio');
   if (a) view.querySelectorAll('.spd-b').forEach(b => b.addEventListener('click', () => { a.playbackRate = +b.dataset.rate; view.querySelectorAll('.spd-b').forEach(x => x.setAttribute('aria-pressed', String(x === b))); }));
   const d = view.querySelector('details.tr[data-src]');
@@ -205,7 +209,7 @@ function practiceBlock(L) {
     <div class="st-stage"><iframe id="st-frame" title="${esc(items[0].label)}" src="${esc(embedUrl(items[0].url))}"></iframe></div>
     <p class="note"><a id="st-full" href="${esc(items[0].url)}" target="_blank" rel="noopener">Open this station full screen (opens in a new tab)</a></p>`;
 }
-const embedUrl = u => u.replace(/^practice\.html/, 'practice.html?embed=1');
+const embedUrl = u => { const m = u.match(/^practice\.html#(.+)$/); return m ? `practice.html?embed=1&station=${encodeURIComponent(m[1])}` : u; };
 function wirePractice(L) {
   const fr = $('#st-frame'); if (!fr) return;
   view.querySelectorAll('.st-btn').forEach(b => b.addEventListener('click', () => {

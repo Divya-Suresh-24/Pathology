@@ -172,7 +172,7 @@ footer.site{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);fo
 .ho-tbl th,.ho-tbl td{border:1px solid var(--line);padding:6px 12px;text-align:left}
 .ho-tbl th{background:var(--card)}
 .ho-ref{margin-top:24px;border-top:1px solid var(--line);padding-top:12px}
-.ho-ref summary{cursor:pointer;font-weight:700;color:var(--ink)}
+.ho-ref summary{cursor:pointer;font-weight:700;color:var(--ink);padding:10px 0;min-height:44px}
 .ho-ref>div{margin-top:10px}
 /* practice stations inside the lab page */
 .st-pick{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
@@ -196,3 +196,9 @@ details.tr{margin-top:14px;border:1px solid var(--line);border-radius:10px;backg
 details.tr summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--ink)}
 .tr-body{padding:0 18px 14px;max-height:60vh;overflow:auto;max-width:75ch}
 .tr-body p{margin:0 0 10px}
+details>summary{min-height:44px;display:list-item}
+.pod-frame.echo{aspect-ratio:640/420;max-width:760px}
+.pod-frame.echo iframe{height:100%;min-height:260px}
+.pod-tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.pod-tools .btn{min-height:44px;display:inline-flex;align-items:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

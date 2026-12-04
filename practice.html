@@ -115,7 +115,7 @@ button{font:inherit;color:inherit}
 .btn.gold{background:var(--gold);border-color:var(--gold);color:#231F20}
 .btn[disabled]{opacity:.45;cursor:not-allowed}
 .range{display:flex;align-items:center;gap:12px;flex:1;min-width:220px}
-.range input{flex:1;accent-color:var(--cardinal);min-width:0}
+.range input{flex:1;accent-color:var(--cardinal);min-width:0;min-height:40px;touch-action:pan-y}
 .range label{font-weight:600;font-size:.9rem;color:var(--muted);white-space:nowrap}
 
 /* scrubber with stage ticks */
@@ -1006,11 +1006,12 @@ function mountWithin(view) {
 const EMBED = new URLSearchParams(location.search).has('embed');
 if (EMBED) {
   document.documentElement.classList.add('embed');
-  const send = () => parent.postMessage({ vpthFrame: location.hash.slice(1), height: document.documentElement.scrollHeight }, '*');
+  const send = () => parent.postMessage({ vpthFrame: location.hash.slice(1) || new URLSearchParams(location.search).get('station'), height: document.documentElement.scrollHeight }, '*');
   new ResizeObserver(send).observe(document.body); window.addEventListener('load', send);
 }
 function route() {
-  let h = (location.hash || '#home').slice(1);
+  // Embedded stations are named with ?station= rather than a #hash, so the browser does not scroll the parent page to them.
+  let h = (location.hash || '#' + (new URLSearchParams(location.search).get('station') || 'home')).slice(1);
   let target = document.getElementById(h);
   let view = target && (target.dataset.view ? target : target.closest('[data-view]'));
   if (!view) { view = document.getElementById('home'); target = view; h = 'home'; }
