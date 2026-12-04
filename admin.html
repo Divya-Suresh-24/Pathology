@@ -186,7 +186,7 @@ function render() {
       <div class="grid2">${field('l-title', 'Title', l.title)}${field('l-date', 'Date', l.date, 'date')}${field('l-ins', 'Instructor', l.instructors, 'text', instrHelp())}${field('l-read', 'Reading', l.reading, 'text', 'For example: PBVD pp. 30–36')}</div>
       ${area('l-intro', 'Introduction', l.intro, 'Optional short paragraph. Leave a blank line between paragraphs.')}
       ${area('l-obj', 'Learning objectives', (l.objectives || []).join('\n'), 'One per line.')}
-      <div class="grid2">${field('l-slides', 'Slides link', l.slides, 'url', 'Canvas or Box link')}${field('l-rec', 'Recording link', l.recording, 'url', 'Echo360 link')}${field('l-pod', 'Podcast', l.podcast, 'text', 'An uploaded audio file plays on the page. An Echo360 or Box link is embedded in a player.')}${field('l-tr', 'Transcript', l.transcript, 'text', 'An uploaded .txt or .vtt file is shown on the page and can be downloaded.')}</div>
+      <div class="grid2">${field('l-slides', 'Slides link', l.slides, 'url', 'Canvas or Box link')}${field('l-rec', 'Recording link', l.recording, 'url', 'Echo360 link')}${field('l-pod', 'Podcast', l.podcast, 'text', 'Paste the Echo360 embed code or link (public). An uploaded audio file plays on the page.')}${field('l-tr', 'Transcript', l.transcript, 'text', 'An uploaded .txt or .vtt file is shown on the page and can be downloaded.')}</div>
       <div class="grid2">${fileField('pod', l.id, 'Upload the podcast audio', 'MP3 or M4A, up to 25 MB (about 40 minutes at 96 kbps). Export WAV files as MP3 first.', '.mp3,.m4a,.aac,.ogg')}${fileField('tr', l.id, 'Upload the transcript', 'Plain text (.txt) or captions (.vtt) show on the page; Word or PDF are offered as a download.', '.txt,.vtt,.docx,.pdf')}</div>
       ${area('l-fc', 'Flashcards', pairsToText(l.flashcards, 'front', 'back'), 'One card per line: term | answer', 'tall')}
       ${area('l-quiz', 'Quiz', quizToText(l.quiz), 'One question per block, with a blank line between blocks. Start the question with Q:, each wrong answer with -, the right answer with *, and the explanation with Why:', 'tall')}
@@ -194,7 +194,7 @@ function render() {
     $('#pick').onchange = e => { sel.lectures = +e.target.value; render(); };
     wireFile('pod', l.id, 25); wireFile('tr', l.id, 10);
     bind({ 'l-title': v => l.title = v, 'l-date': v => l.date = v, 'l-ins': v => l.instructors = v, 'l-read': v => l.reading = v, 'l-intro': v => l.intro = v,
-      'l-obj': v => l.objectives = lines(v), 'l-slides': v => l.slides = v.trim(), 'l-rec': v => l.recording = v.trim(), 'l-pod': v => l.podcast = v.trim(), 'l-tr': v => l.transcript = v.trim(),
+      'l-obj': v => l.objectives = lines(v), 'l-slides': v => l.slides = v.trim(), 'l-rec': v => l.recording = v.trim(), 'l-pod': v => { const m = v.match(/src=["']([^"']+)["']/i); l.podcast = (m ? m[1] : v).trim(); }, 'l-tr': v => l.transcript = v.trim(),
       'l-fc': v => l.flashcards = textToPairs(v, 'front', 'back').filter(x => x.front && x.back),
       'l-quiz': v => { const r = textToQuiz(v); l.quiz = r.out; $('#quiz-msg').innerHTML = r.errs.length ? `<span class="bad">Question block ${r.errs.join(', ')} is incomplete: it needs a Q: line, at least two answers and one answer marked with *.</span>` : `<span class="ok">${r.out.length} question${r.out.length === 1 ? '' : 's'} ready.</span>`; } });
   }
