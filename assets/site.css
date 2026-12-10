@@ -202,3 +202,4 @@ details>summary{min-height:44px;display:list-item}
 .pod-tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
 .pod-tools .btn{min-height:44px;display:inline-flex;align-items:center}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.file .dl{display:flex;flex-wrap:wrap;gap:8px}

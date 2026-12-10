@@ -43,7 +43,7 @@ The site is plain static files. Copy the whole folder to the server. On the serv
 
 ## Handouts
 
-Each lab handout exists twice from one source: the Word download (`handouts/lab-NN-*.docx`) and the on-page preview (`handouts/lab-NN-*.json`). Both were built in the same template (cardinal title band, objectives, cases with history, photos, numbered questions with answer lines, quick reference page).
+Each lab handout comes from one source in three forms: the Word download (`handouts/lab-NN-*.docx`), a PDF of the same file (`.pdf`) and the on-page preview (`.json`). Answer keys are built in the same template but are **not** stored in this public repository. Both were built in the same template (cardinal title band, objectives, cases with history, photos, numbered questions with answer lines, quick reference page).
 
 If an instructor uploads a replacement handout in Instructor tools, the lab page switches to a download link only, so students never see a preview that no longer matches the file.
 

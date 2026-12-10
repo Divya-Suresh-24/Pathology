@@ -217,7 +217,7 @@ function render() {
       'b-practice': v => L.practice = textToPairs(v, 'label', 'url').filter(x => x.label), 'b-turn': v => L.turnIn = v });
     $('#b-file').onchange = e => { const f = e.target.files[0]; if (!f) return; if (f.size > 50 * 1048576) { alertBox('That file is over 50 MB. Compress the images in Word (File → Compress Pictures) and try again.'); return; } uploads['lab:' + L.id] = f; setDirty(); render(); };
     if ($('#cancel-up')) $('#cancel-up').onclick = () => { delete uploads['lab:' + L.id]; setDirty(); render(); };
-    if ($('#rm-handout')) $('#rm-handout').onclick = () => { L.handout = ''; L.handoutPage = ''; delete uploads['lab:' + L.id]; setDirty(); render(); };
+    if ($('#rm-handout')) $('#rm-handout').onclick = () => { L.handout = ''; L.handoutPage = ''; L.handoutPdf = ''; delete uploads['lab:' + L.id]; setDirty(); render(); };
   }
   if (tab === 'exams') {
     const e = C.exams.find(x => x.id === sel.exams) || C.exams[0];
@@ -265,7 +265,7 @@ $('#save').addEventListener('click', async () => {
       if (kind === 'lab') {
         const L = C.labs.find(x => x.id === id); const path = `handouts/lab-${nn}-${slug(L.title)}.${ext}`;
         await putFile(path, await fileToB64(f), `Update Lab ${id} handout (instructor tools)`);
-        L.handout = path; L.handoutPage = '';
+        L.handout = path; L.handoutPage = ''; L.handoutPdf = ext === 'pdf' ? path : '';
       } else {
         const l = C.lectures.find(x => x.id === id); const path = `${kind === 'pod' ? 'podcasts' : 'transcripts'}/lecture-${nn}.${ext}`;
         await putFile(path, await fileToB64(f), `Update Lecture ${id} ${kind === 'pod' ? 'podcast' : 'transcript'} (instructor tools)`);
