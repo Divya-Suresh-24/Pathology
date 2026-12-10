@@ -5139,7 +5139,8 @@
     }
    ],
    "turnIn": "Turn in your completed handout as your instructor directs.",
-   "handoutPage": "handouts/lab-01-introduction-to-pathology.json"
+   "handoutPage": "handouts/lab-01-introduction-to-pathology.json",
+   "handoutPdf": "handouts/lab-01-introduction-to-pathology.pdf"
   },
   {
    "id": 2,
@@ -5175,7 +5176,8 @@
     }
    ],
    "turnIn": "Turn in your completed handout as your instructor directs.",
-   "handoutPage": "handouts/lab-02-acute-cell-injury.json"
+   "handoutPage": "handouts/lab-02-acute-cell-injury.json",
+   "handoutPdf": "handouts/lab-02-acute-cell-injury.pdf"
   },
   {
    "id": 3,
@@ -5220,7 +5222,8 @@
     }
    ],
    "turnIn": "Turn in your completed handout as your instructor directs.",
-   "handoutPage": "handouts/lab-03-necrosis.json"
+   "handoutPage": "handouts/lab-03-necrosis.json",
+   "handoutPdf": "handouts/lab-03-necrosis.pdf"
   },
   {
    "id": 4,
@@ -5273,7 +5276,8 @@
     }
    ],
    "turnIn": "Turn in your completed handout as your instructor directs.",
-   "handoutPage": "handouts/lab-04-cell-adaptations-accumulations.json"
+   "handoutPage": "handouts/lab-04-cell-adaptations-accumulations.json",
+   "handoutPdf": "handouts/lab-04-cell-adaptations-accumulations.pdf"
   },
   {
    "id": 5,
@@ -5312,7 +5316,8 @@
     }
    ],
    "turnIn": "Turn in your completed handout as your instructor directs.",
-   "handoutPage": "handouts/lab-05-circulatory-disturbances.json"
+   "handoutPage": "handouts/lab-05-circulatory-disturbances.json",
+   "handoutPdf": "handouts/lab-05-circulatory-disturbances.pdf"
   },
   {
    "id": 6,
@@ -5345,7 +5350,8 @@
     }
    ],
    "turnIn": "Turn in your completed handout as your instructor directs.",
-   "handoutPage": "handouts/lab-06-acute-inflammation.json"
+   "handoutPage": "handouts/lab-06-acute-inflammation.json",
+   "handoutPdf": "handouts/lab-06-acute-inflammation.pdf"
   },
   {
    "id": 7,
@@ -5378,7 +5384,8 @@
     }
    ],
    "turnIn": "Turn in your completed handout as your instructor directs.",
-   "handoutPage": "handouts/lab-07-chronic-inflammation.json"
+   "handoutPage": "handouts/lab-07-chronic-inflammation.json",
+   "handoutPdf": "handouts/lab-07-chronic-inflammation.pdf"
   },
   {
    "id": 8,
@@ -5411,7 +5418,8 @@
     }
    ],
    "turnIn": "Turn in your completed handout as your instructor directs.",
-   "handoutPage": "handouts/lab-08-neoplasia-i.json"
+   "handoutPage": "handouts/lab-08-neoplasia-i.json",
+   "handoutPdf": "handouts/lab-08-neoplasia-i.pdf"
   },
   {
    "id": 9,
@@ -5449,7 +5457,8 @@
     }
    ],
    "turnIn": "Turn in your completed handout as your instructor directs.",
-   "handoutPage": "handouts/lab-09-neoplasia-ii-and-congenital.json"
+   "handoutPage": "handouts/lab-09-neoplasia-ii-and-congenital.json",
+   "handoutPdf": "handouts/lab-09-neoplasia-ii-and-congenital.pdf"
   },
   {
    "id": 10,
@@ -5481,7 +5490,8 @@
     }
    ],
    "turnIn": "Turn in your completed handout as your instructor directs.",
-   "handoutPage": "handouts/lab-10-neuropathology.json"
+   "handoutPage": "handouts/lab-10-neuropathology.json",
+   "handoutPdf": "handouts/lab-10-neuropathology.pdf"
   },
   {
    "id": 11,
@@ -5517,7 +5527,8 @@
     }
    ],
    "turnIn": "Turn in your completed handout as your instructor directs.",
-   "handoutPage": "handouts/lab-11-hepatobiliary-pathology.json"
+   "handoutPage": "handouts/lab-11-hepatobiliary-pathology.json",
+   "handoutPdf": "handouts/lab-11-hepatobiliary-pathology.pdf"
   },
   {
    "id": 12,
@@ -5554,7 +5565,8 @@
     }
    ],
    "turnIn": "Turn in your completed handout as your instructor directs.",
-   "handoutPage": "handouts/lab-12-pancreatic-pathology.json"
+   "handoutPage": "handouts/lab-12-pancreatic-pathology.json",
+   "handoutPdf": "handouts/lab-12-pancreatic-pathology.pdf"
   }
  ],
  "exams": [

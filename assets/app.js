@@ -176,8 +176,8 @@ function handoutBlock(L) {
   const ext = (L.handout.split('.').pop() || '').toLowerCase();
   const kind = ext === 'pdf' ? 'PDF' : (ext === 'docx' || ext === 'doc') ? 'Word' : ext.toUpperCase();
   return `<div class="file"><span class="ic ${ext === 'pdf' ? 'pdf' : ''}" aria-hidden="true">${esc(ext.toUpperCase())}</span>
-    <div class="fn"><b>Lab ${L.id} handout · ${esc(L.title)}</b><span>${kind} file with space to write. Print it, or fill it in on a laptop or tablet.</span></div>
-    <a class="btn" href="${esc(L.handout)}" download>Download the handout</a></div>
+    <div class="fn"><b>Lab ${L.id} handout · ${esc(L.title)}</b><span>${L.handoutPdf ? 'PDF to print or annotate on a tablet, or ' : ''}${kind} file to type into. Both have space for your answers.</span></div>
+    <span class="dl">${L.handoutPdf ? `<a class="btn" href="${esc(L.handoutPdf)}" download>Download PDF</a>` : ''}<a class="btn${L.handoutPdf ? ' alt' : ''}" href="${esc(L.handout)}" download>Download ${kind === 'Word' ? 'Word' : 'the handout'}</a></span></div>
     ${L.handoutPage ? `<div id="ho-mount" class="ho" aria-live="polite"><p class="empty">Loading the handout preview…</p></div>` : ''}`;
 }
 /* Web preview of the handout, drawn from the same file that builds the Word download. */
